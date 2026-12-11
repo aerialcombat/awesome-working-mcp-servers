@@ -2,7 +2,7 @@
 
 A list of remote MCP servers that **answered a live check within the last hour**, by task. Every server in the [official MCP Registry](https://registry.modelcontextprotocol.io) is checked hourly by [contextdog](https://contextdog.com/); servers that stop answering drop off, so nothing here is a dead link.
 
-As of 11 December 2026, 35,867 of the 62,648 hosted MCP servers in the registry (57%) work without sign-in and 20,360 more answer but need sign-in. Live numbers: [state of MCP servers](https://contextdog.com/report).
+As of 11 December 2026, 35,885 of the 62,690 hosted MCP servers in the registry (57%) work without sign-in and 20,373 more answer but need sign-in. Live numbers: [state of MCP servers](https://contextdog.com/report).
 
 Each entry: name, endpoint, sign-in, 30-day uptime, and the context its tool list costs an agent on every turn. Add a server to your client by its endpoint (streamable HTTP), or let your agent find one at runtime with contextdog's MCP server: `claude mcp add --transport http contextdog https://contextdog.com/mcp`.
 
@@ -800,10 +800,10 @@ More, ranked live: [Shopify MCP servers](https://contextdog.com/t/shopify)
 
 - [Universal E-Commerce Product Scraper: Any Online Store](https://contextdog.com/s/io.github.jvondev/ecommerce-scraper-mcp) - `https://jvon--ecommerce-universal-scraper.apify.actor/mcp` · api key or token · 100% up  
   MCP server for storefront platform detection and normalized product catalog extraction via Apify.
-- [AgentDiet E-Commerce & SaaS Product Catalog / Price Extractor](https://contextdog.com/s/dev.agentdiet/shopify-spy) - `https://shopify-spy.agentdiet.dev/mcp` · no sign-in · 100% up · ~760 tokens  
-  Extracts normalized product catalogs, live prices, variants, and availability from online stores.
 - [NovaCopilot E-commerce & digital retail](https://contextdog.com/s/com.exploreworldai.legal/novacopilot-ecommerce) - `https://legal.exploreworldai.com/api/public/mcp/ecommerce` · no sign-in · 100% up · ~560 tokens  
   Deterministic e-commerce compliance: obligations, risks, sanctions and actions.
+- [Universal E-Commerce Price & Stock Monitor](https://contextdog.com/s/io.github.epinto1000-a11y/universal-ecommerce-price-stock-monitor) - `https://eurocomply-data--universal-ecommerce-price-stock-monitor.apify.actor/mcp` · api key or token · 100% up  
+  Monitor product prices, discounts, and stock availability via Shopify JSON and Schema.org.
 
 More, ranked live: [E-commerce MCP servers](https://contextdog.com/t/ecommerce)
 
@@ -2530,3 +2530,7 @@ More, ranked live: [Summarization MCP servers](https://contextdog.com/t/summariz
 ## About this list
 
 Generated from contextdog's hourly checks on 11 December 2026; descriptions are written by each server's author. Ranking: the product's own server first, then servers named for the task, then by how reliably they answered over 30 days. Check any endpoint yourself: https://contextdog.com/check. Status badge for your README: https://contextdog.com/mcp-status-badge.
+
+## License
+
+The list and its check data are dedicated to the public domain under [CC0 1.0](LICENSE). Server descriptions are quoted from each server's entry in the official MCP Registry.
