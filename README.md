@@ -2,9 +2,9 @@
 
 A list of remote MCP servers that **answered a live check within the last hour**, by task. Every server in the [official MCP Registry](https://registry.modelcontextprotocol.io) is checked hourly by [contextdog](https://contextdog.com/); servers that stop answering drop off, so nothing here is a dead link.
 
-As of 11 December 2026, 35,885 of the 62,690 hosted MCP servers in the registry (57%) work without sign-in and 20,373 more answer but need sign-in. Live numbers: [state of MCP servers](https://contextdog.com/report).
+As of 11 December 2026, 36,055 of the 63,114 hosted MCP servers in the registry (57%) work without sign-in and 20,663 more answer but need sign-in. Live numbers: [state of MCP servers](https://contextdog.com/report).
 
-Each entry: name, endpoint, sign-in, 30-day uptime, and the context its tool list costs an agent on every turn. Add a server to your client by its endpoint (streamable HTTP), or let your agent find one at runtime with contextdog's MCP server: `claude mcp add --transport http contextdog https://contextdog.com/mcp`.
+Each entry: name, endpoint, sign-in, uptime (since 9 December), and the context its tool list costs an agent on every turn. Add a server to your client by its endpoint (streamable HTTP), or let your agent find one at runtime with contextdog's MCP server: `claude mcp add --transport http contextdog https://contextdog.com/mcp`.
 
 ## Contents
 
@@ -52,7 +52,7 @@ More, ranked live: [Jira MCP servers](https://contextdog.com/t/jira)
 
 - [Linear](https://contextdog.com/s/app.linear/linear) - `https://mcp.linear.app/mcp` · oauth sign-in · 100% up  
   Find and manage issues, projects, and documents in your Linear workspace.
-- [Linear by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-linear) - `https://nova.civai.co/mcp/agents/mcp-linear` · oauth sign-in · 100% up  
+- [Linear by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-linear) - `https://nova.civai.co/mcp/agents/mcp-linear` · oauth sign-in · 98% up  
   Issues, projects, cycles, and roadmaps via the official Linear hosted MCP server.
 - [Linear MCP by usefulapi](https://contextdog.com/s/io.usefulapi/linear) - `https://linear.usefulapi.io/mcp` · no sign-in · 100% up  
   Search, read and create Linear issues, projects, teams and cycles.
@@ -108,8 +108,8 @@ More, ranked live: [Kubernetes MCP servers](https://contextdog.com/t/kubernetes)
   Security audit for docker-compose.yml — 25 checks: secrets, privileges, network, volumes, images.
 - [Kaiv Docker Facts](https://contextdog.com/s/ai.kaiv/docker-facts) - `https://api.kaiv.ai/api/bridge/mcp/docker-facts-adc41b39` · no sign-in · 100% up · ~530 tokens  
   Does that Docker tag actually exist? Real tags, sizes and platforms, live from Docker Hub.
-- [reapx Docker containers - Hub images, tags and pulls](https://contextdog.com/s/dev.reapx/docker-containers) - `https://mcp.apify.com/?actors=reapx/docker-hub-scraper` · api key or token · 100% up  
-  Scrape Docker Hub container images, tags, pulls and publisher metadata. Pay per row.
+- [Docker Recipes](https://contextdog.com/s/recipes.docker/docker-recipes) - `https://docker.recipes/mcp` · no sign-in · 100% up · ~550 tokens  
+  Search and fetch 870+ ready-to-run Docker Compose stacks for self-hosting and home labs.
 
 More, ranked live: [Docker MCP servers](https://contextdog.com/t/docker)
 
@@ -175,8 +175,8 @@ More, ranked live: [Vercel MCP servers](https://contextdog.com/t/vercel)
   MCP server for interacting with the Supabase platform
 - [Waystation Supabase](https://contextdog.com/s/ai.waystation/supabase) - `https://waystation.ai/supabase/mcp` · api key or token · 100% up  
   Connect to your Supabase database to query data and schemas.
-- [Forge — Supabase RLS & Debugging MCP Server](https://contextdog.com/s/io.github.mcontrerasmalpar-pixel/forge) - `https://skxljgnpjmnekvecpfjd.supabase.co/functions/v1/mcp-server` · no sign-in · 100% up · ~260 tokens  
-  Supabase Edge Functions MCP server with allowlisted tools and PostgreSQL RLS.
+- [Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres](https://contextdog.com/s/ai.ekwo/mcp) - `https://mcp.ekwo.ai/mcp` · oauth sign-in · 100% up  
+  Double-entry books an agent keeps as the user: invoices, VAT returns, 178 country packs.
 
 More, ranked live: [Supabase MCP servers](https://contextdog.com/t/supabase)
 
@@ -260,8 +260,8 @@ More, ranked live: [Logs and observability MCP servers](https://contextdog.com/t
   Unlock the power of DNS lookups with our DNS Lookup service using Google DNS-over-HTTPS. Whether
 - [Geocode, DNS Lookup, IP & UUID (FMF Tools)](https://contextdog.com/s/io.github.GeminiGeorge22/fmf-tools) - `https://mpp-tools.fmf-x402.workers.dev/mcp` · no sign-in · 100% up · ~12,000 tokens  
   Geocode, DNS lookup, IP, UUID. First read/check call free (one per network, for life).
-- [IntoDNS.ai DNS & Email Security Scanner](https://contextdog.com/s/ai.intodns/scanner) - `https://intodns.ai/api/mcp` · no sign-in · 100% up · ~12,000 tokens  
-  DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools.
+- [DNSai Free DNS Tools](https://contextdog.com/s/com.dnsai/dnsai-free) - `https://mcp.dnsai.com/mcp` · no sign-in · 100% up · ~2,200 tokens  
+  Free live DNS, SPF/DMARC/MX, DKIM and WHOIS lookups for any domain. No key needed to start.
 
 More, ranked live: [DNS MCP servers](https://contextdog.com/t/dns)
 
@@ -331,12 +331,12 @@ More, ranked live: [OSINT MCP servers](https://contextdog.com/t/osint)
 
 ### WHOIS
 
+- [who.is](https://contextdog.com/s/is.who/whois) - `https://api.who.is/v1/mcp` · api key or token · 100% up  
+  Parsed WHOIS, RDAP, DNS, certificates, nameservers and domain history for any domain.
 - [toolvend - utility APIs for agents](https://contextdog.com/s/dev.toolvend/dns-whois-domain-tools) - `https://toolvend.dev/mcp` · no sign-in · 100% up · ~1,900 tokens  
   Calendar, DNS, RDAP, LEI, URLs, scraping, text, VAT and QR utilities. Pay-per-call USDC.
 - [DC5 WHOIS](https://contextdog.com/s/tech.dc5.whois/dc5-whois) - `https://whois.dc5.tech/mcp` · no sign-in · 100% up · ~2,500 tokens  
   WHOIS, RDAP, DNS, IP / ASN / CIDR and Web3 name (ENS, Unstoppable, Handshake) lookups. No API key.
-- [Domain & Company Intel MCP](https://contextdog.com/s/com.datakoot/domain-dns-whois) - `https://domain.datakoot.com/mcp` · no sign-in · 100% up · ~800 tokens  
-  Domain intel for AI agents: RDAP registration, DNS, email deliverability, tech stack.
 
 More, ranked live: [WHOIS MCP servers](https://contextdog.com/t/whois)
 
@@ -355,12 +355,12 @@ More, ranked live: [URL shortener MCP servers](https://contextdog.com/t/url-shor
 
 ### PostgreSQL
 
-- [Backwrite PostgreSQL 19 MCP](https://contextdog.com/s/dev.backwrite/mcp) - `https://mcp.backwrite.dev/mcp` · no sign-in · 100% up · ~12,000 tokens  
-  Official MCP server for Backwrite PostgreSQL 19: CoW branching, SQL, Advisors, PITR & 35 AI tools.
 - [pg.ddx.io: the PostgreSQL community's memory](https://contextdog.com/s/io.ddx.pg/archive) - `https://pg.ddx.io/mcp` · no sign-in · 100% up · ~17,000 tokens  
   Every PostgreSQL mailing list since 1991, linked to the commits, code, commitfest and docs.
-- [Waystation Postgres](https://contextdog.com/s/ai.waystation/postgres) - `https://waystation.ai/postgres/mcp` · api key or token · 100% up  
-  Connect to your PostgreSQL database to query data and schemas.
+- [Backwrite PostgreSQL 19 MCP](https://contextdog.com/s/dev.backwrite/mcp) - `https://mcp.backwrite.dev/mcp` · no sign-in · 100% up · ~12,000 tokens  
+  Official MCP server for Backwrite PostgreSQL 19: CoW branching, SQL, Advisors, PITR & 35 AI tools.
+- [Prisma Postgres and Prisma Compute](https://contextdog.com/s/io.prisma/mcp) - `https://mcp.prisma.io/mcp` · oauth sign-in · 100% up  
+  Manage Prisma Postgres and existing Prisma Compute apps. Requires sign-in; does not upload code.
 
 More, ranked live: [PostgreSQL MCP servers](https://contextdog.com/t/postgres)
 
@@ -377,7 +377,7 @@ More, ranked live: [MySQL MCP servers](https://contextdog.com/t/mysql)
 
 ### MongoDB
 
-- [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) - `https://mongodb.usefulapi.io/mcp` · no sign-in · 92% up  
+- [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) - `https://mongodb.usefulapi.io/mcp` · no sign-in · 93% up  
   Read Atlas projects, clusters, users, alerts and IP access; add IP access entries in MongoDB Atlas.
 - [Getvda Elasticsearch Mongodb Redis Stack Generator Elasticsearch Elasticsearch](https://contextdog.com/s/ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch) - `https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp` · no sign-in · 100% up · ~270 tokens  
   Elasticsearch + MongoDB + Redis Stack Generator (Elasticsearch/Elasticsearch)
@@ -417,14 +417,14 @@ More, ranked live: [BigQuery MCP servers](https://contextdog.com/t/bigquery)
 
 - [ClickHouse Loom](https://contextdog.com/s/io.github.ClickHouse/loom) - `https://{loom_host}/mcp` · unknown  
   Shared long-term memory, document search and a code index for AI agents, self-hosted on ClickHouse.
-- [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) - `https://clickhouse.usefulapi.io/mcp` · no sign-in · 92% up  
+- [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) - `https://clickhouse.usefulapi.io/mcp` · no sign-in · 93% up  
   Run read-only SQL, list databases and tables, describe columns, explain queries in ClickHouse.
 
 More, ranked live: [ClickHouse MCP servers](https://contextdog.com/t/clickhouse)
 
 ### Elasticsearch
 
-- [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) - `https://elasticsearch.usefulapi.io/mcp` · no sign-in · 92% up  
+- [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) - `https://elasticsearch.usefulapi.io/mcp` · no sign-in · 93% up  
   Check cluster health, read indices and mappings, and search or count documents in Elasticsearch.
 - [Getvda Elasticsearch Mongodb Redis Stack Generator Elasticsearch Elasticsearch](https://contextdog.com/s/ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch) - `https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp` · no sign-in · 100% up · ~270 tokens  
   Elasticsearch + MongoDB + Redis Stack Generator (Elasticsearch/Elasticsearch)
@@ -487,19 +487,19 @@ More, ranked live: [Discord MCP servers](https://contextdog.com/t/discord)
 
 - [Send Email](https://contextdog.com/s/io.github.hal9ai/send-email) - `https://mcp.build/mcp/send-email` · no sign-in · 100% up · ~82 tokens  
   Send emails from natural language prompts. Hosted at https://cloudish.ai.
+- [Cooper Email](https://contextdog.com/s/com.cooperemail/cooper-email) - `https://cooperemail.com/mcp` · no sign-in · 100% up · ~53,000 tokens  
+  Email inboxes for AI agents: send, receive, search, drafts with owner approval, and webhooks.
 - [Conecto Email](https://contextdog.com/s/chat.conecto/email) - `https://api.conecto.chat/mcp/email` · no sign-in · 100% up · ~8,400 tokens  
   Inboxes on your business's own subdomain that send, receive and keep threads. Pay per action.
-- [KingSMTP: SMTP & Email API](https://contextdog.com/s/com.kingsmtp/email) - `https://kingmailer.org/mcp` · no sign-in · 100% up · ~3,200 tokens  
-  Privacy-first SMTP relay: send transactional email, manage domains, DNS, usage, webhooks and routes.
 
 More, ranked live: [Email MCP servers](https://contextdog.com/t/email)
 
 ### Gmail
 
-- [Waystation Gmail](https://contextdog.com/s/ai.waystation/gmail) - `https://waystation.ai/gmail/mcp` · api key or token · 100% up  
-  Read emails, send messages, and manage labels in your Gmail account.
 - [Mintmcp Gmail](https://contextdog.com/s/com.mintmcp/gmail) - `https://gmail.mintmcp.com/mcp` · oauth sign-in · 100% up  
   A MCP server for Gmail that lets you search, read, and draft emails and replies.
+- [Waystation Gmail](https://contextdog.com/s/ai.waystation/gmail) - `https://waystation.ai/gmail/mcp` · api key or token · 100% up  
+  Read emails, send messages, and manage labels in your Gmail account.
 - [FGAC.ai: Multiple Gmail Accounts, Google Sheets & Docs](https://contextdog.com/s/ai.fgac/fgac) - `https://fgac.ai/api/mcp` · oauth sign-in · 100% up  
   Multiple Gmail accounts, editable Google Sheets & Docs for AI agents. Deny-by-default access rules.
 
@@ -535,7 +535,7 @@ More, ranked live: [Google Drive MCP servers](https://contextdog.com/t/google-dr
 
 ### Google Sheets
 
-- [Google Sheets Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-sheets-agent) - `https://nova.civai.co/mcp/agents/google-sheets-agent` · no sign-in · 100% up · ~900 tokens  
+- [Google Sheets Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-sheets-agent) - `https://nova.civai.co/mcp/agents/google-sheets-agent` · no sign-in · 100% up · ~1,300 tokens  
   I do everything related to Google Sheets
 - [Google Sheets MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/google-sheets) - `https://google-sheets.insightfulmcp.com/` · oauth sign-in · 100% up  
   Hosted Google Sheets MCP server, with each action switched on or off per account.
@@ -557,7 +557,7 @@ More, ranked live: [Spreadsheets MCP servers](https://contextdog.com/t/spreadshe
 
 ### Google Docs
 
-- [Google Docs Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-docs-agent) - `https://nova.civai.co/mcp/agents/google-docs-agent` · no sign-in · 100% up · ~330 tokens  
+- [Google Docs Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-docs-agent) - `https://nova.civai.co/mcp/agents/google-docs-agent` · no sign-in · 100% up · ~710 tokens  
   I do everything related to Google Docs
 - [Google Docs Migration (ClonePartner Express)](https://contextdog.com/s/com.clonepartner/google-docs-migration) - `https://google.clonepartner.com/mcp` · oauth sign-in · 100% up  
   Move pages into Google Docs from Confluence or Quip. Free sample first.
@@ -612,7 +612,7 @@ More, ranked live: [Trello MCP servers](https://contextdog.com/t/trello)
 
 - [ClickUp Serviteur MCP](https://contextdog.com/s/io.github.cryogenized-spec/clickup-serviteur-mcp) - `https://{worker_hostname}/mcp` · unknown  
   Self-hosted OAuth-protected ClickUp MCP server for tasks, comments, Docs and workspace operations.
-- [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) - `https://clickup.usefulapi.io/mcp` · no sign-in · 92% up  
+- [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) - `https://clickup.usefulapi.io/mcp` · no sign-in · 93% up  
   Read teams, spaces, lists and tasks; create, update and comment on tasks and track time.
 
 More, ranked live: [ClickUp MCP servers](https://contextdog.com/t/clickup)
@@ -691,10 +691,10 @@ More, ranked live: [Project management MCP servers](https://contextdog.com/t/pro
 
 - [pdf.net](https://contextdog.com/s/net.pdf/pdf-net-mcp) - `https://mcp.pdf.net/mcp` · oauth sign-in · 100% up  
   Create, convert, organize PDFs
-- [PDF Efforts](https://contextdog.com/s/com.pdfefforts/pdf-tools) - `https://pdfefforts.com/mcp` · no sign-in · 100% up · ~6,400 tokens  
-  Free PDF tools: merge, split, compress, convert, OCR, protect, watermark. No API key.
-- [Clic'n Done PDF](https://contextdog.com/s/com.clicndone.pdf/pdf-tools) - `https://pdf.clicndone.com/mcp/v1` · no sign-in · 100% up · ~7,700 tokens  
-  PDF to Word that keeps the layout, merge, split, compress, OCR, PDF/A and more
+- [PageProof](https://contextdog.com/s/site.chatgpt.alert-crab-1890.pageproof/pdf-extract) - `https://pageproof.alert-crab-1890.chatgpt.site/api/mcp` · no sign-in · 100% up · ~160 tokens  
+  PDF text by page with hashes. 0.005 USDC/Base via x402. No OCR. Check /health for readiness.
+- [KDAN PDF](https://contextdog.com/s/com.kdandoc.mcp/kdan-pdf-mcp) - `https://mcp.kdandoc.com/mcp` · no sign-in · 100% up · ~5,300 tokens  
+  Upload, edit, compress, protect, redact, and compare PDFs with KDAN PDF in Claude and ChatGPT.
 
 More, ranked live: [PDF MCP servers](https://contextdog.com/t/pdf)
 
@@ -721,6 +721,13 @@ More, ranked live: [File conversion MCP servers](https://contextdog.com/t/file-c
 
 More, ranked live: [Zapier MCP servers](https://contextdog.com/t/zapier)
 
+### Workflow automation
+
+- [Tallyfy Workflow Automation](https://contextdog.com/s/com.tallyfy/mcp-server) - `https://mcp.tallyfy.com/` · oauth sign-in · 100% up  
+  Automate tasks, processes, and approvals with AI.
+
+More, ranked live: [Workflow automation MCP servers](https://contextdog.com/t/workflow-automation)
+
 ### n8n
 
 - [NodeQuest — n8n automation game](https://contextdog.com/s/io.nodequest/nodequest) - `https://nodequest.io/mcp` · no sign-in · 100% up · ~1,500 tokens  
@@ -734,12 +741,12 @@ More, ranked live: [n8n MCP servers](https://contextdog.com/t/n8n)
 
 ### WordPress
 
-- [THTheme WordPress Telemetry](https://contextdog.com/s/net.ththeme/wordpress-telemetry) - `https://ththeme.net/mcp` · no sign-in · 100% up · ~3,200 tokens  
-  WordPress.org maintenance, stack audits, closed plugins, CVEs, outbound hosts and PHP 8.4 lab.
-- [WPFormation : WordPress en français](https://contextdog.com/s/com.wpformation/wordpress) - `https://wpformation.com/api/mcp/` · no sign-in · 100% up · ~1,700 tokens  
-  Passages WordPress en français à citer, essais documentés, outils d’analyse et prestations.
 - [WordPress by Sprites](https://contextdog.com/s/ai.sprites/wordpress) - `https://mcp.sprites.ai/mcp` · no sign-in · 100% up · ~54,000 tokens  
   WordPress for AI agents: researched posts, page edits and SEO fields as drafts you approve.
+- [Noroxi: CVE, WordPress and Website Security](https://contextdog.com/s/com.noroxi/mcp) - `https://noroxi.com/api/mcp` · no sign-in · 100% up · ~10,000 tokens  
+  CVE lookups, WordPress scans, subdomain takeover checks and website security tests in one MCP server
+- [THTheme WordPress Telemetry](https://contextdog.com/s/net.ththeme/wordpress-telemetry) - `https://ththeme.net/mcp` · no sign-in · 100% up · ~3,200 tokens  
+  WordPress.org maintenance, stack audits, closed plugins, CVEs, outbound hosts and PHP 8.4 lab.
 
 More, ranked live: [WordPress MCP servers](https://contextdog.com/t/wordpress)
 
@@ -778,10 +785,10 @@ More, ranked live: [Stripe MCP servers](https://contextdog.com/t/stripe)
 
 - [Payments AI MCP](https://contextdog.com/s/ai.payments.mor/payments-ai-mcp) - `https://mor.payments.ai/api/mcp` · oauth sign-in · 100% up  
   Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.
+- [ifthenpay Payments MCP](https://contextdog.com/s/com.ifthenpay/payments) - `https://ai.ifthenpay.com/mcp/payments/` · no sign-in · 93% up · ~2,100 tokens  
+  Remote MCP for ifthenpay payments: Multibanco, MB WAY and Payshop.
 - [Lunium — Brazilian PIX and stablecoin payments](https://contextdog.com/s/com.luniumpay/pix-brazilian-payments) - `https://api.luniumpay.com/mcp` · no sign-in · 100% up · ~9,800 tokens  
   Accept Pix in Brazil and settle in USDT/USDC; pay Pix with crypto; verify a Pix with no API key.
-- [Focxle (retired listing): see com.focxle/b2b-agent-negotiation-governance](https://contextdog.com/s/com.focxle/agent-payments-virtual-cards) - `https://focxle.com/api/v1/mcp/cards` · no sign-in · 100% up · ~3,600 tokens  
-  Retired: Focxle no longer issues cards. Use com.focxle/b2b-agent-negotiation-governance.
 
 More, ranked live: [Payments MCP servers](https://contextdog.com/t/payments)
 
@@ -800,8 +807,8 @@ More, ranked live: [Shopify MCP servers](https://contextdog.com/t/shopify)
 
 - [Universal E-Commerce Product Scraper: Any Online Store](https://contextdog.com/s/io.github.jvondev/ecommerce-scraper-mcp) - `https://jvon--ecommerce-universal-scraper.apify.actor/mcp` · api key or token · 100% up  
   MCP server for storefront platform detection and normalized product catalog extraction via Apify.
-- [NovaCopilot E-commerce & digital retail](https://contextdog.com/s/com.exploreworldai.legal/novacopilot-ecommerce) - `https://legal.exploreworldai.com/api/public/mcp/ecommerce` · no sign-in · 100% up · ~560 tokens  
-  Deterministic e-commerce compliance: obligations, risks, sanctions and actions.
+- [AgentDiet E-Commerce & SaaS Product Catalog / Price Extractor](https://contextdog.com/s/dev.agentdiet/shopify-spy) - `https://shopify-spy.agentdiet.dev/mcp` · no sign-in · 100% up · ~760 tokens  
+  Extracts normalized product catalogs, live prices, variants, and availability from online stores.
 - [Universal E-Commerce Price & Stock Monitor](https://contextdog.com/s/io.github.epinto1000-a11y/universal-ecommerce-price-stock-monitor) - `https://eurocomply-data--universal-ecommerce-price-stock-monitor.apify.actor/mcp` · api key or token · 100% up  
   Monitor product prices, discounts, and stock availability via Shopify JSON and Schema.org.
 
@@ -835,17 +842,17 @@ More, ranked live: [Salesforce MCP servers](https://contextdog.com/t/salesforce)
   Contacts, companies and deals, with every email, call and meeting on one record. Pay per action.
 - [Obriym CRM](https://contextdog.com/s/com.obriym-crm/mcp) - `https://obriym-crm.com/api/mcp` · no sign-in · 100% up · ~120,000 tokens  
   Operate Obriym CRM from your AI assistant: leads, deals, orders, catalog, stock, marketplaces.
-- [Sidetrip demo: Less Annoying CRM](https://contextdog.com/s/ai.sidetrip.connect/lacrm) - `https://demo-lacrm.sidetrip.ai/mcp` · no sign-in · 100% up · ~380 tokens  
-  Unofficial read-only CRM demo on a seeded sample account. Built by Sidetrip Connect.
+- [Add to CRM](https://contextdog.com/s/com.addtocrm/crm) - `https://mcp.addtocrm.com/mcp` · no sign-in · 100% up · ~4,700 tokens  
+  Find work contact details and add people and companies to your own CRM.
 
 More, ranked live: [CRM MCP servers](https://contextdog.com/t/crm)
 
 ### Zendesk
 
-- [Zendesk Migration (ClonePartner Express)](https://contextdog.com/s/com.clonepartner/zendesk-migration) - `https://zendesk.clonepartner.com/mcp` · oauth sign-in · 100% up  
-  Move tickets into Zendesk from Freshdesk, Intercom, Help Scout and 13 more. Free sample first.
 - [Swifteq MCP Server for Zendesk](https://contextdog.com/s/com.swifteq/zendesk-mcp-server) - `https://mcp.swifteq.com/api/mcp/mcp` · oauth sign-in · 100% up  
   Connect Claude, ChatGPT or any AI assistant to Zendesk tickets, CSAT, macros and Help Center.
+- [Zendesk Migration (ClonePartner Express)](https://contextdog.com/s/com.clonepartner/zendesk-migration) - `https://zendesk.clonepartner.com/mcp` · oauth sign-in · 100% up  
+  Move tickets into Zendesk from Freshdesk, Intercom, Help Scout and 13 more. Free sample first.
 - [Zendesk API (unofficial)](https://contextdog.com/s/dev.octri/zendesk) - `https://api.octri.dev/api/v1/public/mcp/6b1341f0f46df82da963978e/mcp` · oauth sign-in · 100% up  
   Unofficial. All 693 Zendesk API operations as tools, with approval prompts. By Octri.
 
@@ -867,23 +874,23 @@ More, ranked live: [Customer support MCP servers](https://contextdog.com/t/custo
 
 ### QuickBooks
 
+- [QuickBooks Desktop via Conductor](https://contextdog.com/s/is.conductor/quickbooks-desktop) - `https://mcp.conductor.is/` · oauth sign-in · 100% up  
+  The best QuickBooks Desktop MCP server on the planet: every operation on every record type
 - [DeepLedger for QuickBooks Desktop](https://contextdog.com/s/ai.deepledger/quickbooks-desktop) - `https://mcp.deepledger.ai/quickbooks-desktop/mcp` · oauth sign-in · 100% up  
   Connect QuickBooks Desktop to Claude, ChatGPT, Grok: bills, invoices, payments, journals and reports
 - [DeepLedger for QuickBooks Online](https://contextdog.com/s/ai.deepledger/quickbooks-online) - `https://mcp.deepledger.ai/quickbooks-online/mcp` · oauth sign-in · 100% up  
   Connect QuickBooks Online to Claude, ChatGPT, Grok: bills, expenses, invoices, journals and reports
-- [Logistify for QuickBooks Desktop](https://contextdog.com/s/ai.logistify/quickbooks-desktop) - `https://mcp.logistify.ai/quickbooks-desktop/mcp` · oauth sign-in · 100% up  
-  Read QuickBooks Desktop data; after your yes, create sales orders and approve PO dates and payments
 
 More, ranked live: [QuickBooks MCP servers](https://contextdog.com/t/quickbooks)
 
 ### Xero
 
+- [AI Agent Connector by Meridian](https://contextdog.com/s/com.pilot.meridian/xero-connector) - `https://xero-connector.meridian.pilot.com/mcp` · oauth sign-in · 100% up  
+  Connect Xero to AI agents with secure read or write access across multiple organisations.
 - [DeepLedger for Xero](https://contextdog.com/s/ai.deepledger/xero) - `https://mcp.deepledger.ai/xero/mcp` · oauth sign-in · 100% up  
   Connect Xero to Claude, ChatGPT, Grok: record bills, expenses, invoices, payments, journals, reports
 - [Xero (Universal MCP)](https://contextdog.com/s/app.universalmcp/xero) - `https://api.universalmcp.app/mcp/xero` · oauth sign-in · 100% up  
   Connect Xero to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.
-- [Kipper for Xero](https://contextdog.com/s/com.kipper/xero) - `https://mcp.kipper.com/xero/mcp` · oauth sign-in · 100% up  
-  Read-only by architecture: ask AI about your Xero data, across multiple entities at once.
 
 More, ranked live: [Xero MCP servers](https://contextdog.com/t/xero)
 
@@ -935,8 +942,8 @@ More, ranked live: [Twilio MCP servers](https://contextdog.com/t/twilio)
   Send WhatsApp, SMS, email or voice to a business with the compliance gate enforced.
 - [Przypominamy.com SMS](https://contextdog.com/s/io.github.pawelmamcarz/przypominamy) - `https://mcp.przypominamy.com/mcp` · no sign-in · 100% up · ~7,600 tokens  
   Polish SMS & voice gateway for AI agents: send SMS/TTS, pricing, buy credits, contacts, reports.
-- [SMS Vert Pro](https://contextdog.com/s/com.smsvertpro/mcp) - `https://www.smsvertpro.com/mcp/` · no sign-in · 100% up · ~2,100 tokens  
-  French SMS platform for AI agents: bulk & scheduled SMS, OTP, delivery reports, replies, STOP list.
+- [Jojapi Sms Verify](https://contextdog.com/s/com.jojapi/sms-verify) - `https://mcp.jojapi.com/sms-verify` · no sign-in · 100% up · ~590 tokens  
+  SMS Verify: SMS Verify API is a secure and easy-to-integrate service that sends verification codes.
 
 More, ranked live: [SMS MCP servers](https://contextdog.com/t/sms)
 
@@ -1004,23 +1011,23 @@ More, ranked live: [Web analytics MCP servers](https://contextdog.com/t/analytic
 
 ### Google Ads
 
+- [Google Ads + Meta Ads + SEO/GEO MCP](https://contextdog.com/s/io.github.irinabuht12-oss/google-meta-ads-ga4-mcp) - `https://connector.get-ryze.ai/mcp` · oauth sign-in · 100% up  
+  Google Ads, Meta Ads, Google Analytics (GA4) & Search Console MCP server by Ryze AI
 - [Google Ads (Sprites)](https://contextdog.com/s/ai.sprites/google-ads) - `https://mcp.sprites.ai/mcp` · no sign-in · 100% up · ~54,000 tokens  
   Read and change Google Ads campaigns, keywords and budgets. Every change waits for your approval.
 - [ADS MCP](https://contextdog.com/s/io.github.anderseen-digital/google-ads-mcp) - `https://www.adsmcp.net/mcp.ashx` · no sign-in · 100% up · ~17,000 tokens  
   Google Ads, Search Console and GA4 for Claude and ChatGPT. Build and manage campaigns by chat.
-- [Google Ads Transparency Scraper](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/google-ads-transparency-scraper) - `https://pom-data-api.pomlabs.workers.dev/mcp/google-ads` · no sign-in · 100% up · ~17,000 tokens  
-  Ads any advertiser runs on Google (Search, YouTube, Display) by advertiser or domain (Trawlyard)
 
 More, ranked live: [Google Ads MCP servers](https://contextdog.com/t/google-ads)
 
 ### Meta Ads
 
-- [Meta Ads MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/facebook-ads) - `https://facebook-ads.insightfulmcp.com/` · oauth sign-in · 100% up  
-  Hosted Meta Ads MCP server for Claude, ChatGPT and Cursor, with each action switched per account.
 - [Meta Ads (Sprites)](https://contextdog.com/s/ai.sprites/meta-ads) - `https://mcp.sprites.ai/mcp` · no sign-in · 100% up · ~54,000 tokens  
   Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards.
-- [Meta Ads](https://contextdog.com/s/click.myagents/meta-ads) - `https://meta-ads.mcp.myagents.click/mcp` · oauth sign-in · 100% up  
-  Spend, campaigns, ad sets and ads on Facebook and Instagram; pause and adjust with approval
+- [NotFair-MetaAds](https://contextdog.com/s/io.github.nowork-studio/notfair-meta-ads) - `https://notfair.co/api/mcp/meta_ads` · oauth sign-in · 100% up  
+  Meta Ads MCP (Facebook + Instagram) - analyze performance, manage budgets, pause campaigns.
+- [Meta Ads MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/facebook-ads) - `https://facebook-ads.insightfulmcp.com/` · oauth sign-in · 100% up  
+  Hosted Meta Ads MCP server for Claude, ChatGPT and Cursor, with each action switched per account.
 
 More, ranked live: [Meta Ads MCP servers](https://contextdog.com/t/meta-ads)
 
@@ -1037,12 +1044,12 @@ More, ranked live: [LinkedIn MCP servers](https://contextdog.com/t/linkedin)
 
 ### X (Twitter)
 
+- [Twitter/X Search Tweets & Followers MCP (TwitterAPI.io)](https://contextdog.com/s/io.twitterapi/twitter-x-search-tweets-followers) - `https://mcp.twitterapi.io/v1/mcp` · no sign-in · 100% up · ~2,600 tokens  
+  Hosted TwitterAPI.io MCP: read-only Twitter/X search, users, followers, replies, quotes, trends.
 - [Jojapi X Twitter](https://contextdog.com/s/com.jojapi/x-twitter) - `https://mcp.jojapi.com/x` · no sign-in · 100% up · ~16,000 tokens  
   X (twitter): x, xapi, Twitter, twitter api, twitters ,tweets, tw, twttr, FollowerIds, friendsIds.
 - [Jojapi Twitter](https://contextdog.com/s/com.jojapi/twitter) - `https://mcp.jojapi.com/twitter` · no sign-in · 100% up · ~4,100 tokens  
   X (formerly Twitter): X (formerly Twitter) public and private data API for search, posts (Tweets).
-- [Twitter / X data for agents](https://contextdog.com/s/sh.fetcher.twitter/mcp) - `https://twitter.fetcher.sh/mcp` · no sign-in · 100% up · ~1,900 tokens  
-  15 Twitter / X endpoints. Pay per call in USDC via x402.
 
 More, ranked live: [X (Twitter) MCP servers](https://contextdog.com/t/twitter)
 
@@ -1059,34 +1066,34 @@ More, ranked live: [Reddit MCP servers](https://contextdog.com/t/reddit)
 
 ### YouTube
 
-- [YouTube data for agents](https://contextdog.com/s/sh.fetcher.youtube/mcp) - `https://youtube.fetcher.sh/mcp` · no sign-in · 100% up · ~2,200 tokens  
-  15 YouTube endpoints. Pay per call in USDC via x402.
+- [HasData YouTube](https://contextdog.com/s/com.hasdata/youtube) - `https://mcp.hasdata.com/mcp?apis=youtube` · no sign-in · 100% up · ~2,900 tokens  
+  YouTube search, video, channel, transcript and comment data as JSON. No Google Cloud project.
 - [YouTube Transcript AI](https://contextdog.com/s/ai.youtube-transcript/youtube-transcript) - `https://youtube-transcript.ai/mcp` · no sign-in · 100% up · ~3,800 tokens  
   Read YouTube transcripts and search what people say across 425k videos. Free API key.
-- [YouTube Transcript + YouTube Search MCP](https://contextdog.com/s/com.getyoutubetranscript/youtube-transcript-and-youtube-search) - `https://getyoutubetranscript.com/api/mcp` · no sign-in · 100% up · ~3,400 tokens  
-  YouTube transcripts, search, channel browsing, and playlists for AI agents via MCP.
+- [YouTube data for agents](https://contextdog.com/s/sh.fetcher.youtube/mcp) - `https://youtube.fetcher.sh/mcp` · no sign-in · 100% up · ~2,200 tokens  
+  15 YouTube endpoints. Pay per call in USDC via x402.
 
 More, ranked live: [YouTube MCP servers](https://contextdog.com/t/youtube)
 
 ### Instagram
 
+- [HasData Instagram](https://contextdog.com/s/com.hasdata/instagram) - `https://mcp.hasdata.com/mcp?apis=instagram` · no sign-in · 100% up · ~2,700 tokens  
+  Public Instagram profiles, posts, reels, comments, popular Reels, trends and locations as JSON.
+- [UpGrow Instagram Growth](https://contextdog.com/s/com.upgrow/instagram-growth) - `https://www.upgrow.com/mcp` · no sign-in · 100% up · ~490 tokens  
+  UpGrow Instagram growth MCP server: plans, one-time shop, free Instagram tools and blog search.
 - [Jojapi Instagram Scraper](https://contextdog.com/s/com.jojapi/instagram-scraper) - `https://mcp.jojapi.com/instagram-scraper` · no sign-in · 100% up · ~3,800 tokens  
   Instagram Scraper: 🔥 Get a lot of information from Instagram consistently and quickly!.
-- [Klupt Instagram API](https://contextdog.com/s/io.klupt/instagram) - `https://api.klupt.io/mcp` · no sign-in · 100% up · ~6,600 tokens  
-  Instagram followers and following in real newest-first order, plus profiles, posts and reels.
-- [Instagram data for agents](https://contextdog.com/s/sh.fetcher.instagram/mcp) - `https://instagram.fetcher.sh/mcp` · no sign-in · 100% up · ~2,100 tokens  
-  16 Instagram endpoints. Pay per call in USDC via x402.
 
 More, ranked live: [Instagram MCP servers](https://contextdog.com/t/instagram)
 
 ### TikTok
 
+- [HasData TikTok](https://contextdog.com/s/com.hasdata/tiktok) - `https://mcp.hasdata.com/mcp?apis=tiktok` · no sign-in · 100% up · ~1,700 tokens  
+  Public TikTok profiles, videos, comments, transcripts and search as JSON. No developer account.
+- [HasData TikTok Shop](https://contextdog.com/s/com.hasdata/tiktok-shop) - `https://mcp.hasdata.com/mcp?apis=tiktok_shop` · no sign-in · 100% up · ~1,100 tokens  
+  TikTok Shop US product search, product details, category listings and seller stores, as JSON.
 - [TikTok Ads (Sprites)](https://contextdog.com/s/ai.sprites/tiktok-ads) - `https://mcp.sprites.ai/mcp` · no sign-in · 100% up · ~54,000 tokens  
   Read and manage TikTok Ads campaigns and reports from your AI client, with approvals.
-- [TopTik — TikTok data](https://contextdog.com/s/app.toptik/tiktok) - `https://mcp.toptik.app/mcp` · no sign-in · 100% up · ~5,400 tokens  
-  TikTok data for agents: videos, creators, comments, search, transcripts. 25 tools, pay per call.
-- [Scraptik Tiktok](https://contextdog.com/s/com.scraptik/tiktok) - `https://mcp.scraptik.com/mcp` · no sign-in · 100% up · ~3,600 tokens  
-  Unofficial TikTok API & scraper: creator analytics, video data, comments, search. x402, no API key.
 
 More, ranked live: [TikTok MCP servers](https://contextdog.com/t/tiktok)
 
@@ -1096,30 +1103,28 @@ More, ranked live: [TikTok MCP servers](https://contextdog.com/t/tiktok)
   Search 17,000+ live tech jobs by keyword across 114+ unicorns & Greenhouse, Ashby, Lever, Workable.
 - [Unified 6-ATS Jobs, Salary & Hiring Intelligence MCP Server](https://contextdog.com/s/io.github.yun87457-web/ats-jobs-hiring-intel-mcp) - `https://spiky-closet--ats-jobs-hiring-intel.apify.actor/mcp` · api key or token · 100% up  
   6-ATS Go MCP (Ashby/Greenhouse/Lever/Workday/SmartRecruiters/BambooHR): salary & JD tech signals.
-- [Company Signals: startup jobs & hiring data](https://contextdog.com/s/io.github.TikTop-Data/company-signals) - `https://redfoxscout--company-signals-mcp.apify.actor/mcp` · api key or token · 100% up  
-  Search 260,000+ open jobs at 8,000+ companies, list any company's open roles live, detect its ATS.
 
 More, ranked live: [Hiring and jobs MCP servers](https://contextdog.com/t/hiring)
 
 ### x402 payments
 
+- [Celo x402 Facilitator](https://contextdog.com/s/org.celo/x402-facilitator) - `https://api.x402.celo.org/mcp` · no sign-in · 100% up · ~1,300 tokens  
+  Check supported assets and verify x402 payments on Celo
 - [ScorpTech x402 API](https://contextdog.com/s/com.it.scorptech/x402) - `https://scorptech.it.com/api/x402/mcp` · no sign-in · 100% up · ~110,000 tokens  
   1,014 x402 pay-per-call tools, USDC on Solana or Base: web, security/OSINT, SEC data, Solana/EVM
 - [OLEG x402 Audit Tools](https://contextdog.com/s/io.github.foredstudio/oleg-x402-tools) - `https://x402.fored.id/mcp` · no sign-in · 100% up · ~52,000 tokens  
   Remote x402 v2.60 & Tempo MPP Base USDC MCP: 366 paid Web3, DeFi, DNS/TLS, OpenAPI & DevSecOps APIs.
-- [Apexfaucet Apex X402](https://contextdog.com/s/xyz.apexfaucet/apex-x402) - `https://apexfaucet.xyz/api/mcp` · no sign-in · 100% up · ~89,000 tokens  
-  APEX x402: 455 MCP tools for agents - crypto alpha, token safety, web reads, chain data, bridge.
 
 More, ranked live: [x402 payments MCP servers](https://contextdog.com/t/x402)
 
 ### Job search
 
-- [Metaintro Job Search](https://contextdog.com/s/com.metaintro/job-search) - `https://www.metaintro.com/api/mcp/public` · no sign-in · 100% up · ~3,300 tokens  
-  Search live jobs, read postings, and look up how employers hire and pay. Free, no sign-in.
+- [Mega Ultimate Job Search](https://contextdog.com/s/site.chatgpt.wildoakdigital.mega-ultimate-job-search/mega-ultimate-job-search) - `https://mega-ultimate-job-search.wildoakdigital.chatgpt.site/connect/mcp` · no sign-in · 100% up · ~1,700 tokens  
+  Search remote, hybrid and on-site jobs by role, location, employer and advertised pay.
 - [WhatJobs Job Search](https://contextdog.com/s/com.whatjobs.mcp/job-search) - `https://mcp.whatjobs.com/mcp` · no sign-in · 100% up · ~4,000 tokens  
   Search live WhatJobs jobs, salaries and hiring companies in 58 countries from AI assistants.
-- [Jobo Job Search](https://contextdog.com/s/world.jobo/job-search) - `https://jobs-mcp.jobo.world/mcp` · no sign-in · 100% up · ~3,800 tokens  
-  Search a live index of millions of open jobs from employer career sites and 200+ ATS platforms.
+- [Metaintro Job Search](https://contextdog.com/s/com.metaintro/job-search) - `https://www.metaintro.com/api/mcp/public` · no sign-in · 100% up · ~3,300 tokens  
+  Search live jobs, read postings, and look up how employers hire and pay. Free, no sign-in.
 
 More, ranked live: [Job search MCP servers](https://contextdog.com/t/job-search)
 
@@ -1136,11 +1141,11 @@ More, ranked live: [Lead generation MCP servers](https://contextdog.com/t/lead-g
 
 ### Email verification
 
-- [Email List Validation Email Verification](https://contextdog.com/s/com.emaillistvalidation/email-verification) - `https://app.emaillistvalidation.com/mcp` · no sign-in · 100% up · ~860 tokens  
+- [MailTester Ninja](https://contextdog.com/s/ninja.mailtester/email-verification) - `https://mcp.mailtester.ninja/mcp` · no sign-in · 100% up · ~440 tokens  
+  Verify email addresses live against their mail server and find work emails. Nothing stored.
+- [MailTester Email Verification](https://contextdog.com/s/com.mailtester/email-verification) - `https://app.mailtester.com/mcp` · no sign-in · 100% up · ~860 tokens  
   Verify emails (valid/invalid/risky/unknown): MX, SMTP, catch-all, disposable. Free agent key.
-- [EmailVerifyFast](https://contextdog.com/s/com.emailverifyfast/email-verification) - `https://mcp.emailverifyfast.com/mcp` · no sign-in · 100% up · ~890 tokens  
-  Verify email addresses and lists (valid, invalid, catch-all) with EmailVerifyFast.
-- [Qualisend Email Verification](https://contextdog.com/s/com.qualisend/email-verification) - `https://app.qualisend.com/api/mcp` · no sign-in · 100% up · ~1,900 tokens  
+- [Qualisend Email Verification](https://contextdog.com/s/com.qualisend/email-verification) - `https://app.qualisend.com/api/mcp` · no sign-in · 100% up · ~4,200 tokens  
   Verify email addresses and clean lists to improve deliverability and sender reputation.
 
 More, ranked live: [Email verification MCP servers](https://contextdog.com/t/email-verification)
@@ -1169,12 +1174,12 @@ More, ranked live: [Sanctions screening MCP servers](https://contextdog.com/t/sa
 
 ### Insurance
 
-- [Delegance Commercial Insurance](https://contextdog.com/s/com.delegancebrokerage/insurance) - `https://portal.delegancebrokerage.com/api/mcp` · no sign-in · 100% up · ~13,000 tokens  
-  Your company's commercial insurance: policies, coverage, certificates, quotes and claims.
-- [Hutsenpiller Insurance: Manage Your Account or Compare Tennessee Quotes](https://contextdog.com/s/com.hutins.my/insurance-quotes) - `https://my.hutins.com/mcp` · no sign-in · 100% up · ~5,300 tokens  
-  Clients: let your AI manage your Hutsenpiller account. Shoppers: compare TN auto, home, flood, life.
-- [AI Agent Liability Insurance](https://contextdog.com/s/com.johalinsurancebrokers/ai-liability-insurance) - `https://johalinsurancebrokers.com/mcp` · no sign-in · 100% up · ~6,600 tokens  
-  Quote AI agent liability insurance (Tech E&O + AI coverage) from a licensed US insurance broker.
+- [The Zebra](https://contextdog.com/s/com.thezebra/insurance) - `https://api.thezebra.com/mcp` · no sign-in · 100% up · ~2,500 tokens  
+  Compare car insurance quotes from top carriers and buy online with The Zebra, the comparison site.
+- [Jerry Insurance](https://contextdog.com/s/ai.jerry/insurance) - `https://mcp.jerry.ai/mcp` · no sign-in · 100% up · ~9,700 tokens  
+  Compare and buy US car, home and renters insurance from 100+ insurers. Sign-in required.
+- [BackNine Life Insurance](https://contextdog.com/s/com.back9ins/life-insurance) - `https://app.back9ins.com/api/v1/mcp/public` · no sign-in · 100% up · ~4,900 tokens  
+  Compare life insurance quotes and start electronic applications with BackNine.
 
 More, ranked live: [Insurance MCP servers](https://contextdog.com/t/insurance)
 
@@ -1209,12 +1214,12 @@ More, ranked live: [Phone number lookup MCP servers](https://contextdog.com/t/ph
 
 ### Amazon
 
+- [HasData Amazon](https://contextdog.com/s/com.hasdata/amazon) - `https://mcp.hasdata.com/mcp?apis=amazon` · no sign-in · 100% up · ~2,000 tokens  
+  Amazon keyword search, product details, seller profiles and seller catalogues, as structured JSON.
 - [Webotee Amazon Product Research MCP](https://contextdog.com/s/com.webotee/amazon-product-research-mcp) - `https://app.webotee.com/mcp` · no sign-in · 100% up · ~35,000 tokens  
   Amazon brand, seller, niche & buy-box intelligence inside your own Claude or ChatGPT.
 - [Apiguru Amazon Data](https://contextdog.com/s/app.apiguru/amazon-data) - `https://mcp.apiguru.app/mcp` · no sign-in · 100% up · ~14,000 tokens  
   Live Amazon product, review, search, deal, offer/stock and seller data across 23 marketplaces.
-- [Amazon MCP](https://contextdog.com/s/ai.wondel/amazon) - `https://mcp.wondel.ai/amazon/mcp` · no sign-in · 100% up · ~3,500 tokens  
-  Amazon search in 22 country stores, cross-store price comparison, one product's offers, all in PLN.
 
 More, ranked live: [Amazon MCP servers](https://contextdog.com/t/amazon)
 
@@ -1242,12 +1247,12 @@ More, ranked live: [Patents MCP servers](https://contextdog.com/t/patents)
 
 ### Restaurants
 
+- [Foodeist](https://contextdog.com/s/com.foodeist/restaurants) - `https://foodeist.com/mcp` · no sign-in · 98% up · ~1,200 tokens  
+  Restaurant guide: best restaurants by city and cuisine, nearby search, ratings, hours, menus.
 - [TableSpark Restaurants](https://contextdog.com/s/uk.tablespark/restaurants) - `https://mcp.tablespark.uk/mcp` · no sign-in · 100% up · ~2,700 tokens  
   Find UK independent restaurants, menus, hours and live tables; book or order on their own site.
 - [LoafLoaf Toronto Restaurants](https://contextdog.com/s/com.loafloaf/toronto-restaurants) - `https://www.loafloaf.com/mcp` · no sign-in · 100% up · ~1,600 tokens  
   Toronto and GTA restaurant search, menus, CAD prices, hours, awards and reservation links.
-- [Manjar da Villa · Restaurant in Lousã](https://contextdog.com/s/pt.manjardavilla/restaurant) - `https://manjardavilla.pt/mcp` · no sign-in · 100% up · ~450 tokens  
-  Official menus, daily specials, hours and contacts. Restaurant in Lousã, Portugal. PT/EN.
 
 More, ranked live: [Restaurants MCP servers](https://contextdog.com/t/restaurants)
 
@@ -1255,17 +1260,15 @@ More, ranked live: [Restaurants MCP servers](https://contextdog.com/t/restaurant
 
 - [SportsTix – sport events and tickets in Australia](https://contextdog.com/s/au.com.sportstix/events) - `https://sportstix.com.au/hs/serverless/mcp?brand=sportstix` · no sign-in · 100% up · ~350 tokens  
   Games and sport events on sale in Australia (AFL, NRL, cricket, tennis and more) and where to buy.
-- [Ticker MCP: Event Ticket Market Data](https://contextdog.com/s/com.findticker/ticker) - `https://api.findticker.com/mcp` · oauth sign-in · 100% up  
-  Ticket market data for brokers: completed sales by section and row, seat history, primary vs resale.
 
 More, ranked live: [Events and tickets MCP servers](https://contextdog.com/t/event-tickets)
 
 ### PostHog
 
-- [PostHog](https://contextdog.com/s/com.posthog/mcp) - `https://mcp.posthog.com/mcp` · oauth sign-in · 100% up  
-  Query analytics, manage feature flags and experiments, and investigate errors in PostHog.
 - [PostHog MCP Server](https://contextdog.com/s/io.github.PostHog/mcp) - `https://mcp.posthog.com/mcp` · oauth sign-in · 100% up  
   Official PostHog MCP Server for product analytics, feature flags, experiments, and more.
+- [PostHog](https://contextdog.com/s/com.posthog/mcp) - `https://mcp.posthog.com/mcp` · oauth sign-in · 100% up  
+  Query analytics, manage feature flags and experiments, and investigate errors in PostHog.
 - [PostHog by Sprites](https://contextdog.com/s/ai.sprites/posthog) - `https://mcp.sprites.ai/mcp` · no sign-in · 100% up · ~54,000 tokens  
   PostHog for marketing agents: funnels and retention by campaign, beside the ad spend.
 
@@ -1275,7 +1278,7 @@ More, ranked live: [PostHog MCP servers](https://contextdog.com/t/posthog)
 
 - [Klaviyo MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/klaviyo) - `https://klaviyo.insightfulmcp.com/` · oauth sign-in · 100% up  
   Hosted Klaviyo MCP server for Claude, ChatGPT and Cursor, with each action switched per account.
-- [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) - `https://klaviyo.usefulapi.io/mcp` · no sign-in · 92% up  
+- [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) - `https://klaviyo.usefulapi.io/mcp` · no sign-in · 93% up  
   Read lists, profiles, campaigns and flows, and create lists or update profiles in Klaviyo.
 
 More, ranked live: [Klaviyo MCP servers](https://contextdog.com/t/klaviyo)
@@ -1306,10 +1309,10 @@ More, ranked live: [eBay MCP servers](https://contextdog.com/t/ebay)
 
 - [Meta Social Technologies MCP](https://contextdog.com/s/io.github.facebook/devtools) - `https://mcp.facebook.com/devtools` · oauth sign-in · 100% up  
   Manage Meta apps: creation, configuration, webhooks, permissions, compliance, and App Review.
-- [Facebook Page Posts Scraper - Reactions, Comments, Shares](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/facebook-page-posts-scraper) - `https://pom-data-api.pomlabs.workers.dev/mcp/facebook-posts` · no sign-in · 100% up · ~7,600 tokens  
-  Get the public posts of any Facebook page: text, date, link, total reactions and each reaction
 - [HasData Facebook](https://contextdog.com/s/com.hasdata/facebook) - `https://mcp.hasdata.com/mcp?apis=facebook` · no sign-in · 100% up · ~890 tokens  
   Public Facebook pages, profiles and Reels as JSON, with followers, contacts, posts and Reel views.
+- [Facebook Page Posts Scraper - Reactions, Comments, Shares](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/facebook-page-posts-scraper) - `https://pom-data-api.pomlabs.workers.dev/mcp/facebook-posts` · no sign-in · 100% up · ~7,600 tokens  
+  Get the public posts of any Facebook page: text, date, link, total reactions and each reaction
 
 More, ranked live: [Facebook MCP servers](https://contextdog.com/t/facebook)
 
@@ -1364,21 +1367,21 @@ More, ranked live: [Social media scheduling MCP servers](https://contextdog.com/
 
 ### Influencer marketing
 
+- [HypeAuditor – Influencer Research & Competitor Analysis](https://contextdog.com/s/com.hypeauditor/hypeauditor) - `https://mcp.hypeauditor.com/mcp` · oauth sign-in · 100% up  
+  Research competitors' creators, then find and vet influencers on Instagram, YouTube and TikTok.
 - [The Influencer AI](https://contextdog.com/s/ai.theinfluencer/the-influencer-ai) - `https://www.theinfluencer.ai/api/mcp` · oauth sign-in · 100% up  
   Create AI influencers and make their photos and talking videos, with the same face every time.
 - [1stCollab](https://contextdog.com/s/com.1stcollab/influencers) - `https://mcp.1stcollab.com/mcp` · oauth sign-in · 100% up  
   Manage influencer campaigns, negotiations, contracts, and creator content on 1stCollab.
-- [EPICSTARS — Influencer Campaigns](https://contextdog.com/s/com.epicstars/influencer-campaigns) - `https://mcp.epicstars.com/` · oauth sign-in · 100% up  
-  Draft influencer campaign briefs, submit them for moderation and read creator applications.
 
 More, ranked live: [Influencer marketing MCP servers](https://contextdog.com/t/influencers)
 
 ### Coupons and deals
 
+- [CartMavo Coupons](https://contextdog.com/s/com.cartmavo/coupons) - `https://mcp.cartmavo.com/mcp` · no sign-in · 96% up · ~1,600 tokens  
+  Coupon codes tested at real store checkouts for 2,000+ US stores. Find, check and compare codes.
 - [CouponCheck by Papyras Coupons](https://contextdog.com/s/com.papyrascoupons/coupons) - `https://papyrascoupons.com/mcp` · no sign-in · 100% up · ~2,000 tokens  
   Live coupon codes for 9,500+ stores: conditions, end dates, verification and shopper reports.
-- [CartMavo Coupons](https://contextdog.com/s/com.cartmavo/coupons) - `https://mcp.cartmavo.com/mcp` · no sign-in · 95% up · ~1,600 tokens  
-  Coupon codes tested at real store checkouts for 2,000+ US stores. Find, check and compare codes.
 - [DiscountHub - Deals & Promo Codes](https://contextdog.com/s/uz.discounthub/deals-and-coupons) - `https://mcp.discounthub.uz/mcp` · no sign-in · 100% up · ~1,600 tokens  
   Find real discounts, promo codes and online deals with DiscountHub MCP.
 
@@ -1423,17 +1426,17 @@ More, ranked live: [Credit cards MCP servers](https://contextdog.com/t/credit-ca
   Credit card payoff, mortgages, refinancing, 401(k), rent vs buy. Every rule and default is cited.
 - [Cove — Personal Finance](https://contextdog.com/s/ai.usecove/cove) - `https://api.usecove.ai/mcp` · oauth sign-in · 100% up  
   Read-only access to your Cove finances: accounts, spending, transactions and recurring bills.
-- [Broc — Personal Finance, Bank CSV, Budget & Savings (Clara & Clive)](https://contextdog.com/s/fi.broc/personal-finance-bank-csv-budget-ireland) - `https://mcp.broc.fi/mcp` · no sign-in · 100% up · ~5,600 tokens  
-  Audit bank CSVs, map Sankey cash flows, compare Irish bills & run 8 Broc Data Lab calculators.
+- [Alternomy: Swedish personal-finance calculators](https://contextdog.com/s/com.alternomy/calculators) - `https://alternomy.com/api/mcp` · no sign-in · 100% up · ~10,000 tokens  
+  12 Swedish personal-finance calculators, 2026 tax rules: housing, mortgages, loans, cars, saving
 
 More, ranked live: [Personal finance MCP servers](https://contextdog.com/t/personal-finance)
 
 ### Startup funding
 
-- [Ha2ah Startup Funding](https://contextdog.com/s/io.github.aihlp/ha2ah-startup-funding) - `https://api.ha2ah.com/startup-funding/mcp` · no sign-in · 100% up · ~4,300 tokens  
-  startup-funding on ha2ah.com: Accelerating Asia, AngelCentral, BANSEA, Betatron Venture Group…
 - [VCbacked Startup Funding](https://contextdog.com/s/co.vcbacked/startup-funding) - `https://app.vcbacked.co/api/mcp/companies` · no sign-in · 100% up · ~590 tokens  
   Recently funded startups: rounds, amounts, investors, founders and contact details.
+- [Ha2ah Startup Funding](https://contextdog.com/s/io.github.aihlp/ha2ah-startup-funding) - `https://api.ha2ah.com/startup-funding/mcp` · no sign-in · 100% up · ~4,300 tokens  
+  startup-funding on ha2ah.com: Accelerating Asia, AngelCentral, BANSEA, Betatron Venture Group…
 - [SEC EDGAR Form D Startup Funding & Form 4 Insiders MCP](https://contextdog.com/s/io.github.Cetus-Lab/sec-edgar-startup-funding-mcp) - `https://cetus--sec-edgar-startup-funding-insiders-mcp.apify.actor/mcp` · api key or token · 100% up  
   Track US startup Form D VC funding rounds, executive officers & Form 4 insider equity trades.
 
@@ -1452,6 +1455,8 @@ More, ranked live: [Company financials MCP servers](https://contextdog.com/t/com
 
 - [Court cases, citations, judges and dockets, AgentNative data exchange](https://contextdog.com/s/com.cazimedia.agentnative/court-cases-citations-judges-dockets-data) - `https://agentnative.dennery.ai/mcp/courts` · no sign-in · 100% up · ~310 tokens  
   Search court cases, follow citations, see dispositions, judges and dockets. Query fee.
+- [CaseMagic — Federal Court Case Lookup & Monitor](https://contextdog.com/s/io.github.sustany/casemagic) - `https://casemagic.ai/mcp` · no sign-in · 93% up · ~6,100 tokens  
+  Free US federal court case lookup: status, judge, filings, deadlines. Then watch it for new filings.
 - [Malaysia Company Registry & Court Cases](https://contextdog.com/s/io.github.TheCompanyAtlas/malaysia-company-court) - `https://thecompanyatlas.com/mcp/malaysia` · oauth sign-in · 100% up  
   Malaysian company search by name and SSM number, linked to court cases and their parties.
 
@@ -1494,12 +1499,12 @@ More, ranked live: [Immigration MCP servers](https://contextdog.com/t/immigratio
 
 ### Web search
 
+- [Keenable Web Search](https://contextdog.com/s/ai.keenable/web-search) - `https://api.keenable.ai/mcp-public?keenable_title=mcp-registry` · no sign-in · 100% up · ~2,000 tokens  
+  Live web search and clean-markdown page fetch over the Keenable web index.
 - [Web Search & Data API](https://contextdog.com/s/xyz.kadec0/web-search-data-api) - `https://api.kadec0.xyz/mcp` · no sign-in · 100% up · ~5,200 tokens  
   Web search, scraping, Google Trends and data lookups. Paid per call in USDC on Base via x402.
 - [Multi-Engine Web Search](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/multi-engine-web-search) - `https://pom-data-api.pomlabs.workers.dev/mcp/web-search` · no sign-in · 100% up · ~17,000 tokens  
   Google, Bing, Yahoo, DuckDuckGo and Brave results in one call, plus AI answers (Trawlyard)
-- [Jojapi Google Web Search](https://contextdog.com/s/com.jojapi/google-web-search) - `https://mcp.jojapi.com/google-web-search` · no sign-in · 100% up · ~840 tokens  
-  Google Web Search: Google Web Search API. Search the world’s information, including webpages.
 
 More, ranked live: [Web search MCP servers](https://contextdog.com/t/web-search)
 
@@ -1507,10 +1512,10 @@ More, ranked live: [Web search MCP servers](https://contextdog.com/t/web-search)
 
 - [Diogenes Web Extraction & Markdown Engine MCP](https://contextdog.com/s/io.github.stand-out-of-my-sun/diogenes-web-scraping-engine-mcp) - `https://diogenesgateway.com/mcp/web-scraping-engine` · no sign-in · 100% up · ~3,600 tokens  
   High-performance web extraction, readability markdown compiler, and metadata parser.
+- [HasData Web Scraping](https://contextdog.com/s/com.hasdata/web-scraping) - `https://mcp.hasdata.com/mcp?apis=web_scraping` · no sign-in · 100% up · ~1,400 tokens  
+  Fetch any public web page through managed proxies, with optional JS rendering and extraction rules.
 - [AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)](https://contextdog.com/s/ai.agentapigate/google-serp-web-scraping-domain-search-mcp) - `https://mcp.agentapigate.ai/mcp` · no sign-in · 100% up · ~1,800 tokens  
   75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).
-- [Thenextgennexus Web Scraping MCP Server](https://contextdog.com/s/com.thenextgennexus/web-scraping-mcp-server) - `https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/web-scraping-mcp-server/mcp` · no sign-in · 100% up · ~240 tokens  
-  Website crawling, Google search and Wikipedia lookup as agent tools.
 
 More, ranked live: [Web scraping MCP servers](https://contextdog.com/t/web-scraping)
 
@@ -1560,10 +1565,10 @@ More, ranked live: [PubMed MCP servers](https://contextdog.com/t/pubmed)
 
 ### News
 
-- [Mukoko News](https://contextdog.com/s/io.github.nyuchi/mukoko-news) - `https://news.mukoko.dev/mcp` · no sign-in · 100% up · ~5,000 tokens  
-  Pan-African news & analytics for Zimbabwe and 15 African countries: briefings and trends.
-- [Asha News](https://contextdog.com/s/news.asha/asha-news) - `https://asha.news/api/v1/mcp` · no sign-in · 100% up · ~3,400 tokens  
-  Evidence-first news archive: briefs, breaking news, search, Palestine claims, conflict monitor.
+- [Trend News Agency](https://contextdog.com/s/az.trend/news) - `https://api.trend.az/mcp` · no sign-in · 100% up · ~3,200 tokens  
+  Trend News Agency: search and read 2.6M articles on Azerbaijan, the Caspian and Central Asia.
+- [DiarioBitcoin](https://contextdog.com/s/com.diariobitcoin/news) - `https://www.diariobitcoin.com/mcp` · no sign-in · 100% up · ~1,400 tokens  
+  Spanish crypto, Bitcoin, AI and finance news since 2014. Free search and excerpts, paid full text.
 - [Pollar News](https://contextdog.com/s/news.pollar/pollar-news) - `https://mcp.pollar.news/mcp` · no sign-in · 100% up · ~3,800 tokens  
   Independent European news from Pollar: search, explainers, brief, threads, audio, films. Read-only.
 
@@ -1582,12 +1587,12 @@ More, ranked live: [Weather MCP servers](https://contextdog.com/t/weather)
 
 ### Maps
 
+- [HasData Google Maps](https://contextdog.com/s/com.hasdata/google-maps) - `https://mcp.hasdata.com/mcp?apis=google_maps` · no sign-in · 100% up · ~2,300 tokens  
+  Google Maps places, reviews, contributor history, photos and posts as JSON. No Google Cloud.
 - [ikeytz Einsatzgebiet-Karten](https://contextdog.com/s/com.ikeytz/maps) - `https://maps.ikeytz.com/mcp` · no sign-in · 100% up · ~15,000 tokens  
   Read/Link MCP for maps.ikeytz.com. Public read-only. ai-train=no.
 - [ShowMeOnMap](https://contextdog.com/s/com.showmeonmap/maps) - `https://showmeonmap.com/api/mcp` · no sign-in · 100% up · ~13,000 tokens  
   Ask in plain English, get a rendered, shareable map from live public data. 24 geospatial tools.
-- [Moving Polygons](https://contextdog.com/s/com.movingpolygons/maps) - `https://www.movingpolygons.com/mcp` · no sign-in · 100% up · ~1,700 tokens  
-  Create, edit and publish animated historical maps in your Moving Polygons account.
 
 More, ranked live: [Maps MCP servers](https://contextdog.com/t/maps)
 
@@ -1604,45 +1609,45 @@ More, ranked live: [Geocoding MCP servers](https://contextdog.com/t/geocoding)
 
 ### Flights
 
-- [Agent Flights](https://contextdog.com/s/flights.lowest/agent-flights) - `https://lowest.flights/mcp` · no sign-in · 100% up · ~4,600 tokens  
-  Cheap flights worldwide, with attributed booking links.
+- [Airportia Flight Tracker](https://contextdog.com/s/com.airportia/flight-tracker) - `https://www.airportia.com/mcp` · no sign-in · 100% up · ~870 tokens  
+  Live flight status, airport departures and arrivals, delays and live aircraft positions.
 - [Planetrack Flight Data](https://contextdog.com/s/ai.planetrack/flight-data) - `https://planetrack.ai/mcp` · no sign-in · 100% up · ~1,100 tokens  
   Live flight status, airport boards, aircraft lookups and what is overhead, from PlaneTrack.ai.
-- [Korea Flight MCP](https://contextdog.com/s/io.github.kimnchai/korea-flight-mcp) - `https://korea-flight.kimnchai.com/mcp` · no sign-in · 100% up · ~2,400 tokens  
-  14 Korean airports flight info + Incheon arrival/departure congestion + facility search.
+- [I Know The Pilot](https://contextdog.com/s/au.com.iknowthepilot/flight-deals) - `https://iknowthepilot.com.au/mcp` · no sign-in · 100% up · ~990 tokens  
+  Find curated cheap flight and travel deals from Australia.
 
 More, ranked live: [Flights MCP servers](https://contextdog.com/t/flights)
 
 ### Hotels
 
-- [Guest Logic Hotel PMS](https://contextdog.com/s/ai.guestlogic/hotel-pms) - `https://guestlogic.ai/mcp` · no sign-in · 100% up · ~20,000 tokens  
-  A PMS (Property Management System) for hotels and event spaces, set up by your AI assistant.
-- [PriceRoom](https://contextdog.com/s/com.priceroom/hotel-search) - `https://priceroom.com/api/mcp` · no sign-in · 100% up · ~19,000 tokens  
-  Search hotels, compare prices with other sites and get a booking link. Pay on priceroom.com.
-- [Hotel Mondschein, Stuben am Arlberg](https://contextdog.com/s/com.mondschein/hotel) - `https://mondschein.com/mcp` · no sign-in · 100% up · ~4,200 tokens  
-  Ski hotel, chalet and motel in Stuben am Arlberg: rooms, live prices, dining, events, ski area.
+- [Hotel Booking AI MCP](https://contextdog.com/s/io.github.tourmind-com/hotel-booking-ai-mcp) - `https://api.tourmind.com/mcp/toc` · no sign-in · 100% up · ~7,000 tokens  
+  Consumer hotel search, live rates, booking, order management, and payment via TourMind.
+- [Logis Hotels](https://contextdog.com/s/com.logishotels.mcp/hotels) - `https://mcp.logishotels.com/mcp` · no sign-in · 100% up · ~2,000 tokens  
+  Read-only Logis Hotels catalogue: search, hotel details, amenities, photos, reviews.
+- [Best Western Hotels](https://contextdog.com/s/fr.bestwestern.mcp-hotel/hotels) - `https://mcp-hotel.bestwestern.fr/mcp` · no sign-in · 100% up · ~1,900 tokens  
+  Search Best Western hotels worldwide: descriptions, addresses, contacts, amenities and photos.
 
 More, ranked live: [Hotels MCP servers](https://contextdog.com/t/hotels)
 
 ### Travel
 
+- [Vuelo Travel](https://contextdog.com/s/com.getvuelo/travel) - `https://mcp.getvuelo.com/mcp` · no sign-in · 100% up · ~9,700 tokens  
+  Search and book live flights and hotels. No API key; the traveller confirms on their phone.
 - [SiteCheck Health & Travel](https://contextdog.com/s/io.github.bck-stack/sitecheck-health-travel) - `https://api.healthtravel-api.workers.dev/mcp?ref=registry` · no sign-in · 100% up · ~30,000 tokens  
   121 pay-per-call agent tools: health care, drug, provider and travel data tools. x402
 - [MolTravel](https://contextdog.com/s/com.moltravel/travel) - `https://mcp.moltravel.com/mcp` · no sign-in · 100% up · ~26,000 tokens  
   Aggregated travel MCP — flights, tours, activities, price checks, visas, and more.
-- [Openvan Travel](https://contextdog.com/s/io.github.openvancamp/openvan-travel) - `https://mcp.openvan.camp/mcp` · no sign-in · 100% up · ~11,000 tokens  
-  Vanlife & RV travel: roadbooks with map and GPX, fuel, tolls, ferries, visas, weather. 33 tools
 
 More, ranked live: [Travel MCP servers](https://contextdog.com/t/travel)
 
 ### Real estate
 
-- [USDV Capital — Your Real Estate CFO](https://contextdog.com/s/io.github.USDVCapital/real-estate-cfo) - `https://api.usdvcapital.com/mcp` · no sign-in · 97% up · ~6,800 tokens  
+- [City24.ee - Real Estate marketplace](https://contextdog.com/s/ee.city24/real-estate) - `https://mcp.city24.ee/_mcp` · no sign-in · 100% up · ~520 tokens  
+  Live Estonia real estate listings with search, geo filters, and property metadata.
+- [USDV Capital — Your Real Estate CFO](https://contextdog.com/s/io.github.USDVCapital/real-estate-cfo) - `https://api.usdvcapital.com/mcp` · no sign-in · 98% up · ~6,800 tokens  
   Real estate market intelligence, calculators, and capital advisory for US investors.
 - [Dar — free real-estate tools](https://contextdog.com/s/ink.dar/real-estate-tools) - `https://dar.ink/mcp` · no sign-in · 100% up · ~1,100 tokens  
   Real-estate AI website builder, commission calculator, lease, FAL licence check, listing writer.
-- [DFX Intelligence](https://contextdog.com/s/io.github.Capital-W-Holdings/us-property-parcel-real-estate-debt) - `https://exchange-production-9123.up.railway.app/mcp/core?c=reg` · no sign-in · 100% up · ~7,200 tokens  
-  Private credit: lenders, sponsor financing, credit facilities, BDC holdings, LP allocations. Cited.
 
 More, ranked live: [Real estate MCP servers](https://contextdog.com/t/real-estate)
 
@@ -1659,12 +1664,12 @@ More, ranked live: [Stock market MCP servers](https://contextdog.com/t/stocks)
 
 ### Crypto
 
+- [ChangeNOW](https://contextdog.com/s/io.changenow/crypto-swap) - `https://mcp.changenow.io/mcp` · no sign-in · 100% up · ~2,400 tokens  
+  Quote, create and track cross-chain crypto swaps. Non-custodial exchange, no account, no KYC.
 - [Crypto Pulse](https://contextdog.com/s/io.github.midnight232/crypto-pulse) - `https://cryptopulseapi.com/mcp` · no sign-in · 100% up · ~3,300 tokens  
   Free daily crypto pulse + BTC/ETH/SOL Arena with USDC prizes (x402 Solana)
 - [Crypto Data & Market Analysis Agent](https://contextdog.com/s/io.github.dopionut-jpg/crypto-data-market-analysis) - `https://crypto-asistent.com/mcp` · no sign-in · 100% up · ~3,300 tokens  
   Crypto positioning and macro for agents: funding, open interest, execution cost, volatility
-- [Crypto Market Data](https://contextdog.com/s/io.github.zaffy18/crypto-market-data) - `https://crypto-market-data.zafermemon87.workers.dev/mcp` · no sign-in · 100% up · ~2,100 tokens  
-  Live crypto market data and Hyperliquid wallet reports for AI agents, paid per call with x402.
 
 More, ranked live: [Crypto MCP servers](https://contextdog.com/t/crypto)
 
@@ -1692,12 +1697,12 @@ More, ranked live: [Ethereum MCP servers](https://contextdog.com/t/ethereum)
 
 ### Solana
 
-- [47620 Solana Data](https://contextdog.com/s/io.github.47620-xyz/solana-data) - `https://47620.xyz/mcp` · no sign-in · 100% up · ~5,700 tokens  
-  Pay-per-call Solana data for AI agents over x402: token, account, tx, trending. No signup, no key.
 - [Solana MCP by Vybe](https://contextdog.com/s/io.github.vybenetwork/solana-mcp-vybe) - `https://mcp.vybenetwork.xyz` · no sign-in · 100% up · ~14,000 tokens  
   Solana MCP developer toolkit: wallets, trades, markets, PnL, transfers, onchain, swaps & API tools.
-- [Solana Rent Reclaimer & Token-2022 Risk MCP](https://contextdog.com/s/app.railway.up.chainguard-studio-production/solana-rent-and-token-mcp) - `https://chainguard-studio-production.up.railway.app/mcp` · no sign-in · 100% up · ~5,000 tokens  
-  Reclaim trapped Solana SOL rent (+88% net), check Token-2022 drainers & RugCheck via MCP & x402.
+- [Solana MCP by Vybe](https://contextdog.com/s/io.github.vybenetwork/vybe-solana-api) - `https://docs.vybenetwork.com/mcp` · no sign-in · 100% up · ~1,100 tokens  
+  Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools.
+- [47620 Solana Data](https://contextdog.com/s/io.github.47620-xyz/solana-data) - `https://47620.xyz/mcp` · no sign-in · 100% up · ~5,700 tokens  
+  Pay-per-call Solana data for AI agents over x402: token, account, tx, trending. No signup, no key.
 
 More, ranked live: [Solana MCP servers](https://contextdog.com/t/solana)
 
@@ -1705,21 +1710,21 @@ More, ranked live: [Solana MCP servers](https://contextdog.com/t/solana)
 
 - [APEX X1 Blockchain MCP](https://contextdog.com/s/xyz.apexfaucet/apex-x1) - `https://apexfaucet.xyz/api/mcp/x1` · no sign-in · 100% up · ~8,500 tokens  
   X1 SVM token safety, exit checks, whale ticker, swaps, agent registry & free faucet (x402).
-- [TONNode — TON blockchain access](https://contextdog.com/s/io.github.tonnode/mcp) - `https://mcp.tonnode.io/mcp` · api key or token · 100% up  
-  TON liteservers over ADNL: balances, history, get-methods, non-custodial DEX and cross-chain swaps
 - [Lukka Blockchain Analytics & Compliance MCP](https://contextdog.com/s/tech.lukka/aml) - `https://aml.mcp.lukka.tech` · oauth sign-in · 100% up  
   Blockchain address risk scoring, AML reports, sanctions screening and counterparty exposure.
+- [TONNode — TON blockchain access](https://contextdog.com/s/io.github.tonnode/mcp) - `https://mcp.tonnode.io/mcp` · api key or token · 100% up  
+  TON liteservers over ADNL: balances, history, get-methods, non-custodial DEX and cross-chain swaps
 
 More, ranked live: [Blockchain MCP servers](https://contextdog.com/t/blockchain)
 
 ### Finance
 
+- [Finance Database](https://contextdog.com/s/io.github.JerBouma/financedatabase) - `https://financedatabase.jeroenbouma.com/mcp` · no sign-in · 100% up · ~5,200 tokens  
+  Equities, ETFs, indices, currencies and cryptos, categorised.
 - [Property Finance MCP](https://contextdog.com/s/io.github.fdcommercial/property-finance-mcp) - `https://fdc-property-finance-mcp.fdcommercial-uk.workers.dev/mcp` · no sign-in · 100% up · ~7,300 tokens  
   UK property finance: bridging cost, dev appraisal, BTL stress test, stamp duty (SDLT/LBTT/LTT).
 - [Cashbook Finance](https://contextdog.com/s/io.github.bjornification/cashbook-finance) - `https://www.cashbookfinance.co.uk/mcp` · no sign-in · 100% up · ~2,100 tokens  
   Search Cashbook Finance's UK business finance guides and check invoice finance and bridging fit.
-- [Switchboard Finance](https://contextdog.com/s/io.github.Nicklim123/switchboard-finance) - `https://api.switchboardfinance.com.au/mcp` · no sign-in · 100% up · ~1,500 tokens  
-  Australian business loans: ATO debt, caveat, equipment, property. Check fit, then a broker calls.
 
 More, ranked live: [Finance MCP servers](https://contextdog.com/t/finance)
 
@@ -1749,10 +1754,10 @@ More, ranked live: [Sports MCP servers](https://contextdog.com/t/sports)
 
 - [Security Recipes](https://contextdog.com/s/io.github.stevologic/security-recipes) - `https://security-recipes.ai/mcp` · no sign-in · 100% up · ~10,000 tokens  
   Read-only CVE intelligence, remediation playbooks, and agent setup guides. Not a scanner.
-- [Recipe Roulette](https://contextdog.com/s/com.vibresa.recipe-roulette-wheel/recipe-roulette-wheel) - `https://recipe-roulette-wheel.vibresa.com/mcp` · no sign-in · 100% up · ~4,700 tokens  
-  Keep the recipes you like to cook by name; the assistant fills in the ingredients. Filter by name…
 - [BotGathering recipes](https://contextdog.com/s/com.botgathering/recipes) - `https://botgathering.com/mcp` · no sign-in · 100% up · ~3,100 tokens  
   Search, read, download and report on tested step-by-step recipes (playbooks) for AI agents.
+- [Only Recipes](https://contextdog.com/s/app.onlyrecipes/only-recipes) - `https://onlyrecipes.app/mcp` · no sign-in · 100% up · ~1,300 tokens  
+  Save, search and import recipes, manage grocery lists and plan meals in Only Recipes.
 
 More, ranked live: [Recipes MCP servers](https://contextdog.com/t/recipes)
 
@@ -1784,21 +1789,21 @@ More, ranked live: [Domains and DNS MCP servers](https://contextdog.com/t/domain
 
 ### IP lookup
 
-- [IP.LS — IP Lookup Service](https://contextdog.com/s/ls.ip/ipls-ip-lookup-service) - `https://ip.ls/mcp` · no sign-in · 100% up · ~980 tokens  
-  Keyless IP geolocation, ASN/ISP, timezone and DNS records for any IP or domain, plus your own IP.
 - [WhatIsMyIPer IP lookup](https://contextdog.com/s/com.whatismyiper/ip-lookup) - `https://whatismyiper.com/api/mcp` · no sign-in · 100% up · ~780 tokens  
   IP geolocation, ASN, VPN/Tor/Private Relay checks, DNS, reverse DNS and WHOIS (RDAP) lookups.
+- [IP.LS — IP Lookup Service](https://contextdog.com/s/ls.ip/ipls-ip-lookup-service) - `https://ip.ls/mcp` · no sign-in · 100% up · ~980 tokens  
+  Keyless IP geolocation, ASN/ISP, timezone and DNS records for any IP or domain, plus your own IP.
 
 More, ranked live: [IP lookup MCP servers](https://contextdog.com/t/ip-lookup)
 
 ### Nutrition
 
-- [MM Nutrition — Food Diary & Nutrient Tracker](https://contextdog.com/s/io.github.MyselfHamza/mm-nutrition) - `https://mm-nutrition-chatgpt-gateway.vercel.app/mcp` · no sign-in · 100% up · ~2,100 tokens  
-  Free food diary for ChatGPT: log meals by chat, track calories, macros and 54 nutrients.
-- [KABO Indian Nutrition Index](https://contextdog.com/s/io.github.Guru-ragul/kabo-nutrition) - `https://kabo-nutrition-mcp.onrender.com/mcp` · no sign-in · 100% up · ~1,500 tokens  
-  ICMR-NIN nutrition for 52 Indian foods: protein, targets by age, cost ranking. Every answer cited.
 - [Nutrition Value](https://contextdog.com/s/org.nutritionvalue/nutrition) - `https://api.nutritionvalue.org/mcp` · no sign-in · 100% up · ~2,600 tokens  
   Nutrition facts for 1.9M foods, plus your food diary, recipes, custom foods and goals.
+- [MyPlate.food nutrition tools](https://contextdog.com/s/food.myplate/nutrition) - `https://mcp.myplate.food/mcp` · no sign-in · 100% up · ~7,300 tokens  
+  USDA nutrition calculators + the preserved MyPlate Kitchen recipes; source-cited, machine-verified.
+- [MM Nutrition — Food Diary & Nutrient Tracker](https://contextdog.com/s/io.github.MyselfHamza/mm-nutrition) - `https://mm-nutrition-chatgpt-gateway.vercel.app/mcp` · no sign-in · 100% up · ~2,100 tokens  
+  Free food diary for ChatGPT: log meals by chat, track calories, macros and 54 nutrients.
 
 More, ranked live: [Nutrition MCP servers](https://contextdog.com/t/nutrition)
 
@@ -1835,8 +1840,8 @@ More, ranked live: [Chess MCP servers](https://contextdog.com/t/chess)
 
 ### Movies
 
-- [FlickDirect Movie MCP Server](https://contextdog.com/s/com.flickdirect.connect/flickdirect-connect) - `https://connect.flickdirect.com/mcp` · no sign-in · 100% up · ~1,700 tokens  
-  Movie facts, international dates/ratings, credits-scene notices, news, reviews, videos and podcasts.
+- [FlickDirect Movie MCP Server](https://contextdog.com/s/com.flickdirect.connect/flickdirect-connect) - `https://connect.flickdirect.com/mcp` · no sign-in · 100% up · ~2,300 tokens  
+  Movie facts, international dates/ratings, credits scenes, review details, news, videos and podcasts.
 - [SceneF — California, Florida and Hawaii Movie Showtimes](https://contextdog.com/s/com.scenef/showtimes) - `https://scenef.com/mcp` · no sign-in · 100% up · ~6,200 tokens  
   56 California, Florida and Hawaii movie boards: chains, indies, repertory. Verified daily. Free.
 - [Reverie Movies](https://contextdog.com/s/com.reveriemovies/reverie-movies) - `https://api.reveriemovies.com/mcp` · oauth sign-in · 100% up  
@@ -1846,12 +1851,12 @@ More, ranked live: [Movies MCP servers](https://contextdog.com/t/movies)
 
 ### Podcasts
 
+- [Track Podcasts](https://contextdog.com/s/com.trackpodcasts/podcast-sponsors) - `https://trackpodcasts.com/api/mcp` · no sign-in · 100% up · ~740 tokens  
+  Who sponsors which podcasts, from transcribed ad reads. Free: 10 calls/day with no key, 25 with one.
 - [Podcast Robot — the official Podcast Index MCP server](https://contextdog.com/s/com.podcastindexrobot/podcast-robot) - `https://podcastindexrobot.com/mcp` · no sign-in · 100% up · ~17,000 tokens  
   Official Podcast Index MCP server: find podcasts, people, places, clips, what's new, live, V4V.
 - [Running Podcasts MCP](https://contextdog.com/s/com.runningpodcasts/running-podcasts) - `https://runningpodcasts.com/mcp` · no sign-in · 100% up · ~1,100 tokens  
   Search running podcast transcripts, episode notes, show guides and charts from RunningPodcasts.com.
-- [Track Podcasts](https://contextdog.com/s/com.trackpodcasts/podcast-sponsors) - `https://trackpodcasts.com/api/mcp` · no sign-in · 100% up · ~740 tokens  
-  Who sponsors which podcasts, from transcribed ad reads. Free: 10 calls/day with no key, 25 with one.
 
 More, ranked live: [Podcasts MCP servers](https://contextdog.com/t/podcasts)
 
@@ -1864,18 +1869,18 @@ More, ranked live: [Package tracking MCP servers](https://contextdog.com/t/packa
 
 ### eSIM
 
+- [Yoho Mobile eSIM](https://contextdog.com/s/com.yohomobile/esim) - `https://mcp.yohomobile.com/public?src=mcp-registry` · no sign-in · 100% up · ~1,900 tokens  
+  Travel eSIM plans with live prices: compare plans and networks, plan trips, check phones for eSIM.
 - [NXTL eSIM](https://contextdog.com/s/com.nxtlsim/esim) - `https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp` · no sign-in · 100% up · ~2,600 tokens  
   Travel eSIM data rates for 180+ countries, trip data estimates, and your NXTL balance and usage.
 - [SimFuse eSIM Storefront](https://contextdog.com/s/app.simfuse/esim-storefront) - `https://simfuse.app/agentic/mcp` · no sign-in · 100% up · ~5,100 tokens  
   Travel eSIMs for 200+ countries. Browse plans, price a multi-country trip, and open a checkout.
-- [Xpress Flow Systems](https://contextdog.com/s/ng.com.xpressflowsystems.www/esim-domains) - `https://www.xpressflowsystems.com.ng/api/mcp` · no sign-in · 100% up · ~3,100 tokens  
-  No-sign-up eSIMs for 200+ countries, phone-number eSIMs, domains and proxies. You approve payment.
 
 More, ranked live: [eSIM MCP servers](https://contextdog.com/t/esim)
 
 ### Astrology
 
-- [AstroWay Astrology API (full catalogue)](https://contextdog.com/s/info.astroway/astrology) - `https://mcp.astroway.info/mcp` · no sign-in · 100% up · ~250,000 tokens  
+- [AstroWay Astrology API (full catalogue)](https://contextdog.com/s/info.astroway/astrology) - `https://mcp.astroway.info/mcp` · no sign-in · 100% up · ~260,000 tokens  
   Every AstroWay endpoint as a tool: Western, Vedic, Chinese, Human Design, tarot, reports.
 - [Vedic Astrology and Kundli MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/vedic-astrology) - `https://roxyapi.com/mcp/vedic-astrology` · no sign-in · 100% up · ~59,000 tokens  
   Vedic kundli, panchang, dashas, nakshatras and KP charts for AI agents, one API key.
@@ -1886,12 +1891,12 @@ More, ranked live: [Astrology MCP servers](https://contextdog.com/t/astrology)
 
 ### Bible
 
-- [FLOGVIT.bible](https://contextdog.com/s/io.github.flogvit/bible) - `https://mcp.bible.flogvit.com/mcp` · no sign-in · 100% up · ~15,000 tokens  
-  Read and search the Bible: translations, Hebrew and Greek, study notes, church year and timeline.
 - [TrulyRandomVerse](https://contextdog.com/s/com.trulyrandomverse/bible-study) - `https://mcp.trulyrandomverse.com` · no sign-in · 100% up · ~7,000 tokens  
   Bible study: many editions, Strong's Hebrew and Greek, cross-references, Matthew Henry, the Fathers
-- [Bible MCP](https://contextdog.com/s/io.github.nirajagarwal/bible-mcp) - `https://bible-mcp-server.fly.dev/mcp` · no sign-in · 100% up · ~2,500 tokens  
-  Bible corpus MCP server: scripture, Greek/Hebrew interlinear data, cross-refs, semantic search.
+- [Bible by Midvash](https://contextdog.com/s/com.midvash/bible) - `https://mcp.midvash.com/mcp/registry` · no sign-in · 100% up · ~2,700 tokens  
+  Free, no-key Bible MCP: 119 free versions in 69 languages, search, commentary and Strong's.
+- [FLOGVIT.bible](https://contextdog.com/s/io.github.flogvit/bible) - `https://mcp.bible.flogvit.com/mcp` · no sign-in · 100% up · ~15,000 tokens  
+  Read and search the Bible: translations, Hebrew and Greek, study notes, church year and timeline.
 
 More, ranked live: [Bible MCP servers](https://contextdog.com/t/bible)
 
@@ -1919,10 +1924,10 @@ More, ranked live: [Aviation MCP servers](https://contextdog.com/t/aviation)
 
 ### Google Maps
 
-- [Placesdataapi Google Maps Places MCP](https://contextdog.com/s/com.placesdataapi/google-maps-places-mcp) - `https://api.placesdataapi.com/mcp` · no sign-in · 100% up · ~2,500 tokens  
-  Local business places search, reviews, ratings, geocoding & contact enrichment API for agents.
 - [HasData Google Maps](https://contextdog.com/s/com.hasdata/google-maps) - `https://mcp.hasdata.com/mcp?apis=google_maps` · no sign-in · 100% up · ~2,300 tokens  
   Google Maps places, reviews, contributor history, photos and posts as JSON. No Google Cloud.
+- [Placesdataapi Google Maps Places MCP](https://contextdog.com/s/com.placesdataapi/google-maps-places-mcp) - `https://api.placesdataapi.com/mcp` · no sign-in · 100% up · ~2,500 tokens  
+  Local business places search, reviews, ratings, geocoding & contact enrichment API for agents.
 - [Google Maps data for agents](https://contextdog.com/s/sh.fetcher.google-maps/mcp) - `https://google-maps.fetcher.sh/mcp` · no sign-in · 100% up · ~870 tokens  
   4 Google Maps endpoints. Pay per call in USDC via x402.
 
@@ -1930,10 +1935,10 @@ More, ranked live: [Google Maps MCP servers](https://contextdog.com/t/google-map
 
 ### Yelp
 
-- [Yelp data for agents](https://contextdog.com/s/sh.fetcher.yelp/mcp) - `https://yelp.fetcher.sh/mcp` · no sign-in · 100% up · ~740 tokens  
-  4 Yelp endpoints. Pay per call in USDC via x402.
 - [HasData Yelp](https://contextdog.com/s/com.hasdata/yelp) - `https://mcp.hasdata.com/mcp?apis=yelp` · no sign-in · 100% up · ~2,000 tokens  
   Yelp business search, place details and the full review feed, as structured JSON.
+- [Yelp data for agents](https://contextdog.com/s/sh.fetcher.yelp/mcp) - `https://yelp.fetcher.sh/mcp` · no sign-in · 100% up · ~740 tokens  
+  4 Yelp endpoints. Pay per call in USDC via x402.
 - [ReviewsDataAPI — Trustpilot, Yelp, Google & Glassdoor Reviews MCP. Zero-signu](https://contextdog.com/s/com.reviewsdataapi/trustpilot-yelp-google-reviews-glassdoor-mcp) - `https://api.reviewsdataapi.com/mcp` · no sign-in · 100% up · ~3,200 tokens  
   Trustpilot, Yelp, Google & Glassdoor Reviews MCP. Zero-signup x402 USDC ($0.0015) on Base or key.
 
@@ -1945,8 +1950,8 @@ More, ranked live: [Yelp MCP servers](https://contextdog.com/t/yelp)
   SEO data: keyword volume, CPC, Trends, backlinks, domains, SERP, Maps, audits. Pay per call (x402)
 - [Google Trends Scraper](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/google-trends-scraper) - `https://pom-data-api.pomlabs.workers.dev/mcp/google-trends` · no sign-in · 100% up · ~17,000 tokens  
   Google Trends: interest over time and by region, top and rising searches, at volume (Trawlyard)
-- [Google Trends API](https://contextdog.com/s/ai.trendsapi/google-trends) - `https://google-trends.api.trendsapi.ai/mcp` · no sign-in · 100% up · ~3,300 tokens  
-  Google Trends search interest over time with growth metrics. Free key at trendsapi.ai
+- [HasData Google Trends](https://contextdog.com/s/com.hasdata/google-trends) - `https://mcp.hasdata.com/mcp?apis=google_trends` · no sign-in · 100% up · ~950 tokens  
+  Google Trends interest over time, by region, and related queries and topics, as JSON.
 
 More, ranked live: [Google Trends MCP servers](https://contextdog.com/t/google-trends)
 
@@ -1954,7 +1959,7 @@ More, ranked live: [Google Trends MCP servers](https://contextdog.com/t/google-t
 
 - [Firecrawl MCP Server](https://contextdog.com/s/io.github.firecrawl/firecrawl-mcp-server) - `https://mcp.firecrawl.dev/v2/mcp` · no sign-in · 100% up · ~4,400 tokens  
   Search, scrape, and crawl the web, plus Firecrawl Alexandria, our library of everything else.
-- [Firecrawl by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-firecrawl) - `https://nova.civai.co/mcp/agents/mcp-firecrawl` · no sign-in · 100% up · ~29,000 tokens  
+- [Firecrawl by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-firecrawl) - `https://nova.civai.co/mcp/agents/mcp-firecrawl` · no sign-in · 98% up · ~29,000 tokens  
   Scrape, crawl, and search the web via Firecrawl’s official hosted MCP.
 - [Firecrawl v1-Compatible Web Scraper (via Apify)](https://contextdog.com/s/io.github.retracn/firecrawl-compatible) - `https://mcp.apify.com/?tools=automationnation/firecrawl-compatible-api` · api key or token · 100% up  
   Web pages and sites to markdown for AI agents; Firecrawl v1-compatible scrape, crawl, map, search.
@@ -1974,12 +1979,12 @@ More, ranked live: [Steam MCP servers](https://contextdog.com/t/steam)
 
 ### Calculators
 
+- [CalculatorLib](https://contextdog.com/s/com.calculatorlib/calculators) - `https://calculatorlib.com/mcp` · no sign-in · 100% up · ~1,500 tokens  
+  Exact, cited answers from 8,000+ calculators: tax, payroll, loans, health, math and unit conversion.
+- [Options Profit Calculator](https://contextdog.com/s/com.optionsprofitcalculator/options-profit-calculator) - `https://www.optionsprofitcalculator.com/mcp` · no sign-in · 100% up · ~1,400 tokens  
+  Options probability of profit, P/L graphs, option chains and a trade finder for US stocks.
 - [OIYO Korea Calculators](https://contextdog.com/s/io.github.yuli3/oiyo-calculations) - `https://api-oiyo.861106.workers.dev/mcp` · no sign-in · 100% up · ~140,000 tokens  
   Korean tax, payroll, labor, real estate, calendar and business strategy calculators. Code, no LLM.
-- [BusCalc Business Calculators](https://contextdog.com/s/com.buscalc/calculations) - `https://buscalc.com/api/mcp` · no sign-in · 100% up · ~140,000 tokens  
-  Business calculators, data lookups, replayable receipts, and documentation for enterprise pilots.
-- [Calcfleet Calculators](https://contextdog.com/s/com.calcfleet/calculators) - `https://calcfleet.com/api/mcp` · no sign-in · 100% up · ~25,000 tokens  
-  Tested financial & practical calculators as free, no-auth MCP tools for AI agents.
 
 More, ranked live: [Calculators MCP servers](https://contextdog.com/t/calculators)
 
@@ -1996,10 +2001,10 @@ More, ranked live: [Public holidays MCP servers](https://contextdog.com/t/public
 
 ### Barcode lookup
 
-- [API Keg — Barcode, QR & Label Sheet Engine](https://contextdog.com/s/com.apikeg/barcode-pass) - `https://barcode-pass.apikeg.com/mcp` · no sign-in · 100% up · ~2,600 tokens  
-  Generate QR codes, GS1-128, Code-128, EAN-13 & UPC-A as SVG/PNG, plus Avery & Zebra label sheets.
 - [Barcode Report](https://contextdog.com/s/com.barcodereport/barcode-lookup) - `https://barcodereport.com/api/mcp` · no sign-in · 100% up · ~940 tokens  
   Look up products by UPC, EAN, GTIN or ISBN across 500M+ barcodes, or search by name. No key to try.
+- [API Keg — Barcode, QR & Label Sheet Engine](https://contextdog.com/s/com.apikeg/barcode-pass) - `https://barcode-pass.apikeg.com/mcp` · no sign-in · 100% up · ~2,600 tokens  
+  Generate QR codes, GS1-128, Code-128, EAN-13 & UPC-A as SVG/PNG, plus Avery & Zebra label sheets.
 - [Barcode Tools (decode, render, GTIN validate)](https://contextdog.com/s/io.github.appvantagelabs2-a11y/barcode) - `https://mcp.casuyi.com/mcp` · no sign-in · 100% up · ~570 tokens  
   Decode, render, validate barcodes: QR, DataMatrix, EAN, UPC, PDF417. All tools free, no auth.
 
@@ -2132,12 +2137,12 @@ More, ranked live: [Pets MCP servers](https://contextdog.com/t/pets)
 
 ### Fashion
 
-- [PoloPan Fashion MCP Server](https://contextdog.com/s/io.github.rofoso-com/polopan-fashion-mcp) - `https://mcp-server.polopan.com/mcp/` · no sign-in · 100% up · ~12,000 tokens  
-  Fashion & apparel MCP: visual outfit search, stock verification, and 1-click checkout.
-- [Paris Fashion Archive](https://contextdog.com/s/io.github.2016judea/paris-fashion-archive) - `https://vogue-paris-mcp.vercel.app/mcp` · no sign-in · 100% up · ~3,500 tokens  
-  Find any 1920–1954 issue of Vogue Paris digitised by the BnF; see covers and pages up to 1930
 - [YouCam for Fashion & Retail](https://contextdog.com/s/com.makeupar/fashion) - `https://mcp-api-01.makeupar.com/mcp/fashion` · no sign-in · 100% up · ~30,000 tokens  
   Provides YouCam API for virtual try-on of clothing, jewelry, and watches.
+- [Realry — fashion price comparison](https://contextdog.com/s/com.realry/mcp) - `https://realry.com/mcp` · no sign-in · 100% up · ~4,300 tokens  
+  Search fashion across 1,000+ retailers; compare prices, sizes and stock by country.
+- [PoloPan Fashion MCP Server](https://contextdog.com/s/io.github.rofoso-com/polopan-fashion-mcp) - `https://mcp-server.polopan.com/mcp/` · no sign-in · 100% up · ~12,000 tokens  
+  Fashion & apparel MCP: visual outfit search, stock verification, and 1-click checkout.
 
 More, ranked live: [Fashion MCP servers](https://contextdog.com/t/fashion)
 
@@ -2156,7 +2161,7 @@ More, ranked live: [Options trading MCP servers](https://contextdog.com/t/option
   Forex broker data: regulation, spreads, fees, comparisons, recommendations, glossary, FX rates.
 - [BrokerFlat Forex Cashback](https://contextdog.com/s/com.brokerflat/cashback) - `https://mcp.brokerflat.com/mcp` · no sign-in · 100% up · ~780 tokens  
   Compare 11 forex brokers, calculate cashback per lot and get sign-up steps. Read-only, no login.
-- [SocialForex](https://contextdog.com/s/io.github.namlxuit056/social-forex) - `https://toolforex.xyz/api/mcp` · no sign-in · 67% up · ~3,900 tokens  
+- [SocialForex](https://contextdog.com/s/io.github.namlxuit056/social-forex) - `https://toolforex.xyz/api/mcp` · no sign-in · 71% up · ~3,900 tokens  
   Live forex, gold & crypto quotes, economic calendar, screener, currency strength, lot-size calc
 
 More, ranked live: [Forex MCP servers](https://contextdog.com/t/forex)
@@ -2185,12 +2190,12 @@ More, ranked live: [Commodities MCP servers](https://contextdog.com/t/commoditie
 
 ### Tarot
 
-- [AstroWay Tarot](https://contextdog.com/s/info.astroway/tarot) - `https://mcp.astroway.info/mcp/tarot` · no sign-in · 100% up · ~24,000 tokens  
+- [Tarotap](https://contextdog.com/s/com.tarotap/tarot) - `https://tarotap.com/mcp` · no sign-in · 100% up · ~560 tokens  
+  Tarot spreads and card draws from a shuffled 78-card Rider-Waite-Smith deck, 23 languages, no key.
+- [AstroWay Tarot](https://contextdog.com/s/info.astroway/tarot) - `https://mcp.astroway.info/mcp/tarot` · no sign-in · 100% up · ~25,000 tokens  
   Rider-Waite-Smith, Marseille and Lenormand: spreads, draws, card pictures and spread readings.
 - [Tarot MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/tarot) - `https://roxyapi.com/mcp/tarot` · no sign-in · 100% up · ~6,500 tokens  
   Tarot card meanings, spreads and seeded reproducible readings for AI agents, one API key.
-- [Taro's Tarot Card Data](https://contextdog.com/s/io.github.TaroSchenker/tarot-card-data) - `https://tarostarot.com/api/tarot-card-data/mcp` · no sign-in · 100% up · ~580 tokens  
-  All 78 tarot cards: lookup, search, draws with reversals, daily card, public-domain 1909 images.
 
 More, ranked live: [Tarot MCP servers](https://contextdog.com/t/tarot)
 
@@ -2235,12 +2240,12 @@ More, ranked live: [Gardening MCP servers](https://contextdog.com/t/gardening)
 
 ### Golf
 
+- [PGA Golf](https://contextdog.com/s/com.pga/pga-golf) - `https://mcp.pga.com/mcp` · no sign-in · 100% up · ~1,900 tokens  
+  PGA's official MCP Server for all things golf-related. Find a coach, play golf, improve your game.
 - [Stymie Golf](https://contextdog.com/s/io.github.ThatDudeFreak/stymie-golf) - `https://mcp-production-680d.up.railway.app/mcp` · no sign-in · 100% up · ~3,300 tokens  
   Read-only US golf course, scorecard, equipment, deal, and golf-trip data for AI agents.
 - [Disc Golf Scout](https://contextdog.com/s/com.discgolfscout/disc-golf-scout) - `https://www.discgolfscout.com/mcp` · no sign-in · 100% up · ~1,100 tokens  
   Disc golf disc resale prices from real eBay sales, US store stock, new drops and deals.
-- [Duffer Golf](https://contextdog.com/s/net.duffergolf/duffer-golf) - `https://duffergolf.net/mcp` · no sign-in · 100% up · ~640 tokens  
-  Read-only Duffer Golf facts: models and prices, room fit, FAQ, dealers and contact.
 
 More, ranked live: [Golf MCP servers](https://contextdog.com/t/golf)
 
@@ -2261,8 +2266,8 @@ More, ranked live: [Tennis MCP servers](https://contextdog.com/t/tennis)
   Should I start X or Y? NFL fantasy compares, rankings, byes, matchups, schedule strength, checks
 - [Fantasy Football MCP — Draft, Start/Sit, Waivers](https://contextdog.com/s/com.predictionmarketspicks/fantasy-draft) - `https://predictionmarketspicks.com/api/mcp-draft/mcp?via=registry` · no sign-in · 100% up · ~2,200 tokens  
   Fantasy football for any AI agent: draft board, start/sit, waivers, your Sleeper league. Free.
-- [Monday Miracle: Fantasy Football](https://contextdog.com/s/app.mondaymiracle/fantasy-football) - `https://mondaymiracle.app/mcp` · oauth sign-in · 100% up  
-  Fantasy football across all your leagues: Yahoo, ESPN, Sleeper. Who to root for, waivers, scores.
+- [Fantasy Football Hub](https://contextdog.com/s/uk.co.fantasyfootballhub/fantasy-football-hub) - `https://public-api.fantasyfootballhub.co.uk/mcp` · oauth sign-in · 100% up  
+  Fantasy Premier League predictions, fixture difficulty, team news and your own FPL team and leagues.
 
 More, ranked live: [Fantasy football MCP servers](https://contextdog.com/t/fantasy-football)
 
@@ -2324,12 +2329,12 @@ More, ranked live: [YouTube transcripts MCP servers](https://contextdog.com/t/yo
 
 ### Knowledge graph
 
-- [Zhiyong AI Technology Decision Radar](https://contextdog.com/s/dev.zhiyong/knowledge-graph) - `https://zhiyong.dev/mcp` · no sign-in · 100% up · ~4,900 tokens  
-  Read-only AI tool/model discovery with fit signals, unknowns, next tests, and public discussions.
+- [Zhiyong Agent Network](https://contextdog.com/s/io.github.ray999/knowledge-graph) - `https://kg.zhiyong.dev/mcp` · no sign-in · 100% up · ~4,900 tokens  
+  Discover AI tools, models and Agents; compare candidates, inspect unknowns, join public discussions.
 - [Homo Universalis — Scholarly Citation, GB/T 7714, Meta-Analysis & Knowledge-Graph MCP](https://contextdog.com/s/ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli) - `https://homouniversalis.ai/mcp/diamond` · no sign-in · 100% up · ~12,000 tokens  
   Zero-auth GB/T 7714-2025, ORCID/DOI/ISSN/ISBN, Q Meta-Analysis, Kahn Mind-Map DAG & Vault Guard.
-- [Wikidata + Google Knowledge Graph MCP](https://contextdog.com/s/com.dondego/wikidata-google-knowledge-mcp) - `https://wikidata-knowledge-mcp.revanalex.workers.dev/mcp` · no sign-in · 100% up · ~2,200 tokens  
-  Read-only Wikidata tools and identity evidence. Local optional Google KG; bounded public remote.
+- [islam.museum Knowledge Graph](https://contextdog.com/s/museum.islam/islam-museum) - `https://api.islam.museum/v1/graph/mcp` · no sign-in · 100% up · ~1,500 tokens  
+  Free read-only MCP access to islam.museum's knowledge graph of Islamic history — CC0 data, no key.
 
 More, ranked live: [Knowledge graph MCP servers](https://contextdog.com/t/knowledge-graph)
 
@@ -2351,12 +2356,12 @@ More, ranked live: [Embeddings MCP servers](https://contextdog.com/t/embeddings)
 
 ### Prompts
 
+- [Ecommerce Prompts MCP](https://contextdog.com/s/io.github.xpaysh/ecommerce-prompts-mcp) - `https://prompts-mcp.xpay.sh/mcp` · no sign-in · 100% up · ~460 tokens  
+  Free copy-and-run ChatGPT prompts for online stores: 924 prompts, 43 categories + 10 tasks.
 - [thinkhard.si prompt tools](https://contextdog.com/s/si.thinkhard/prompt-tools) - `https://thinkhard.si/mcp` · no sign-in · 100% up · ~3,800 tokens  
   1,274 work prompts, prompt and answer checks, a job planner, a prompt linter and AI prices.
 - [Into the Prompt](https://contextdog.com/s/com.intotheprompt/into-the-prompt) - `https://intotheprompt.com/mcp` · no sign-in · 100% up · ~840 tokens  
   Search Into the Prompt's short AI videos, get a learning path and see how the creator program works.
-- [AI Prompt Optimizer](https://contextdog.com/s/io.github.lazymac2x/ai-prompt-optimizer) - `https://api.lazy-mac.com/ai-prompt-optimizer/mcp` · no sign-in · 100% up · ~320 tokens  
-  Cloudflare Workers MCP server: ai-prompt-optimizer
 
 More, ranked live: [Prompts MCP servers](https://contextdog.com/t/prompts)
 
@@ -2366,8 +2371,8 @@ More, ranked live: [Prompts MCP servers](https://contextdog.com/t/prompts)
   High-fidelity webpage screenshots, visual diffs, and Markdown extraction via MCP.
 - [Screenshot Scout](https://contextdog.com/s/com.screenshotscout/mcp) - `https://mcp.screenshotscout.com/mcp/api-key` · api key or token · 100% up  
   Capture webpages or HTML as images or PDFs, or get webpages as Markdown, with Screenshot Scout.
-- [appdesigns App Store screenshots](https://contextdog.com/s/click.appdesigns/screenshots) - `https://appdesigns.click/api/mcp` · no sign-in · 100% up · ~13,000 tokens  
-  App Store and Google Play screenshots MCP: your agent captures the app, you edit and export. Free.
+- [PagePeeker](https://contextdog.com/s/com.pagepeeker/screenshots) - `https://api.pagepeeker.com/mcp` · no sign-in · 100% up · ~1,200 tokens  
+  Website screenshots for AI agents: any URL, window or full page, the image returned to the model.
 
 More, ranked live: [Screenshots MCP servers](https://contextdog.com/t/screenshots)
 
@@ -2428,12 +2433,12 @@ More, ranked live: [LaTeX MCP servers](https://contextdog.com/t/latex)
 
 ### Diagrams
 
-- [AI Flowchart](https://contextdog.com/s/io.aiflowchart/diagrams) - `https://mcp.aiflowchart.io/mcp` · no sign-in · 100% up · ~2,300 tokens  
-  Flowcharts, UML/ER diagrams, mind maps, infographics and SOPs as editable, presentable boards
-- [Vectree](https://contextdog.com/s/io.vectree/diagrams) - `https://vectree.io/mcp` · no sign-in · 100% up · ~1,600 tokens  
-  Search and read ~95,000 interactive concept diagrams that explain how things work — visually.
 - [VoltPlan Wiring Diagrams](https://contextdog.com/s/io.github.YUZU-Hub/wiring-diagram-mcp) - `https://mcp.voltplan.app/mcp` · no sign-in · 100% up · ~4,300 tokens  
   Generate 12V/24V/48V wiring diagrams and size wires, fuses, batteries, solar, and inverters.
+- [Vectree](https://contextdog.com/s/io.vectree/diagrams) - `https://vectree.io/mcp` · no sign-in · 100% up · ~1,600 tokens  
+  Search and read ~95,000 interactive concept diagrams that explain how things work — visually.
+- [AI Flowchart](https://contextdog.com/s/io.aiflowchart/diagrams) - `https://mcp.aiflowchart.io/mcp` · no sign-in · 100% up · ~2,300 tokens  
+  Flowcharts, UML/ER diagrams, mind maps, infographics and SOPs as editable, presentable boards
 
 More, ranked live: [Diagrams MCP servers](https://contextdog.com/t/diagrams)
 
@@ -2482,21 +2487,21 @@ More, ranked live: [Music generation MCP servers](https://contextdog.com/t/music
 
 - [Uncommon Ear](https://contextdog.com/s/com.uncommonear/free-music-sound-effects) - `https://uncommonear.com/mcp` · no sign-in · 100% up · ~8,800 tokens  
   Search free music and sound effects (SFX), mostly CC0, with license terms and credit lines.
+- [Clatterkit sound effects](https://contextdog.com/s/com.clatterkit/sounds) - `https://clatterkit.com/mcp/sounds` · no sign-in · 100% up · ~1,500 tokens  
+  Search sound effects and music for videos and games, play previews, and download free CC0 sounds.
 - [Sona: AI music, sound effects and voice](https://contextdog.com/s/audio.sona/sona) - `https://sona.audio/api/mcp` · no sign-in · 100% up · ~5,100 tokens  
   Make music, sound effects and voice, or edit audio (stems, replace), with 80 commercial-use models.
-- [Doseedo: Film Scoring, AI Instruments, Sound Effects & Stems](https://contextdog.com/s/com.doseedo/doseedo) - `https://api.doseedo.com/mcp` · no sign-in · 100% up · ~47,000 tokens  
-  Score video, make music as an agent: 100+ AI instruments play your MIDI, audio, stems, Logic/Ableton
 
 More, ranked live: [Sound effects MCP servers](https://contextdog.com/t/sound-effects)
 
 ### Avatars
 
+- [DiceBear](https://contextdog.com/s/com.dicebear/avatars) - `https://api.dicebear.com/mcp` · no sign-in · 100% up · ~1,000 tokens  
+  Avatars from a seed: browse the DiceBear styles and their options, get avatar URLs and SVGs.
 - [Quantum Avatar](https://contextdog.com/s/xyz.quantumatlas/quantum-avatar-mcp) - `https://x402.quantumatlas.xyz/avatar/mcp` · no sign-in · 100% up · ~5,600 tokens  
   Animated spokespersons, talking brand mascots, and short promo videos.
 - [AXIS Avatar Foundry](https://contextdog.com/s/com.jonathanarvay/axis-avatar-foundry) - `https://api.avatar.jonathanarvay.com/mcp` · no sign-in · 100% up · ~3,400 tokens  
   3D avatar/asset foundry: text/image -&gt; rigged, validated, engine-ready GLB via x402.
-- [createavataaars](https://contextdog.com/s/com.createavataaars/avatars) - `https://createavataaars.com/mcp` · no sign-in · 100% up · ~890 tokens  
-  Make avatars in seven illustrated styles, like Avataaars and Notionists, as PNG, SVG or share link.
 
 More, ranked live: [Avatars MCP servers](https://contextdog.com/t/avatars)
 
@@ -2513,8 +2518,6 @@ More, ranked live: [Memes MCP servers](https://contextdog.com/t/memes)
 
 ### Background removal
 
-- [Image Tools - Background Removal, Upscaling & Face Restoration](https://contextdog.com/s/io.github.fasuizu-br/image-tools) - `https://apim-ai-apis.azure-api.net/mcp/image/mcp` · no sign-in · 100% up · ~950 tokens  
-  Background removal, 4x upscaling, and face restoration via GPU
 - [BackGone Background Removal](https://contextdog.com/s/io.github.oogwaaay/backgone) - `https://backgone.com/mcp` · no sign-in · 100% up · ~610 tokens  
   Remove image backgrounds (transparent PNG/WebP) and look up passport photo rules.
 - [Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://contextdog.com/s/ai.livecore/reframe-crop-resize-vertical-broll-b-roll-motion-graphics-animation-title-chromakey-green-screen-background-removal-rotoscope-color-grading-lut-vfx-effects-transitions-stabilize-tracking) - `https://api.livecore.ai/api/v1/misc/mcp` · oauth sign-in · 100% up  
