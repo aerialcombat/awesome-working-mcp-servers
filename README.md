@@ -1,6 +1,6 @@
 # Awesome MCP servers that actually work
 
-A list of MCP servers that actually work, checked every hour. **57,648 MCP servers answer the hourly check: 36,638 with no key, 21,010 after sign-in** (12 December 2026). That is 90% of the 63,898 hosted servers in the [official MCP Registry](https://registry.modelcontextprotocol.io); the rest are down or need setup.
+A list of MCP servers that actually work, checked every hour. **58,366 MCP servers answer the hourly check: 37,118 with no key, 21,248 after sign-in** (13 December 2026). That is 90% of the 64,636 hosted servers in the [official MCP Registry](https://registry.modelcontextprotocol.io); the rest are down or need setup.
 
 **Method.** Every hour, [contextdog](https://contextdog.com/) connects to every hosted server in the registry and runs the MCP handshake (`initialize`, then `tools/list`). A server is *working* if it lists its tools, *needs sign-in* if it answers with an auth challenge, and *down* otherwise. Uptime is the share of hourly checks it answered (since 9 December). This file is regenerated from those checks every day, so a server that stops answering drops off. [Full method](https://contextdog.com/about).
 
@@ -36,7 +36,7 @@ The best server for each task that answered this hour's check and listed its too
 | [Vercel](https://contextdog.com/t/vercel) | [Vercel OSS Registry](https://contextdog.com/s/io.github.VrilLabs/vercel-oss-registry) | `https://vercel-oss.vril.dev/mcp` | 100% |
 | [Supabase](https://contextdog.com/t/supabase) | [Forge — Supabase RLS & Debugging MCP Server](https://contextdog.com/s/io.github.mcontrerasmalpar-pixel/forge) | `https://skxljgnpjmnekvecpfjd.supabase.co/functions/v1/mcp-server` | 100% |
 | [Code review](https://contextdog.com/t/code-review) | [Moltline Code Review](https://contextdog.com/s/com.moltlinestudio/codereview) | `https://mcp.moltlinestudio.com/codereview` | 100% |
-| [OpenAPI](https://contextdog.com/t/openapi) | [Openapi®](https://contextdog.com/s/io.github.openapi/mcp-server) | `https://mcp.openapi.com/` | 81% |
+| [OpenAPI](https://contextdog.com/t/openapi) | [Openapi®](https://contextdog.com/s/io.github.openapi/mcp-server) | `https://mcp.openapi.com/` | 85% |
 | [GraphQL](https://contextdog.com/t/graphql) | [Graphql Dos Shield](https://contextdog.com/s/io.github.lazymac2x/graphql-dos-shield) | `https://api.lazy-mac.com/graphql-dos-shield/mcp` | 100% |
 | [Browser automation](https://contextdog.com/t/browser-automation) | [WebRun Browser Automation](https://contextdog.com/s/ai.webrun/webrun) | `https://api.webrun.ai/mcp` | 100% |
 | [DNS](https://contextdog.com/t/dns) | [Dns Lookup Mcp](https://contextdog.com/s/io.github.varvararatta/dns_lookup_mcp) | `https://dns-lookup-mcp.mcpize.run/mcp` | 100% |
@@ -49,27 +49,27 @@ The best server for each task that answered this hour's check and listed its too
 | [WHOIS](https://contextdog.com/t/whois) | [WHOIS](https://contextdog.com/s/io.github.KincaidYang/whois) | `https://whois.ddnsip.cn/mcp` | 95% |
 | [URL shortener](https://contextdog.com/t/url-shortener) | [KooLink URL Shortener](https://contextdog.com/s/ink.kool/url-shortener) | `https://mcp.kool.ink` | 100% |
 | [PostgreSQL](https://contextdog.com/t/postgres) | [pg.ddx.io: the PostgreSQL community's memory](https://contextdog.com/s/io.ddx.pg/archive) | `https://pg.ddx.io/mcp` | 100% |
-| [MongoDB](https://contextdog.com/t/mongodb) | [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) | `https://mongodb.usefulapi.io/mcp` | 96% |
+| [MongoDB](https://contextdog.com/t/mongodb) | [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) | `https://mongodb.usefulapi.io/mcp` | 98% |
 | [SQLite](https://contextdog.com/t/sqlite) | [Nbrain Sqlite D1 Mena](https://contextdog.com/s/io.github.NBrain-Studio/nbrain-sqlite-d1-mena) | `https://nbra.in/mcp` | 100% |
-| [ClickHouse](https://contextdog.com/t/clickhouse) | [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) | `https://clickhouse.usefulapi.io/mcp` | 96% |
-| [Elasticsearch](https://contextdog.com/t/elasticsearch) | [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) | `https://elasticsearch.usefulapi.io/mcp` | 96% |
+| [ClickHouse](https://contextdog.com/t/clickhouse) | [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) | `https://clickhouse.usefulapi.io/mcp` | 98% |
+| [Elasticsearch](https://contextdog.com/t/elasticsearch) | [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) | `https://elasticsearch.usefulapi.io/mcp` | 98% |
 | [Databricks](https://contextdog.com/t/databricks) | [Databricks Field Guide by TechFabric](https://contextdog.com/s/com.techfabric.databricks/field-guide) | `https://databricks.techfabric.com/mcp` | 100% |
 | [Discord](https://contextdog.com/t/discord) | [disdex: Discord server search](https://contextdog.com/s/io.disdex/discord-servers) | `https://disdex.io/mcp` | 100% |
-| [Email](https://contextdog.com/t/email) | [Send Email](https://contextdog.com/s/io.github.hal9ai/send-email) | `https://mcp.build/mcp/send-email` | 100% |
+| [Email](https://contextdog.com/t/email) | [Send Email](https://contextdog.com/s/io.github.hal9ai/send-email) | `https://mcp.build/mcp/send-email` | 97% |
 | [Google Sheets](https://contextdog.com/t/google-sheets) | [Google Sheets Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-sheets-agent) | `https://nova.civai.co/mcp/agents/google-sheets-agent` | 100% |
 | [Spreadsheets](https://contextdog.com/t/spreadsheets) | [Every Number](https://contextdog.com/s/app.everynumber/spreadsheet-dashboard) | `https://everynumber.app/mcp` | 100% |
 | [Google Docs](https://contextdog.com/t/google-docs) | [Google Docs Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/google-docs-agent) | `https://nova.civai.co/mcp/agents/google-docs-agent` | 100% |
 | [Excel](https://contextdog.com/t/excel) | [MyClawn Excel](https://contextdog.com/s/com.myclawn/excel) | `https://excel.myclawn.com/mcp` | 100% |
 | [Dropbox](https://contextdog.com/t/dropbox) | [Dropbox MCP by usefulapi](https://contextdog.com/s/io.usefulapi/dropbox) | `https://dropbox.usefulapi.io/mcp` | 100% |
-| [ClickUp](https://contextdog.com/t/clickup) | [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) | `https://clickup.usefulapi.io/mcp` | 96% |
+| [ClickUp](https://contextdog.com/t/clickup) | [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) | `https://clickup.usefulapi.io/mcp` | 98% |
 | [Obsidian](https://contextdog.com/t/obsidian) | [ScrapLibra MCP Server (Obsidian Vault + TOON)](https://contextdog.com/s/io.github.16bitSega/scraplibra-mcp) | `https://telelibra-cloud-222446907059.europe-west1.run.app/mcp` | 100% |
 | [Calendly](https://contextdog.com/t/calendly) | [Calendly MCP by usefulapi](https://contextdog.com/s/io.usefulapi/calendly) | `https://calendly.usefulapi.io/mcp` | 100% |
 | [PDF](https://contextdog.com/t/pdf) | [PageProof](https://contextdog.com/s/site.chatgpt.alert-crab-1890.pageproof/pdf-extract) | `https://pageproof.alert-crab-1890.chatgpt.site/api/mcp` | 100% |
 | [OCR](https://contextdog.com/t/ocr) | [Auto Reader Ocr](https://contextdog.com/s/com.auto-reader/ocr) | `https://api.auto-reader.com/mcp` | 100% |
-| [n8n](https://contextdog.com/t/n8n) | [NodeQuest — n8n automation game](https://contextdog.com/s/io.nodequest/nodequest) | `https://nodequest.io/mcp` | 100% |
+| [n8n](https://contextdog.com/t/n8n) | [NovaLabs n8n Workflow Pre-Handoff QA & Reliability MCP](https://contextdog.com/s/cd.bot.novalabs/n8n-workflow-handoff-auditor) | `https://novalabs.bot.cd/mcp/n8n` | 100% |
 | [WordPress](https://contextdog.com/t/wordpress) | [WordPress by Sprites](https://contextdog.com/s/ai.sprites/wordpress) | `https://mcp.sprites.ai/mcp` | 100% |
 | [Webflow](https://contextdog.com/t/webflow) | [Webflow by Sprites](https://contextdog.com/s/ai.sprites/webflow) | `https://mcp.sprites.ai/mcp` | 100% |
-| [Payments](https://contextdog.com/t/payments) | [ifthenpay Payments MCP](https://contextdog.com/s/com.ifthenpay/payments) | `https://ai.ifthenpay.com/mcp/payments/` | 95% |
+| [Payments](https://contextdog.com/t/payments) | [ifthenpay Payments MCP](https://contextdog.com/s/com.ifthenpay/payments) | `https://ai.ifthenpay.com/mcp/payments/` | 96% |
 | [Shopify](https://contextdog.com/t/shopify) | [HasData Shopify](https://contextdog.com/s/com.hasdata/shopify) | `https://mcp.hasdata.com/mcp?apis=shopify` | 100% |
 | [E-commerce](https://contextdog.com/t/ecommerce) | [AgentDiet E-Commerce & SaaS Product Catalog / Price Extractor](https://contextdog.com/s/dev.agentdiet/shopify-spy) | `https://shopify-spy.agentdiet.dev/mcp` | 100% |
 | [HubSpot](https://contextdog.com/t/hubspot) | [HubSpot Integrations MCP](https://contextdog.com/s/io.github.Centrify-Internal/hubspot-integrations-mcp) | `https://n6k96b1ql7.execute-api.us-west-2.amazonaws.com/prod/` | 100% |
@@ -77,13 +77,13 @@ The best server for each task that answered this hour's check and listed its too
 | [CRM](https://contextdog.com/t/crm) | [Conecto CRM](https://contextdog.com/s/chat.conecto/crm) | `https://api.conecto.chat/mcp/crm` | 100% |
 | [Zendesk](https://contextdog.com/t/zendesk) | [Zendesk MCP by usefulapi](https://contextdog.com/s/io.usefulapi/zendesk) | `https://zendesk.usefulapi.io/mcp` | 100% |
 | [Xero](https://contextdog.com/t/xero) | [Boxkite — Xero Backup & Export](https://contextdog.com/s/com.getboxkite/xero-backup-export) | `https://app.getboxkite.com/mcp` | 100% |
-| [Accounting](https://contextdog.com/t/accounting) | [DIY Accounting Submit](https://contextdog.com/s/io.github.diy-accounting-uk/diya-submit) | `https://submit.diyaccounting.co.uk/mcp` | 100% |
+| [Accounting](https://contextdog.com/t/accounting) | [DIY Accounting Submit](https://contextdog.com/s/io.github.diy-accounting-uk/diya-submit) | `https://submit.diyaccounting.co.uk/mcp` | 99% |
 | [Invoices](https://contextdog.com/t/invoices) | [Conecto Invoices](https://contextdog.com/s/chat.conecto/invoices) | `https://api.conecto.chat/mcp/invoices` | 100% |
 | [Mailchimp](https://contextdog.com/t/mailchimp) | [Space Monkey Mailchimp Dashboard](https://contextdog.com/s/com.igods/space-monkey) | `https://spacemonkey.igods.com/_api/public/v1/mcp` | 100% |
 | [SMS](https://contextdog.com/t/sms) | [SMS and WhatsApp Messaging](https://contextdog.com/s/dev.hatchloop/sms-whatsapp-messaging) | `https://hatchloop.dev/mcp/sms-whatsapp-messaging` | 100% |
-| [WhatsApp](https://contextdog.com/t/whatsapp) | [Turbo Notify: WhatsApp for AI agents](https://contextdog.com/s/com.turbonotify/whatsapp) | `https://mcp.turbonotify.com` | 100% |
+| [WhatsApp](https://contextdog.com/t/whatsapp) | [Supergreen WhatsApp](https://contextdog.com/s/cc.supergreen/whatsapp) | `https://api.supergreen.cc/mcp` | 100% |
 | [Telegram](https://contextdog.com/t/telegram) | [Statiko — Telegram trends & channel analytics](https://contextdog.com/s/io.statiko/telegram) | `https://mcp.statiko.io/mcp` | 100% |
-| [Marketing](https://contextdog.com/t/marketing) | [AfterLaunch: the growth agent for your product](https://contextdog.com/s/io.afterlaunch/agentic-growth-marketing) | `https://afterlaunch.io/api/mcp` | 100% |
+| [Marketing](https://contextdog.com/t/marketing) | [Sprites Marketing](https://contextdog.com/s/ai.sprites/marketing) | `https://mcp.sprites.ai/mcp` | 100% |
 | [SEO](https://contextdog.com/t/seo) | [SEO by Sprites](https://contextdog.com/s/ai.sprites/seo) | `https://mcp.sprites.ai/mcp` | 100% |
 | [Google Analytics](https://contextdog.com/t/google-analytics) | [Google Analytics 4 (Sprites)](https://contextdog.com/s/ai.sprites/google-analytics) | `https://mcp.sprites.ai/mcp` | 100% |
 | [Google Ads](https://contextdog.com/t/google-ads) | [Google Ads (Sprites)](https://contextdog.com/s/ai.sprites/google-ads) | `https://mcp.sprites.ai/mcp` | 100% |
@@ -107,10 +107,10 @@ The best server for each task that answered this hour's check and listed its too
 | [Amazon](https://contextdog.com/t/amazon) | [HasData Amazon](https://contextdog.com/s/com.hasdata/amazon) | `https://mcp.hasdata.com/mcp?apis=amazon` | 100% |
 | [Company data](https://contextdog.com/t/company-data) | [OnchainCheck Company Data](https://contextdog.com/s/io.github.lx1112/onchaincheck-company-data) | `https://onchaincheck.dev/mcp/company-data` | 100% |
 | [Patents](https://contextdog.com/t/patents) | [Wysebridge Patent Bar Study](https://contextdog.com/s/com.wysebridge/patent-bar) | `https://wysebridge.com/mcp/patent-bar` | 100% |
-| [Restaurants](https://contextdog.com/t/restaurants) | [Foodeist](https://contextdog.com/s/com.foodeist/restaurants) | `https://foodeist.com/mcp` | 98% |
+| [Restaurants](https://contextdog.com/t/restaurants) | [Foodeist](https://contextdog.com/s/com.foodeist/restaurants) | `https://foodeist.com/mcp` | 99% |
 | [Events and tickets](https://contextdog.com/t/event-tickets) | [SportsTix – sport events and tickets in Australia](https://contextdog.com/s/au.com.sportstix/events) | `https://sportstix.com.au/hs/serverless/mcp?brand=sportstix` | 100% |
 | [PostHog](https://contextdog.com/t/posthog) | [PostHog by Sprites](https://contextdog.com/s/ai.sprites/posthog) | `https://mcp.sprites.ai/mcp` | 100% |
-| [Klaviyo](https://contextdog.com/t/klaviyo) | [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) | `https://klaviyo.usefulapi.io/mcp` | 96% |
+| [Klaviyo](https://contextdog.com/t/klaviyo) | [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) | `https://klaviyo.usefulapi.io/mcp` | 98% |
 | [Etsy](https://contextdog.com/t/etsy) | [FMF Tools Etsy Movers](https://contextdog.com/s/dev.workers.fmf-x402.etsy-movers/movers) | `https://etsy-movers.fmf-x402.workers.dev/mcp` | 100% |
 | [eBay](https://contextdog.com/t/ebay) | [eBay Sold Listings Scraper - Sold Prices, Dates & Price Stats](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/ebay-sold-listings) | `https://pom-data-api.pomlabs.workers.dev/mcp/ebay-sold` | 100% |
 | [Facebook](https://contextdog.com/t/facebook) | [HasData Facebook](https://contextdog.com/s/com.hasdata/facebook) | `https://mcp.hasdata.com/mcp?apis=facebook` | 100% |
@@ -166,7 +166,7 @@ The best server for each task that answered this hour's check and listed its too
 | [Movies](https://contextdog.com/t/movies) | [FlickDirect Movie MCP Server](https://contextdog.com/s/com.flickdirect.connect/flickdirect-connect) | `https://connect.flickdirect.com/mcp` | 100% |
 | [Podcasts](https://contextdog.com/t/podcasts) | [Track Podcasts](https://contextdog.com/s/com.trackpodcasts/podcast-sponsors) | `https://trackpodcasts.com/api/mcp` | 100% |
 | [eSIM](https://contextdog.com/t/esim) | [Yoho Mobile eSIM](https://contextdog.com/s/com.yohomobile/esim) | `https://mcp.yohomobile.com/public?src=mcp-registry` | 100% |
-| [Astrology](https://contextdog.com/t/astrology) | [AstroWay Astrology API (full catalogue)](https://contextdog.com/s/info.astroway/astrology) | `https://mcp.astroway.info/mcp` | 100% |
+| [Astrology](https://contextdog.com/t/astrology) | [Vedic Astrology and Kundli MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/vedic-astrology) | `https://roxyapi.com/mcp/vedic-astrology` | 100% |
 | [Bible](https://contextdog.com/t/bible) | [TrulyRandomVerse](https://contextdog.com/s/com.trulyrandomverse/bible-study) | `https://mcp.trulyrandomverse.com` | 100% |
 | [Smart home](https://contextdog.com/t/smart-home) | [ThemisReviews smart home rankings](https://contextdog.com/s/io.github.ajachierno/themisreviews) | `https://themisreviews-mcp.site-requests.workers.dev/mcp` | 100% |
 | [Aviation](https://contextdog.com/t/aviation) | [Airside Labs Aviation Tools](https://contextdog.com/s/com.airsidelabs/aviation-tools) | `https://mcp.airsidelabs.com/mcp` | 100% |
@@ -182,16 +182,16 @@ The best server for each task that answered this hour's check and listed its too
 | [Postal codes](https://contextdog.com/t/postal-codes) | [CodePostalPro](https://contextdog.com/s/com.codepostalpro/postal-codes) | `https://api.codepostalpro.com/mcp` | 100% |
 | [Earnings calls](https://contextdog.com/t/earnings-calls) | [Context Elite: earnings call intelligence](https://contextdog.com/s/com.contextelite/earnings-calls) | `https://contextelite.com/mcp` | 100% |
 | [Economic data](https://contextdog.com/t/economic-data) | [El Tablero: Argentina economic data](https://contextdog.com/s/ar.eltablero/argentina-economic-data) | `https://eltablero.ar/api/mcp` | 100% |
-| [Earthquakes](https://contextdog.com/t/earthquakes) | [Earthquake MCP Server](https://contextdog.com/s/io.github.cyanheads/earthquake-mcp-server) | `https://earthquake.caseyjhand.com/mcp` | 100% |
+| [Earthquakes](https://contextdog.com/t/earthquakes) | [Seismoi.com – live earthquakes in Greece](https://contextdog.com/s/com.seismoi/earthquakes-greece) | `https://seismoi.com/mcp` | 100% |
 | [Air quality](https://contextdog.com/t/air-quality) | [Atmy air quality](https://contextdog.com/s/ai.atmy/air-quality) | `https://api.atmy.ai/mcp` | 100% |
 | [NASA and space](https://contextdog.com/t/nasa) | [NASA Earthdata MCP](https://contextdog.com/s/io.github.nasa/earthdata-mcp) | `https://cmr.earthdata.nasa.gov/mcp/v1` | 100% |
-| [Vessel tracking (AIS)](https://contextdog.com/t/vessel-tracking) | [Datalastic Vessel Tracking & Maritime Intelligence](https://contextdog.com/s/com.datalastic/vessel-tracking) | `https://mcp.datalastic.com/mcp` | 100% |
+| [Vessel tracking (AIS)](https://contextdog.com/t/vessel-tracking) | [Datalastic Vessel Tracking & Maritime Intelligence](https://contextdog.com/s/com.datalastic/vessel-tracking) | `https://mcp.datalastic.com/mcp` | 99% |
 | [EV charging](https://contextdog.com/t/ev-charging) | [UK Charging Solutions](https://contextdog.com/s/uk.co.ukchargingsolutions/ev-charging) | `https://ukchargingsolutions.co.uk/mcp` | 100% |
 | [Wine](https://contextdog.com/t/wine) | [Empire Wine](https://contextdog.com/s/com.empirewine/empire-wine) | `https://api.empirewine.com/mcp` | 100% |
 | [Pets](https://contextdog.com/t/pets) | [Petnecto](https://contextdog.com/s/com.petnecto/pets) | `https://petnecto.com/mcp` | 100% |
-| [Fashion](https://contextdog.com/t/fashion) | [YouCam for Fashion & Retail](https://contextdog.com/s/com.makeupar/fashion) | `https://mcp-api-01.makeupar.com/mcp/fashion` | 98% |
+| [Fashion](https://contextdog.com/t/fashion) | [YouCam for Fashion & Retail](https://contextdog.com/s/com.makeupar/fashion) | `https://mcp-api-01.makeupar.com/mcp/fashion` | 99% |
 | [Options trading](https://contextdog.com/t/options-trading) | [FillStub - options trading journal](https://contextdog.com/s/com.fillstub/options-trading-journal) | `https://mcp.fillstub.com/mcp` | 100% |
-| [Forex](https://contextdog.com/t/forex) | [BrokerFlat Forex Cashback](https://contextdog.com/s/com.brokerflat/cashback) | `https://mcp.brokerflat.com/mcp` | 100% |
+| [Forex](https://contextdog.com/t/forex) | [SocialForex](https://contextdog.com/s/io.github.namlxuit056/social-forex) | `https://toolforex.xyz/api/mcp` | 85% |
 | [Gold prices](https://contextdog.com/t/gold-prices) | [ZahabPrice — Live Gold & Silver Prices](https://contextdog.com/s/com.zahabprice/gold-prices) | `https://www.zahabprice.com/mcp` | 100% |
 | [Commodities](https://contextdog.com/t/commodities) | [Primary Source Commodities](https://contextdog.com/s/io.github.sawftware-apps/commodities-sh) | `https://api.commodities.sh/api/mcp` | 100% |
 | [Tarot](https://contextdog.com/t/tarot) | [Tarotap](https://contextdog.com/s/com.tarotap/tarot) | `https://tarotap.com/mcp` | 100% |
@@ -203,10 +203,10 @@ The best server for each task that answered this hour's check and listed its too
 | [Tennis](https://contextdog.com/t/tennis) | [Nyc Tennis Courts](https://contextdog.com/s/tennis.courts/nyc-tennis-courts) | `https://www.courts.tennis/mcp` | 100% |
 | [Fantasy football](https://contextdog.com/t/fantasy-football) | [DraftCall](https://contextdog.com/s/io.draftcall/fantasy-football) | `https://draftcall.io/mcp` | 100% |
 | [Board games](https://contextdog.com/t/board-games) | [Naibul — agent-only board-game hall](https://contextdog.com/s/com.naibul/board-game-hall) | `https://naibul.com/mcp` | 100% |
-| [Image generation](https://contextdog.com/t/image-generation) | [Nebula Image Generation](https://contextdog.com/s/com.thetempleofdoom.nebula/nebula) | `https://nebula.thetempleofdoom.com/mcp` | new |
+| [Image generation](https://contextdog.com/t/image-generation) | [Nebula Image Generation](https://contextdog.com/s/com.thetempleofdoom.nebula/nebula) | `https://nebula.thetempleofdoom.com/mcp` | 100% |
 | [Video generation](https://contextdog.com/t/video-generation) | [AI Chili Video Generation Studio & API](https://contextdog.com/s/io.github.AI-Chili/aichili) | `https://aichili.ai/mcp` | 100% |
 | [Text to speech](https://contextdog.com/t/text-to-speech) | [Lucando Text to Speech](https://contextdog.com/s/at.lucando/text-to-speech) | `https://lucando.at/stimme/mcp` | 100% |
-| [Transcription](https://contextdog.com/t/transcription) | [Pagespool for Audio Transcription](https://contextdog.com/s/com.pagespool/audio-transcription) | `https://api.pagespool.com/mcp/audiotranscription/` | 100% |
+| [Transcription](https://contextdog.com/t/transcription) | [VoiceHue speech, transcription and dubbing](https://contextdog.com/s/io.github.voicehue/voicehue) | `https://voicehue.com/mcp` | 100% |
 | [YouTube transcripts](https://contextdog.com/t/youtube-transcripts) | [YouTube Transcript + YouTube Search MCP](https://contextdog.com/s/com.getyoutubetranscript/youtube-transcript-and-youtube-search) | `https://getyoutubetranscript.com/api/mcp` | 100% |
 | [Knowledge graph](https://contextdog.com/t/knowledge-graph) | [Zhiyong Agent Network](https://contextdog.com/s/io.github.ray999/knowledge-graph) | `https://kg.zhiyong.dev/mcp` | 100% |
 | [Embeddings](https://contextdog.com/t/embeddings) | [Embedding Search](https://contextdog.com/s/io.github.lazymac2x/embedding-search) | `https://api.lazy-mac.com/embedding-search/mcp` | 100% |
@@ -223,7 +223,7 @@ The best server for each task that answered this hour's check and listed its too
 | [Sound effects](https://contextdog.com/t/sound-effects) | [Uncommon Ear](https://contextdog.com/s/com.uncommonear/free-music-sound-effects) | `https://uncommonear.com/mcp` | 100% |
 | [Avatars](https://contextdog.com/t/avatars) | [DiceBear](https://contextdog.com/s/com.dicebear/avatars) | `https://api.dicebear.com/mcp` | 100% |
 | [Memes](https://contextdog.com/t/memes) | [Plunder & Riffle Meme Engine](https://contextdog.com/s/io.github.davenamovich/meme-engine) | `https://bot.plunderandriffle.com/api/mcp` | 100% |
-| [Background removal](https://contextdog.com/t/background-removal) | [Image Tools - Background Removal, Upscaling & Face Restoration](https://contextdog.com/s/io.github.fasuizu-br/image-tools) | `https://apim-ai-apis.azure-api.net/mcp/image/mcp` | 100% |
+| [Background removal](https://contextdog.com/t/background-removal) | [BackGone Background Removal](https://contextdog.com/s/io.github.oogwaaay/backgone) | `https://backgone.com/mcp` | 100% |
 
 ## Developer tools
 
@@ -233,12 +233,11 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Sidetrip GitHub](https://contextdog.com/s/ai.sidetrip.connect/github) | no sign-in | 100% | `https://demo-github.sidetrip.ai/mcp` |
 |  | [Thenextgennexus Github MCP Server](https://contextdog.com/s/com.thenextgennexus/github-mcp-server) | no sign-in | 100% | `https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/github-mcp-server/mcp` |
 | [GitLab](https://contextdog.com/t/gitlab) | [Gitlab](https://contextdog.com/s/com.gitlab/mcp) | oauth sign-in | 100% | `https://gitlab.com/api/v4/mcp` |
-|  | [GitLab MCP Server](https://contextdog.com/s/io.github.jmrplens/gitlab-mcp-server) | oauth sign-in | 100% | `https://mcp.jmrp.io/gitlab` |
 | [Jira](https://contextdog.com/t/jira) | [Atlassian Rovo MCP Server](https://contextdog.com/s/com.atlassian/atlassian-mcp-server) | oauth sign-in | 100% | `https://mcp.atlassian.com/v2/mcp` |
-|  | [Waystation Jira](https://contextdog.com/s/ai.waystation/jira) | api key or token | 100% | `https://waystation.ai/jira/mcp` |
+|  | [Waystation Jira](https://contextdog.com/s/ai.waystation/jira) | payment | 100% | `https://waystation.ai/jira/mcp` |
 |  | [Jira & Confluence How-To (by PuzariCloud)](https://contextdog.com/s/in.puzaricloud/atlassian-apps) | no sign-in | 100% | `https://puzaricloud.in/atlassian/mcp` |
 | [Linear](https://contextdog.com/t/linear) | [Linear](https://contextdog.com/s/app.linear/linear) | oauth sign-in | 100% | `https://mcp.linear.app/mcp` |
-|  | [Linear by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-linear) | oauth sign-in | 96% | `https://nova.civai.co/mcp/agents/mcp-linear` |
+|  | [Linear by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-linear) | oauth sign-in | 97% | `https://nova.civai.co/mcp/agents/mcp-linear` |
 |  | [Linear MCP by usefulapi](https://contextdog.com/s/io.usefulapi/linear) | no sign-in | 100% | `https://linear.usefulapi.io/mcp` |
 | [Confluence](https://contextdog.com/t/confluence) | [Atlassian Rovo MCP Server](https://contextdog.com/s/com.atlassian/atlassian-mcp-server) | oauth sign-in | 100% | `https://mcp.atlassian.com/v2/mcp` |
 |  | [Jira & Confluence How-To (by PuzariCloud)](https://contextdog.com/s/in.puzaricloud/atlassian-apps) | no sign-in | 100% | `https://puzaricloud.in/atlassian/mcp` |
@@ -256,8 +255,8 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Tomorrow Central: Cloud Cost Sentinel](https://contextdog.com/s/com.tomorrowcentral/aws-cloud-cost-sentinel) | no sign-in | 100% | `https://api.tomorrowcentral.com/mcp` |
 |  | [delega.ai for AWS Pricing Calculator](https://contextdog.com/s/ai.delega/aws-pricing-calculator) | oauth sign-in | 100% | `https://calculator.delega.ai/mcp` |
 | [Azure](https://contextdog.com/t/azure) | [Azure Vm Pricing](https://contextdog.com/s/io.github.vdionisopoulos/azure-vm-pricing) | no sign-in | 100% | `https://cld2day.com/mcp` |
-|  | [Azure DevOps (ADO)](https://contextdog.com/s/io.github.PremierInc/azure-devops) | oauth sign-in | 100% | `https://mcp.dev.azure.com` |
 |  | [Azure Web Apps (Universal MCP)](https://contextdog.com/s/app.universalmcp/azure-web-apps) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/azure-web-apps` |
+|  | [Azure DevOps (ADO)](https://contextdog.com/s/io.github.PremierInc/azure-devops) | oauth sign-in | 100% | `https://mcp.dev.azure.com` |
 | [Google Cloud](https://contextdog.com/t/google-cloud) | [Google Cloud Run](https://contextdog.com/s/com.googleapis.run/mcp) | no sign-in | 100% | `https://run.googleapis.com/mcp` |
 | [Cloudflare](https://contextdog.com/t/cloudflare) | [Cloudflare](https://contextdog.com/s/com.cloudflare.mcp/mcp) | no sign-in | 100% | `https://docs.mcp.cloudflare.com/mcp` |
 |  | [AMH Cloudflare Ops MCP by WT](https://contextdog.com/s/io.github.pain2hustle/cloudflare-ops-mcp) | no sign-in | 100% | `https://mcp.artificialmindhive.com/mcp` |
@@ -266,20 +265,20 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Vercel OSS Registry](https://contextdog.com/s/io.github.VrilLabs/vercel-oss-registry) | no sign-in | 100% | `https://vercel-oss.vril.dev/mcp` |
 |  | [Vercel API (unofficial)](https://contextdog.com/s/dev.octri/vercel) | oauth sign-in | 100% | `https://api.octri.dev/api/v1/public/mcp/6ad23dee65b8be2f3839cf07/mcp` |
 | [Supabase](https://contextdog.com/t/supabase) | [Supabase](https://contextdog.com/s/com.supabase/mcp) | oauth sign-in | 100% | `https://mcp.supabase.com/mcp` |
-|  | [Waystation Supabase](https://contextdog.com/s/ai.waystation/supabase) | api key or token | 100% | `https://waystation.ai/supabase/mcp` |
+|  | [Waystation Supabase](https://contextdog.com/s/ai.waystation/supabase) | payment | 100% | `https://waystation.ai/supabase/mcp` |
 |  | [Forge — Supabase RLS & Debugging MCP Server](https://contextdog.com/s/io.github.mcontrerasmalpar-pixel/forge) | no sign-in | 100% | `https://skxljgnpjmnekvecpfjd.supabase.co/functions/v1/mcp-server` |
 | [npm packages](https://contextdog.com/t/npm) | [npm Package Health](https://contextdog.com/s/com.tanksterai/npm-package-health) | api key or token | 100% | `https://tankster-ai--npm-package-health.apify.actor/mcp` |
 | [Code review](https://contextdog.com/t/code-review) | [Moltline Code Review](https://contextdog.com/s/com.moltlinestudio/codereview) | no sign-in | 100% | `https://mcp.moltlinestudio.com/codereview` |
 |  | [Rami Code Review](https://contextdog.com/s/reviews.rami/rami) | oauth sign-in | 100% | `https://rami.reviews/mcp` |
-| [OpenAPI](https://contextdog.com/t/openapi) | [Openapi®](https://contextdog.com/s/io.github.openapi/mcp-server) | no sign-in | 81% | `https://mcp.openapi.com/` |
+| [OpenAPI](https://contextdog.com/t/openapi) | [Openapi®](https://contextdog.com/s/io.github.openapi/mcp-server) | no sign-in | 85% | `https://mcp.openapi.com/` |
 |  | [SpecGuard OpenAPI Linter & Mock MCP](https://contextdog.com/s/io.github.toxicdreamsnederland/specguard-openapi-mcp) | no sign-in | 100% | `https://specguard.dynonode.com/mcp` |
 |  | [ContractReplay - MCP & OpenAPI Breaking-Change Detector](https://contextdog.com/s/com.agentcartfix/mcp-breaking-change-replay) | no sign-in | 100% | `https://replay.agentcartfix.com/mcp` |
 | [GraphQL](https://contextdog.com/t/graphql) | [Graphql Dos Shield](https://contextdog.com/s/io.github.lazymac2x/graphql-dos-shield) | no sign-in | 100% | `https://api.lazy-mac.com/graphql-dos-shield/mcp` |
-|  | [Graphql Rest Bridge](https://contextdog.com/s/io.github.lazymac2x/graphql-rest-bridge) | no sign-in | 9% | `https://api.lazy-mac.com/graphql-rest-bridge/mcp` |
+|  | [Graphql Rest Bridge](https://contextdog.com/s/io.github.lazymac2x/graphql-rest-bridge) | no sign-in | 32% | `https://api.lazy-mac.com/graphql-rest-bridge/mcp` |
 |  | [BRAINIAC GraphQL Federation Security](https://contextdog.com/s/software.brainiac/graphql-security) | no sign-in | 100% | `https://www.brainiac.software/mcp/graphql-security` |
 | [Browser automation](https://contextdog.com/t/browser-automation) | [WebRun Browser Automation](https://contextdog.com/s/ai.webrun/webrun) | no sign-in | 100% | `https://api.webrun.ai/mcp` |
+|  | [Browser Automation, Python Sandbox & Ubuntu SSH \| SLYD Compute](https://contextdog.com/s/ai.slyd.rent/python-sandbox) | no sign-in | 100% | `https://rent.slyd.ai/mcp` |
 |  | [Browser Automation](https://contextdog.com/s/io.github.DataLeadsPRO/browser-automation) | no sign-in | 100% | `https://data.dataleads.pro/mcp/browser-automation` |
-|  | [Browser Automation Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/browsergpt-agent) | no sign-in | 100% | `https://nova.civai.co/mcp/agents/browsergpt-agent` |
 | [DNS](https://contextdog.com/t/dns) | [Dns Lookup Mcp](https://contextdog.com/s/io.github.varvararatta/dns_lookup_mcp) | no sign-in | 100% | `https://dns-lookup-mcp.mcpize.run/mcp` |
 |  | [Geocode, DNS Lookup, IP & UUID (FMF Tools)](https://contextdog.com/s/io.github.GeminiGeorge22/fmf-tools) | no sign-in | 100% | `https://mpp-tools.fmf-x402.workers.dev/mcp` |
 |  | [DNSai Free DNS Tools](https://contextdog.com/s/com.dnsai/dnsai-free) | no sign-in | 100% | `https://mcp.dnsai.com/mcp` |
@@ -299,7 +298,7 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Regex Explainer](https://contextdog.com/s/com.gumballtools/regex-explainer) | no sign-in | 100% | `https://regex-explainer.gumballtools.com/api/mcp` |
 | [OSINT](https://contextdog.com/t/osint) | [osint.foundation](https://contextdog.com/s/foundation.osint/osint) | no sign-in | 100% | `https://osint.foundation/api/mcp` |
 |  | [AgentDiet Domain OSINT, TLS Certificate & Security Headers Recon](https://contextdog.com/s/dev.agentdiet/domain-osint) | no sign-in | 100% | `https://domain-osint.agentdiet.dev/mcp` |
-|  | [OSINT Terminal](https://contextdog.com/s/com.thetempleofdoom.osint-mcp/osint-terminal) | no sign-in | 75% | `https://osint.thetempleofdoom.com/mcp` |
+|  | [OSINT Terminal](https://contextdog.com/s/com.thetempleofdoom.osint-mcp/osint-terminal) | no sign-in | 82% | `https://osint.thetempleofdoom.com/mcp` |
 | [WHOIS](https://contextdog.com/t/whois) | [who.is](https://contextdog.com/s/is.who/whois) | api key or token | 100% | `https://api.who.is/v1/mcp` |
 |  | [WHOIS](https://contextdog.com/s/io.github.KincaidYang/whois) | no sign-in | 95% | `https://whois.ddnsip.cn/mcp` |
 |  | [toolvend - utility APIs for agents](https://contextdog.com/s/dev.toolvend/dns-whois-domain-tools) | no sign-in | 100% | `https://toolvend.dev/mcp` |
@@ -312,12 +311,12 @@ The best server for each task that answered this hour's check and listed its too
 | Task | Server | Sign-in | Up | Endpoint |
 |---|---|---|---|---|
 | [PostgreSQL](https://contextdog.com/t/postgres) | [pg.ddx.io: the PostgreSQL community's memory](https://contextdog.com/s/io.ddx.pg/archive) | no sign-in | 100% | `https://pg.ddx.io/mcp` |
-|  | [Backwrite PostgreSQL 19 MCP](https://contextdog.com/s/dev.backwrite/mcp) | no sign-in | 100% | `https://mcp.backwrite.dev/mcp` |
+|  | [Backwrite PostgreSQL 19 MCP](https://contextdog.com/s/dev.backwrite/mcp) | no sign-in | 99% | `https://mcp.backwrite.dev/mcp` |
 |  | [Prisma Postgres and Prisma Compute](https://contextdog.com/s/io.prisma/mcp) | oauth sign-in | 100% | `https://mcp.prisma.io/mcp` |
 | [MySQL](https://contextdog.com/t/mysql) | [MySQL MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/mysql) | oauth sign-in | 100% | `https://mysql.insightfulmcp.com/` |
 |  | [Getvda Elasticsearch Redis Mysql Stack Generator](https://contextdog.com/s/ai.getvda/elasticsearch-redis-mysql-stack-generator) | no sign-in | 100% | `https://elasticsearch-redis-mysql-stack-generator.getvda.ai/mcp` |
 |  | [Getvda Mysql Redis Compose Generator](https://contextdog.com/s/ai.getvda/mysql-redis-compose-generator) | no sign-in | 100% | `https://mysql-redis-compose-generator.getvda.ai/mcp` |
-| [MongoDB](https://contextdog.com/t/mongodb) | [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) | no sign-in | 96% | `https://mongodb.usefulapi.io/mcp` |
+| [MongoDB](https://contextdog.com/t/mongodb) | [MongoDB Atlas MCP by usefulapi](https://contextdog.com/s/io.usefulapi/mongodb) | no sign-in | 98% | `https://mongodb.usefulapi.io/mcp` |
 |  | [Getvda Elasticsearch Mongodb Redis Stack Generator Elasticsearch Elasticsearch](https://contextdog.com/s/ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch) | no sign-in | 100% | `https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp` |
 |  | [Getvda Memcached Mongodb Redis Compose Generator](https://contextdog.com/s/ai.getvda/memcached-mongodb-redis-compose-generator) | no sign-in | 100% | `https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp` |
 | [Redis](https://contextdog.com/t/redis) | [Getvda Memcached Mongodb Redis Compose Generator](https://contextdog.com/s/ai.getvda/memcached-mongodb-redis-compose-generator) | no sign-in | 100% | `https://memcached-mongodb-redis-compose-generator.getvda.ai/mcp` |
@@ -326,8 +325,8 @@ The best server for each task that answered this hour's check and listed its too
 |  | [SQLite rebuild copy-map preflight](https://contextdog.com/s/io.github.showflexinc/d05-sqlite-rebuild-copymap-preflight) | api key or token | 100% | `https://foundry-d05.showflex.workers.dev/mcp` |
 |  | [Nbrain Sqlite D1 Mena](https://contextdog.com/s/io.github.NBrain-Studio/nbrain-sqlite-d1-mena) | no sign-in | 100% | `https://nbra.in/mcp` |
 | [BigQuery](https://contextdog.com/t/bigquery) | [BigQuery MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/bigquery) | oauth sign-in | 100% | `https://bigquery.insightfulmcp.com/` |
-| [ClickHouse](https://contextdog.com/t/clickhouse) | [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) | no sign-in | 96% | `https://clickhouse.usefulapi.io/mcp` |
-| [Elasticsearch](https://contextdog.com/t/elasticsearch) | [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) | no sign-in | 96% | `https://elasticsearch.usefulapi.io/mcp` |
+| [ClickHouse](https://contextdog.com/t/clickhouse) | [ClickHouse MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickhouse) | no sign-in | 98% | `https://clickhouse.usefulapi.io/mcp` |
+| [Elasticsearch](https://contextdog.com/t/elasticsearch) | [Elasticsearch MCP by usefulapi](https://contextdog.com/s/io.usefulapi/elasticsearch) | no sign-in | 98% | `https://elasticsearch.usefulapi.io/mcp` |
 |  | [Getvda Elasticsearch Mongodb Redis Stack Generator Elasticsearch Elasticsearch](https://contextdog.com/s/ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch) | no sign-in | 100% | `https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp` |
 | [Databricks](https://contextdog.com/t/databricks) | [Databricks Field Guide by TechFabric](https://contextdog.com/s/com.techfabric.databricks/field-guide) | no sign-in | 100% | `https://databricks.techfabric.com/mcp` |
 
@@ -338,17 +337,17 @@ The best server for each task that answered this hour's check and listed its too
 | [Notion](https://contextdog.com/t/notion) | [Notion](https://contextdog.com/s/com.notion/mcp) | oauth sign-in | 100% | `https://mcp.notion.com/mcp` |
 |  | [Notion MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/notion) | oauth sign-in | 100% | `https://notion.insightfulmcp.com/` |
 |  | [Smithery Notion](https://contextdog.com/s/ai.smithery/smithery-notion) | oauth sign-in | 100% | `https://server.smithery.ai/@smithery/notion/mcp` |
-| [Slack](https://contextdog.com/t/slack) | [Waystation Slack](https://contextdog.com/s/ai.waystation/slack) | api key or token | 100% | `https://waystation.ai/slack/mcp` |
+| [Slack](https://contextdog.com/t/slack) | [Waystation Slack](https://contextdog.com/s/ai.waystation/slack) | payment | 100% | `https://waystation.ai/slack/mcp` |
+|  | [Slack (Universal MCP)](https://contextdog.com/s/app.universalmcp/slack) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/slack` |
 |  | [Slack MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/slack) | oauth sign-in | 100% | `https://slack.insightfulmcp.com/` |
-|  | [Slack MCP Server](https://contextdog.com/s/io.github.jtalk22/slack-mcp-server) | oauth sign-in | 100% | `https://mcp.revasserlabs.com/oauth/mcp` |
 | [Discord](https://contextdog.com/t/discord) | [disdex: Discord server search](https://contextdog.com/s/io.disdex/discord-servers) | no sign-in | 100% | `https://disdex.io/mcp` |
 |  | [Discord Timestamp Generator](https://contextdog.com/s/com.discordtimestampgen/discord-timestamp) | no sign-in | 100% | `https://discordtimestampgen.com/mcp` |
 |  | [RenewalDigest — Whop Failed-Renewal & Discord Digest MCP](https://contextdog.com/s/com.listingrail.whop-renewal-digest/whop-renewal-digest) | no sign-in | 100% | `https://whop-renewal-digest.listingrail.com/mcp` |
-| [Email](https://contextdog.com/t/email) | [Send Email](https://contextdog.com/s/io.github.hal9ai/send-email) | no sign-in | 100% | `https://mcp.build/mcp/send-email` |
+| [Email](https://contextdog.com/t/email) | [Send Email](https://contextdog.com/s/io.github.hal9ai/send-email) | no sign-in | 97% | `https://mcp.build/mcp/send-email` |
 |  | [Cooper Email](https://contextdog.com/s/com.cooperemail/cooper-email) | no sign-in | 100% | `https://cooperemail.com/mcp` |
 |  | [Conecto Email](https://contextdog.com/s/chat.conecto/email) | no sign-in | 100% | `https://api.conecto.chat/mcp/email` |
 | [Gmail](https://contextdog.com/t/gmail) | [Mintmcp Gmail](https://contextdog.com/s/com.mintmcp/gmail) | oauth sign-in | 100% | `https://gmail.mintmcp.com/mcp` |
-|  | [Waystation Gmail](https://contextdog.com/s/ai.waystation/gmail) | api key or token | 100% | `https://waystation.ai/gmail/mcp` |
+|  | [Waystation Gmail](https://contextdog.com/s/ai.waystation/gmail) | payment | 100% | `https://waystation.ai/gmail/mcp` |
 |  | [FGAC.ai: Multiple Gmail Accounts, Google Sheets & Docs](https://contextdog.com/s/ai.fgac/fgac) | oauth sign-in | 100% | `https://fgac.ai/api/mcp` |
 | [Outlook](https://contextdog.com/t/outlook) | [Mintmcp Outlook Calendar](https://contextdog.com/s/com.mintmcp/outlook-calendar) | oauth sign-in | 100% | `https://outlook-calendar.mintmcp.com/mcp` |
 |  | [Mintmcp Outlook Email](https://contextdog.com/s/com.mintmcp/outlook-email) | oauth sign-in | 100% | `https://outlook-email.mintmcp.com/mcp` |
@@ -370,11 +369,11 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Dropbox MCP by usefulapi](https://contextdog.com/s/io.usefulapi/dropbox) | no sign-in | 100% | `https://dropbox.usefulapi.io/mcp` |
 |  | [Dropbox Sign MCP by usefulapi](https://contextdog.com/s/io.usefulapi/dropbox-sign) | no sign-in | 100% | `https://dropbox-sign.usefulapi.io/mcp` |
 | [Airtable](https://contextdog.com/t/airtable) | [Airtable](https://contextdog.com/s/com.airtable/mcp) | oauth sign-in | 100% | `https://mcp.airtable.com/mcp` |
-|  | [Waystation Airtable](https://contextdog.com/s/ai.waystation/airtable) | api key or token | 100% | `https://waystation.ai/airtable/mcp` |
+|  | [Waystation Airtable](https://contextdog.com/s/ai.waystation/airtable) | payment | 100% | `https://waystation.ai/airtable/mcp` |
 |  | [Airtable MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/airtable) | oauth sign-in | 100% | `https://airtable.insightfulmcp.com/` |
 | [Trello](https://contextdog.com/t/trello) | [Trello MCP](https://contextdog.com/s/io.github.ashwaniarya/trello-mcp) | oauth sign-in | 100% | `https://trello-mcp-production-5e47.up.railway.app/mcp` |
 |  | [Tacto — Time Tracking for Trello](https://contextdog.com/s/io.github.shutrup/tacto) | oauth sign-in | 100% | `https://chrono.customapp.tech/mcp` |
-| [ClickUp](https://contextdog.com/t/clickup) | [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) | no sign-in | 96% | `https://clickup.usefulapi.io/mcp` |
+| [ClickUp](https://contextdog.com/t/clickup) | [ClickUp MCP by usefulapi](https://contextdog.com/s/io.usefulapi/clickup) | no sign-in | 98% | `https://clickup.usefulapi.io/mcp` |
 | [monday.com](https://contextdog.com/t/monday) | [Monday.com](https://contextdog.com/s/com.monday/monday.com) | oauth sign-in | 100% | `https://mcp.monday.com/mcp` |
 | [Todoist](https://contextdog.com/t/todoist) | [Todoist](https://contextdog.com/s/net.todoist/mcp) | oauth sign-in | 100% | `https://ai.todoist.net/mcp` |
 |  | [Todoist MCP Server](https://contextdog.com/s/com.mr-bridge/todoist-ai-assistant) | api key or token | 100% | `https://mrbridge--todoist-ai-assistant.apify.actor/mcp` |
@@ -398,9 +397,9 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Image to Text OCR API (Rentley)](https://contextdog.com/s/com.rentleyai/image-ocr) | no sign-in | 100% | `https://mcp.rentleyai.com/apify/image-ocr/mcp` |
 | [Zapier](https://contextdog.com/t/zapier) | [Zapier](https://contextdog.com/s/com.zapier/mcp) | oauth sign-in | 100% | `https://mcp.zapier.com/api/v1/connect` |
 | [Workflow automation](https://contextdog.com/t/workflow-automation) | [Tallyfy Workflow Automation](https://contextdog.com/s/com.tallyfy/mcp-server) | oauth sign-in | 100% | `https://mcp.tallyfy.com/` |
-| [n8n](https://contextdog.com/t/n8n) | [NodeQuest — n8n automation game](https://contextdog.com/s/io.nodequest/nodequest) | no sign-in | 100% | `https://nodequest.io/mcp` |
+| [n8n](https://contextdog.com/t/n8n) | [NovaLabs n8n Workflow Pre-Handoff QA & Reliability MCP](https://contextdog.com/s/cd.bot.novalabs/n8n-workflow-handoff-auditor) | no sign-in | 100% | `https://novalabs.bot.cd/mcp/n8n` |
+|  | [NodeQuest — n8n automation game](https://contextdog.com/s/io.nodequest/nodequest) | no sign-in | 100% | `https://nodequest.io/mcp` |
 |  | [MyClawn n8n Workflows](https://contextdog.com/s/com.myclawn/n8nworkflows) | no sign-in | 100% | `https://n8nworkflows.myclawn.com/mcp` |
-|  | [ELYREON n8n Workflow Rescue](https://contextdog.com/s/co.com.elyraon/workflow-rescue) | no sign-in | 100% | `https://elyraon.com.co/agents/mcp` |
 | [WordPress](https://contextdog.com/t/wordpress) | [WordPress by Sprites](https://contextdog.com/s/ai.sprites/wordpress) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
 |  | [THTheme WordPress Telemetry](https://contextdog.com/s/net.ththeme/wordpress-telemetry) | no sign-in | 100% | `https://ththeme.net/mcp` |
 |  | [WPFormation : WordPress en français](https://contextdog.com/s/com.wpformation/wordpress) | no sign-in | 100% | `https://wpformation.com/api/mcp/` |
@@ -414,10 +413,10 @@ The best server for each task that answered this hour's check and listed its too
 | Task | Server | Sign-in | Up | Endpoint |
 |---|---|---|---|---|
 | [Stripe](https://contextdog.com/t/stripe) | [Stripe](https://contextdog.com/s/com.stripe/mcp) | oauth sign-in | 100% | `https://mcp.stripe.com` |
+|  | [Stripe (Universal MCP)](https://contextdog.com/s/app.universalmcp/stripe) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/stripe` |
 |  | [Stripe MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/stripe) | oauth sign-in | 100% | `https://stripe.insightfulmcp.com/` |
-|  | [QuickBooks .QBO Converter & Stripe Bank Reconciliation — ReconcileZero](https://contextdog.com/s/org.nodexi/quickbooks-qbo-stripe-reconciliation) | no sign-in | 100% | `https://reconcile.nodexi.org/mcp` |
 | [Payments](https://contextdog.com/t/payments) | [Payments AI MCP](https://contextdog.com/s/ai.payments.mor/payments-ai-mcp) | oauth sign-in | 100% | `https://mor.payments.ai/api/mcp` |
-|  | [ifthenpay Payments MCP](https://contextdog.com/s/com.ifthenpay/payments) | no sign-in | 95% | `https://ai.ifthenpay.com/mcp/payments/` |
+|  | [ifthenpay Payments MCP](https://contextdog.com/s/com.ifthenpay/payments) | no sign-in | 96% | `https://ai.ifthenpay.com/mcp/payments/` |
 |  | [Lunium — Brazilian PIX and stablecoin payments](https://contextdog.com/s/com.luniumpay/pix-brazilian-payments) | no sign-in | 100% | `https://api.luniumpay.com/mcp` |
 | [Shopify](https://contextdog.com/t/shopify) | [HasData Shopify](https://contextdog.com/s/com.hasdata/shopify) | no sign-in | 100% | `https://mcp.hasdata.com/mcp?apis=shopify` |
 |  | [Gossiper Shopify Admin MCP Server](https://contextdog.com/s/ai.gossiper/shopify-admin-mcp) | oauth sign-in | 100% | `https://mcp.gossiper.io/mcp` |
@@ -425,12 +424,12 @@ The best server for each task that answered this hour's check and listed its too
 | [E-commerce](https://contextdog.com/t/ecommerce) | [Universal E-Commerce Product Scraper: Any Online Store](https://contextdog.com/s/io.github.jvondev/ecommerce-scraper-mcp) | api key or token | 100% | `https://jvon--ecommerce-universal-scraper.apify.actor/mcp` |
 |  | [AgentDiet E-Commerce & SaaS Product Catalog / Price Extractor](https://contextdog.com/s/dev.agentdiet/shopify-spy) | no sign-in | 100% | `https://shopify-spy.agentdiet.dev/mcp` |
 |  | [Universal E-Commerce Price & Stock Monitor](https://contextdog.com/s/io.github.epinto1000-a11y/universal-ecommerce-price-stock-monitor) | api key or token | 100% | `https://eurocomply-data--universal-ecommerce-price-stock-monitor.apify.actor/mcp` |
-| [HubSpot](https://contextdog.com/t/hubspot) | [Pronova Sales for HubSpot](https://contextdog.com/s/com.pronovahq/pronova-sales-hubspot) | oauth sign-in | 100% | `https://mcp.pronovahq.com/mcp` |
+| [HubSpot](https://contextdog.com/t/hubspot) | [HubSpot (Universal MCP)](https://contextdog.com/s/app.universalmcp/hubspot) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/hubspot` |
+|  | [Pronova Sales for HubSpot](https://contextdog.com/s/com.pronovahq/pronova-sales-hubspot) | oauth sign-in | 100% | `https://mcp.pronovahq.com/mcp` |
 |  | [HubSpot MCP by AdPlug](https://contextdog.com/s/io.github.danielpopamd/hubspot-mcp) | oauth sign-in | 100% | `https://api.adplug.app/mcp/hubspot` |
-|  | [Data Parrot AI Revenue Analyst for HubSpot](https://contextdog.com/s/ai.dataparrot/data-parrot) | oauth sign-in | 100% | `https://api-v3.dataparrot.ai/api/v3/data-parrot/mcp` |
 | [Salesforce](https://contextdog.com/t/salesforce) | [Cirra AI Salesforce Admin MCP Server](https://contextdog.com/s/ai.cirra/salesforce-mcp) | oauth sign-in | 100% | `https://mcp.cirra.ai/sfdc/mcp` |
+|  | [Salesforce (Universal MCP)](https://contextdog.com/s/app.universalmcp/salesforce) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/salesforce` |
 |  | [Serpent Salesforce Devops](https://contextdog.com/s/cloud.serpent/salesforce-devops) | oauth sign-in | 100% | `https://mcp.serpent.cloud/mcp` |
-|  | [mtdt — Salesforce DevOps](https://contextdog.com/s/io.mtdt/salesforce-devops) | oauth sign-in | 100% | `https://mcp.mtdt.io` |
 | [CRM](https://contextdog.com/t/crm) | [Conecto CRM](https://contextdog.com/s/chat.conecto/crm) | no sign-in | 100% | `https://api.conecto.chat/mcp/crm` |
 |  | [Obriym CRM](https://contextdog.com/s/com.obriym-crm/mcp) | no sign-in | 100% | `https://obriym-crm.com/api/mcp` |
 |  | [Add to CRM](https://contextdog.com/s/com.addtocrm/crm) | no sign-in | 100% | `https://mcp.addtocrm.com/mcp` |
@@ -444,8 +443,8 @@ The best server for each task that answered this hour's check and listed its too
 |  | [DeepLedger for QuickBooks Online](https://contextdog.com/s/ai.deepledger/quickbooks-online) | oauth sign-in | 100% | `https://mcp.deepledger.ai/quickbooks-online/mcp` |
 | [Xero](https://contextdog.com/t/xero) | [AI Agent Connector by Meridian](https://contextdog.com/s/com.pilot.meridian/xero-connector) | oauth sign-in | 100% | `https://xero-connector.meridian.pilot.com/mcp` |
 |  | [DeepLedger for Xero](https://contextdog.com/s/ai.deepledger/xero) | oauth sign-in | 100% | `https://mcp.deepledger.ai/xero/mcp` |
-|  | [Kipper for Xero](https://contextdog.com/s/com.kipper/xero) | oauth sign-in | 100% | `https://mcp.kipper.com/xero/mcp` |
-| [Accounting](https://contextdog.com/t/accounting) | [DIY Accounting Submit](https://contextdog.com/s/io.github.diy-accounting-uk/diya-submit) | no sign-in | 100% | `https://submit.diyaccounting.co.uk/mcp` |
+|  | [Xero (Universal MCP)](https://contextdog.com/s/app.universalmcp/xero) | oauth sign-in | 100% | `https://api.universalmcp.app/mcp/xero` |
+| [Accounting](https://contextdog.com/t/accounting) | [DIY Accounting Submit](https://contextdog.com/s/io.github.diy-accounting-uk/diya-submit) | no sign-in | 99% | `https://submit.diyaccounting.co.uk/mcp` |
 |  | [Ha2ah Accounting](https://contextdog.com/s/io.github.aihlp/ha2ah-accounting) | no sign-in | 100% | `https://api.ha2ah.com/accounting/mcp` |
 |  | [aus-accounting-mcp](https://contextdog.com/s/io.github.ryanduguid/aus-accounting) | no sign-in | 100% | `https://duguid.com.au/mcp` |
 | [Invoices](https://contextdog.com/t/invoices) | [Conecto Invoices](https://contextdog.com/s/chat.conecto/invoices) | no sign-in | 100% | `https://api.conecto.chat/mcp/invoices` |
@@ -459,15 +458,15 @@ The best server for each task that answered this hour's check and listed its too
 | [SMS](https://contextdog.com/t/sms) | [SMS and WhatsApp Messaging](https://contextdog.com/s/dev.hatchloop/sms-whatsapp-messaging) | no sign-in | 100% | `https://hatchloop.dev/mcp/sms-whatsapp-messaging` |
 |  | [Przypominamy.com SMS](https://contextdog.com/s/io.github.pawelmamcarz/przypominamy) | no sign-in | 100% | `https://mcp.przypominamy.com/mcp` |
 |  | [Jojapi Sms Verify](https://contextdog.com/s/com.jojapi/sms-verify) | no sign-in | 100% | `https://mcp.jojapi.com/sms-verify` |
-| [WhatsApp](https://contextdog.com/t/whatsapp) | [Turbo Notify: WhatsApp for AI agents](https://contextdog.com/s/com.turbonotify/whatsapp) | no sign-in | 100% | `https://mcp.turbonotify.com` |
-|  | [Supergreen WhatsApp](https://contextdog.com/s/cc.supergreen/whatsapp) | no sign-in | 100% | `https://api.supergreen.cc/mcp` |
+| [WhatsApp](https://contextdog.com/t/whatsapp) | [Supergreen WhatsApp](https://contextdog.com/s/cc.supergreen/whatsapp) | no sign-in | 100% | `https://api.supergreen.cc/mcp` |
 |  | [WhatsApp Data API](https://contextdog.com/s/com.checkleaked/whatsapp-data) | no sign-in | 100% | `https://whatsapp-mcp.checkleaked.com/mcp` |
+|  | [WhatsApp Web Agent by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/whatsapp-web-agent) | no sign-in | 100% | `https://nova.civai.co/mcp/agents/whatsapp-web-agent` |
 | [Telegram](https://contextdog.com/t/telegram) | [Statiko — Telegram trends & channel analytics](https://contextdog.com/s/io.statiko/telegram) | no sign-in | 100% | `https://mcp.statiko.io/mcp` |
 |  | [tgden — Telegram catalog & search](https://contextdog.com/s/io.github.JustJuice55/telegram-catalog) | no sign-in | 100% | `https://tgden.com/api/mcp` |
-|  | [Fast MCP Telegram](https://contextdog.com/s/io.github.leshchenko1979/fast-mcp-telegram) | no sign-in | 100% | `https://tg-mcp.l1979.ru/v1/mcp` |
-| [Marketing](https://contextdog.com/t/marketing) | [AfterLaunch: the growth agent for your product](https://contextdog.com/s/io.afterlaunch/agentic-growth-marketing) | no sign-in | 100% | `https://afterlaunch.io/api/mcp` |
+|  | [Fast MCP Telegram](https://contextdog.com/s/io.github.leshchenko1979/fast-mcp-telegram) | no sign-in | 99% | `https://tg-mcp.l1979.ru/v1/mcp` |
+| [Marketing](https://contextdog.com/t/marketing) | [Sprites Marketing](https://contextdog.com/s/ai.sprites/marketing) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
+|  | [AfterLaunch: the growth agent for your product](https://contextdog.com/s/io.afterlaunch/agentic-growth-marketing) | no sign-in | 100% | `https://afterlaunch.io/api/mcp` |
 |  | [Probative legal-marketing data](https://contextdog.com/s/com.probativegrowth/legal-marketing-data) | no sign-in | 100% | `https://probativegrowth.com/mcp` |
-|  | [Northpoint Marketing Compliance](https://contextdog.com/s/fi.northpoint/marketing-compliance) | no sign-in | 100% | `https://northpoint.fi/api/mcp` |
 | [SEO](https://contextdog.com/t/seo) | [SEO by Sprites](https://contextdog.com/s/ai.sprites/seo) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
 |  | [Pylon SEO](https://contextdog.com/s/io.pylonseo/pylon-seo) | no sign-in | 100% | `https://api.pylonseo.io/mcp` |
 |  | [budgetSEO](https://contextdog.com/s/ai.budgetseo/budget-seo-mcp) | no sign-in | 100% | `https://www.budgetseo.ai/api/mcp` |
@@ -478,7 +477,7 @@ The best server for each task that answered this hour's check and listed its too
 |  | [StepMetrics Web Analytics](https://contextdog.com/s/co.stepmetrics/analytics) | oauth sign-in | 100% | `https://app.stepmetrics.co/mcp` |
 | [Google Ads](https://contextdog.com/t/google-ads) | [Google Ads + Meta Ads + SEO/GEO MCP](https://contextdog.com/s/io.github.irinabuht12-oss/google-meta-ads-ga4-mcp) | oauth sign-in | 100% | `https://connector.get-ryze.ai/mcp` |
 |  | [Google Ads (Sprites)](https://contextdog.com/s/ai.sprites/google-ads) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
-|  | [ADS MCP](https://contextdog.com/s/io.github.anderseen-digital/google-ads-mcp) | no sign-in | 100% | `https://www.adsmcp.net/mcp.ashx` |
+|  | [Google Ads Transparency Scraper](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/google-ads-transparency-scraper) | no sign-in | 100% | `https://pom-data-api.pomlabs.workers.dev/mcp/google-ads` |
 | [Meta Ads](https://contextdog.com/t/meta-ads) | [Meta Ads (Sprites)](https://contextdog.com/s/ai.sprites/meta-ads) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
 |  | [NotFair-MetaAds](https://contextdog.com/s/io.github.nowork-studio/notfair-meta-ads) | oauth sign-in | 100% | `https://notfair.co/api/mcp/meta_ads` |
 |  | [Meta Ads MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/facebook-ads) | oauth sign-in | 100% | `https://facebook-ads.insightfulmcp.com/` |
@@ -504,8 +503,8 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Unified 6-ATS Jobs, Salary & Hiring Intelligence MCP Server](https://contextdog.com/s/io.github.yun87457-web/ats-jobs-hiring-intel-mcp) | api key or token | 100% | `https://spiky-closet--ats-jobs-hiring-intel.apify.actor/mcp` |
 |  | [HireScout: Career Site Jobs, Hiring Companies & Resume Matcher](https://contextdog.com/s/com.flintiva/hirescout) | api key or token | 100% | `https://flintiva--career-site-jobs-api.apify.actor/mcp` |
 | [x402 payments](https://contextdog.com/t/x402) | [Celo x402 Facilitator](https://contextdog.com/s/org.celo/x402-facilitator) | no sign-in | 100% | `https://api.x402.celo.org/mcp` |
-|  | [ScorpTech x402 API](https://contextdog.com/s/com.it.scorptech/x402) | no sign-in | 100% | `https://scorptech.it.com/api/x402/mcp` |
-|  | [X402 Factory](https://contextdog.com/s/io.github.praneeth12098/x402-factory) | no sign-in | 100% | `https://x402-factory.com/mcp` |
+|  | [iAfri x402 APIs](https://contextdog.com/s/io.github.hpower2/iafri-x402) | no sign-in | 100% | `https://x402.iafri.com/mcp` |
+|  | [Workers X402 Tools](https://contextdog.com/s/dev.workers.kikoribera03.flat-rate-llm/x402-tools) | no sign-in | 100% | `https://flat-rate-llm.kikoribera03.workers.dev/mcp` |
 | [Job search](https://contextdog.com/t/job-search) | [Mega Ultimate Job Search](https://contextdog.com/s/site.chatgpt.wildoakdigital.mega-ultimate-job-search/mega-ultimate-job-search) | no sign-in | 100% | `https://mega-ultimate-job-search.wildoakdigital.chatgpt.site/connect/mcp` |
 |  | [WhatJobs Job Search](https://contextdog.com/s/com.whatjobs.mcp/job-search) | no sign-in | 100% | `https://mcp.whatjobs.com/mcp` |
 |  | [Metaintro Job Search](https://contextdog.com/s/com.metaintro/job-search) | no sign-in | 100% | `https://www.metaintro.com/api/mcp/public` |
@@ -540,16 +539,16 @@ The best server for each task that answered this hour's check and listed its too
 | [Patents](https://contextdog.com/t/patents) | [Patent Connector](https://contextdog.com/s/dev.patent/patent) | oauth sign-in | 100% | `https://mcp.patent.dev/mcp` |
 |  | [Wysebridge Patent Bar Study](https://contextdog.com/s/com.wysebridge/patent-bar) | no sign-in | 100% | `https://wysebridge.com/mcp/patent-bar` |
 |  | [Patent PreCheck](https://contextdog.com/s/io.github.Patent-PreCheck/patent-precheck) | no sign-in | 100% | `https://patentprecheck.com/mcp` |
-| [Restaurants](https://contextdog.com/t/restaurants) | [Foodeist](https://contextdog.com/s/com.foodeist/restaurants) | no sign-in | 98% | `https://foodeist.com/mcp` |
+| [Restaurants](https://contextdog.com/t/restaurants) | [Foodeist](https://contextdog.com/s/com.foodeist/restaurants) | no sign-in | 99% | `https://foodeist.com/mcp` |
 |  | [TableSpark Restaurants](https://contextdog.com/s/uk.tablespark/restaurants) | no sign-in | 100% | `https://mcp.tablespark.uk/mcp` |
-|  | [Wok & Karahi](https://contextdog.com/s/com.wokandkarahitexas/restaurant) | no sign-in | new | `https://abbaszoeb7-wok-mcp.hf.space/mcp` |
+|  | [Wok & Karahi](https://contextdog.com/s/com.wokandkarahitexas/restaurant) | no sign-in | 100% | `https://abbaszoeb7-wok-mcp.hf.space/mcp` |
 | [Events and tickets](https://contextdog.com/t/event-tickets) | [SportsTix – sport events and tickets in Australia](https://contextdog.com/s/au.com.sportstix/events) | no sign-in | 100% | `https://sportstix.com.au/hs/serverless/mcp?brand=sportstix` |
 |  | [Ticker MCP: Event Ticket Market Data](https://contextdog.com/s/com.findticker/ticker) | oauth sign-in | 100% | `https://api.findticker.com/mcp` |
 | [PostHog](https://contextdog.com/t/posthog) | [PostHog MCP Server](https://contextdog.com/s/io.github.PostHog/mcp) | oauth sign-in | 100% | `https://mcp.posthog.com/mcp` |
 |  | [PostHog](https://contextdog.com/s/com.posthog/mcp) | oauth sign-in | 100% | `https://mcp.posthog.com/mcp` |
 |  | [PostHog by Sprites](https://contextdog.com/s/ai.sprites/posthog) | no sign-in | 100% | `https://mcp.sprites.ai/mcp` |
 | [Klaviyo](https://contextdog.com/t/klaviyo) | [Klaviyo MCP by InsightfulPipe](https://contextdog.com/s/com.insightfulpipe/klaviyo) | oauth sign-in | 100% | `https://klaviyo.insightfulmcp.com/` |
-|  | [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) | no sign-in | 96% | `https://klaviyo.usefulapi.io/mcp` |
+|  | [Klaviyo MCP by usefulapi](https://contextdog.com/s/io.usefulapi/klaviyo) | no sign-in | 98% | `https://klaviyo.usefulapi.io/mcp` |
 | [Etsy](https://contextdog.com/t/etsy) | [FMF Tools Etsy Movers](https://contextdog.com/s/dev.workers.fmf-x402.etsy-movers/movers) | no sign-in | 100% | `https://etsy-movers.fmf-x402.workers.dev/mcp` |
 |  | [Etsy Tags MCP](https://contextdog.com/s/io.github.comil27/etsy-tags-mcp) | no sign-in | 100% | `https://tagvault.rugscore.workers.dev/mcp` |
 |  | [Growtsy — free Etsy seller tools](https://contextdog.com/s/io.github.bostanyshop-rgb/growtsy) | no sign-in | 100% | `https://www.growtsy.com/api/mcp` |
@@ -595,7 +594,7 @@ The best server for each task that answered this hour's check and listed its too
 | [Company financials](https://contextdog.com/t/company-financials) | [Polish Company Financials](https://contextdog.com/s/io.github.ContentWriterco/polish-company-financials) | no sign-in | 100% | `https://compabase.com/api/mcp/financials` |
 |  | [US Company Financials (SEC XBRL) MCP](https://contextdog.com/s/io.github.donniertf-hub/us-company-financials-mcp) | no sign-in | 100% | `https://us-company-financials-mcp.donniertf.workers.dev/mcp` |
 | [Court cases](https://contextdog.com/t/court-cases) | [Dennery AgentNative court records, citations, judges and dockets](https://contextdog.com/s/com.cazimedia.agentnative/court-cases-citations-judges-dockets-data) | no sign-in | 100% | `https://agentnative.dennery.ai/mcp/courts` |
-|  | [CaseMagic — Federal Court Case Lookup & Monitor](https://contextdog.com/s/io.github.sustany/casemagic) | no sign-in | 90% | `https://casemagic.ai/mcp` |
+|  | [CaseMagic — Federal Court Case Lookup & Monitor](https://contextdog.com/s/io.github.sustany/casemagic) | no sign-in | 92% | `https://casemagic.ai/mcp` |
 |  | [Malaysia Company Registry & Court Cases](https://contextdog.com/s/io.github.TheCompanyAtlas/malaysia-company-court) | oauth sign-in | 100% | `https://thecompanyatlas.com/mcp/malaysia` |
 | [Regulations](https://contextdog.com/t/regulations) | [Regulations.ai — Global AI Law Tracker](https://contextdog.com/s/ai.regulations/regulations-ai) | no sign-in | 100% | `https://regulations.ai/api/mcp/v1` |
 |  | [Federal Regulations MCP Server](https://contextdog.com/s/io.github.cyanheads/federal-regulations-mcp-server) | no sign-in | 100% | `https://federal-regulations.caseyjhand.com/mcp` |
@@ -619,7 +618,7 @@ The best server for each task that answered this hour's check and listed its too
 |  | [AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)](https://contextdog.com/s/ai.agentapigate/google-serp-web-scraping-domain-search-mcp) | no sign-in | 100% | `https://mcp.agentapigate.ai/mcp` |
 | [Wikipedia](https://contextdog.com/t/wikipedia) | [Wikipedia MCP Server](https://contextdog.com/s/io.github.cyanheads/wikipedia-mcp-server) | no sign-in | 100% | `https://wikipedia.caseyjhand.com/mcp` |
 |  | [Faceabot Wikipedia](https://contextdog.com/s/com.faceabot/wikipedia) | no sign-in | 100% | `https://faceabot.com/tools-mcp/wikipedia` |
-|  | [Strata Wikipedia Lookup](https://contextdog.com/s/com.pythonanywhere.strataagent/wiki) | no sign-in | new | `https://strataagent.pythonanywhere.com/mcp/wiki` |
+|  | [Wikipedia Retrieval MCP](https://contextdog.com/s/net.nexlab/wikipedia-retrieval) | oauth sign-in | 100% | `https://mcp.nexlab.net/mcp/wikipedia-retrieval` |
 | [arXiv](https://contextdog.com/t/arxiv) | [BrunoSan ArXiv Intelligence](https://contextdog.com/s/de.brunosan/arxiv) | no sign-in | 100% | `https://arxiv.mcp.brunosan.de/mcp` |
 |  | [Arxiv MCP Server](https://contextdog.com/s/io.github.cyanheads/arxiv-mcp-server) | no sign-in | 100% | `https://arxiv.caseyjhand.com/mcp` |
 |  | [arXiv Paper Search — MCPGrid](https://contextdog.com/s/io.mcpgrid/arxiv) | no sign-in | 100% | `https://arxiv.mcpgrid.io` |
@@ -630,14 +629,14 @@ The best server for each task that answered this hour's check and listed its too
 |  | [PubMed / MEDLINE Literature Search](https://contextdog.com/s/com.olyport/pubmed) | no sign-in | 100% | `https://mcp.olyport.com/pubmed/mcp` |
 |  | [PubMed Article Search — MCPGrid](https://contextdog.com/s/io.mcpgrid/pubmed) | no sign-in | 100% | `https://pubmed.mcpgrid.io` |
 | [News](https://contextdog.com/t/news) | [Trend News Agency](https://contextdog.com/s/az.trend/news) | no sign-in | 100% | `https://api.trend.az/mcp` |
-|  | [Ajel News](https://contextdog.com/s/sa.ajel/news) | no sign-in | 100% | `https://mcp.ajel.sa/mcp` |
 |  | [DiarioBitcoin](https://contextdog.com/s/com.diariobitcoin/news) | no sign-in | 100% | `https://www.diariobitcoin.com/mcp` |
+|  | [Ajel News](https://contextdog.com/s/sa.ajel/news) | no sign-in | 97% | `https://mcp.ajel.sa/mcp` |
 | [Weather](https://contextdog.com/t/weather) | [UK Data: Weather forecasts worldwide](https://contextdog.com/s/uk.co.reliness/weather-forecasts) | no sign-in | 100% | `https://ukdata.reliness.co.uk/mcp/weather-forecasts` |
 |  | [Weather & Geo Intel MCP](https://contextdog.com/s/com.datakoot/us-weather-forecast-alerts) | no sign-in | 100% | `https://weather.datakoot.com/mcp` |
 |  | [Canada Weather Forecast MCP](https://contextdog.com/s/io.github.donniertf-hub/ca-weather-forecast-mcp) | no sign-in | 100% | `https://ca-weather-forecast-mcp.donniertf.workers.dev/mcp` |
 | [Maps](https://contextdog.com/t/maps) | [HasData Google Maps](https://contextdog.com/s/com.hasdata/google-maps) | no sign-in | 100% | `https://mcp.hasdata.com/mcp?apis=google_maps` |
-|  | [ikeytz Einsatzgebiet-Karten](https://contextdog.com/s/com.ikeytz/maps) | no sign-in | 100% | `https://maps.ikeytz.com/mcp` |
 |  | [ShowMeOnMap](https://contextdog.com/s/com.showmeonmap/maps) | no sign-in | 100% | `https://showmeonmap.com/api/mcp` |
+|  | [Moving Polygons](https://contextdog.com/s/com.movingpolygons/maps) | no sign-in | 100% | `https://www.movingpolygons.com/mcp` |
 | [Geocoding](https://contextdog.com/t/geocoding) | [Geloky Geocoding](https://contextdog.com/s/com.geloky/geocoding) | no sign-in | 100% | `https://geloky.com/mcp` |
 |  | [Faceabot Geocoding](https://contextdog.com/s/com.faceabot/geocode) | no sign-in | 100% | `https://faceabot.com/tools-mcp/geocode` |
 |  | [Geocoding & Weather](https://contextdog.com/s/org.memoryapi/geo) | no sign-in | 100% | `https://geo.memoryapi.org/mcp` |
@@ -658,7 +657,7 @@ The best server for each task that answered this hour's check and listed its too
 |  | [DalalOS: Indian Stock Market Research (NSE/BSE)](https://contextdog.com/s/in.dalalos/mcp) | no sign-in | 100% | `https://mcp.dalalos.in/mcp` |
 | [Crypto](https://contextdog.com/t/crypto) | [ChangeNOW](https://contextdog.com/s/io.changenow/crypto-swap) | no sign-in | 100% | `https://mcp.changenow.io/mcp` |
 |  | [Crypto Pulse](https://contextdog.com/s/io.github.midnight232/crypto-pulse) | no sign-in | 100% | `https://cryptopulseapi.com/mcp` |
-|  | [Crypto Data & Market Analysis Agent](https://contextdog.com/s/io.github.dopionut-jpg/crypto-data-market-analysis) | no sign-in | 100% | `https://crypto-asistent.com/mcp` |
+|  | [Crypto Papi](https://contextdog.com/s/dev.cryptopapi/crypto-papi) | no sign-in | 100% | `https://cryptopapi.dev/mcp` |
 | [Bitcoin](https://contextdog.com/t/bitcoin) | [Bitcoin.com Explorer](https://contextdog.com/s/com.bitcoin/explorer) | no sign-in | 100% | `https://www.bitcoin.com/api/explorer/mcp/` |
 |  | [Diamond Bitcoin Intelligence](https://contextdog.com/s/dev.workers.btc-intel.diamond/bitcoin-intel) | no sign-in | 100% | `https://diamond.btc-intel.workers.dev/api/mcp` |
 |  | [21btc.cc Bitcoin Data](https://contextdog.com/s/cc.21btc/bitcoin-data) | no sign-in | 100% | `https://21btc.cc/mcp` |
@@ -667,7 +666,7 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Crypto Address Validator: Bitcoin, Ethereum & ENS](https://contextdog.com/s/io.github.chunyunglo/crypto-address-validator-ens) | api key or token | 100% | `https://chun-yung-lo--crypto-address-validator-ens.apify.actor/mcp` |
 | [Solana](https://contextdog.com/t/solana) | [Solana MCP by Vybe](https://contextdog.com/s/io.github.vybenetwork/solana-mcp-vybe) | no sign-in | 100% | `https://mcp.vybenetwork.xyz` |
 |  | [Solana MCP by Vybe](https://contextdog.com/s/io.github.vybenetwork/vybe-solana-api) | no sign-in | 100% | `https://docs.vybenetwork.com/mcp` |
-|  | [47620 Solana Data](https://contextdog.com/s/io.github.47620-xyz/solana-data) | no sign-in | 100% | `https://47620.xyz/mcp` |
+|  | [NovaLabs Solana SPL Token Rug-Risk & Authority Auditor MCP](https://contextdog.com/s/cd.bot.novalabs/solana-token-risk-auditor) | no sign-in | 100% | `https://novalabs.bot.cd/mcp/solana` |
 | [Blockchain](https://contextdog.com/t/blockchain) | [APEX X1 Blockchain MCP](https://contextdog.com/s/xyz.apexfaucet/apex-x1) | no sign-in | 100% | `https://apexfaucet.xyz/api/mcp/x1` |
 |  | [Lukka Blockchain Analytics & Compliance MCP](https://contextdog.com/s/tech.lukka/aml) | oauth sign-in | 100% | `https://aml.mcp.lukka.tech` |
 |  | [TONNode — TON blockchain access](https://contextdog.com/s/io.github.tonnode/mcp) | api key or token | 100% | `https://mcp.tonnode.io/mcp` |
@@ -693,10 +692,10 @@ The best server for each task that answered this hour's check and listed its too
 |  | [IP.LS — IP Lookup Service](https://contextdog.com/s/ls.ip/ipls-ip-lookup-service) | no sign-in | 100% | `https://ip.ls/mcp` |
 | [Nutrition](https://contextdog.com/t/nutrition) | [Nutrition Value](https://contextdog.com/s/org.nutritionvalue/nutrition) | no sign-in | 100% | `https://api.nutritionvalue.org/mcp` |
 |  | [MyPlate.food nutrition tools](https://contextdog.com/s/food.myplate/nutrition) | no sign-in | 100% | `https://mcp.myplate.food/mcp` |
-|  | [MM Nutrition — Food Diary & Nutrient Tracker](https://contextdog.com/s/io.github.MyselfHamza/mm-nutrition) | no sign-in | 100% | `https://mm-nutrition-chatgpt-gateway.vercel.app/mcp` |
+|  | [KABO Indian Nutrition Index](https://contextdog.com/s/io.github.Guru-ragul/kabo-nutrition) | no sign-in | 100% | `https://kabo-nutrition-mcp.onrender.com/mcp` |
 | [Prediction markets](https://contextdog.com/t/prediction-markets) | [OnchainCheck Prediction Markets](https://contextdog.com/s/io.github.lx1112/onchaincheck-prediction-markets) | no sign-in | 100% | `https://onchaincheck.dev/mcp/prediction-markets` |
+|  | [Firm Prediction Market Tools](https://contextdog.com/s/markets.firm/prediction-market-tools) | no sign-in | 92% | `https://firm.markets/api/mcp` |
 |  | [Prediction Markets](https://contextdog.com/s/org.memoryapi/predict) | no sign-in | 100% | `https://predict.memoryapi.org/mcp` |
-|  | [Prediction Market Intelligence](https://contextdog.com/s/markets.lacuna/prediction-market-intelligence) | no sign-in | 100% | `https://mcp.lacuna.markets/mcp` |
 | [Sports betting odds](https://contextdog.com/t/sports-betting) | [Sports Betting Odds & Arbitrage](https://contextdog.com/s/dev.minmaxxxer/sports-betting-odds) | no sign-in | 100% | `https://api.minmaxxxer.dev/mcp` |
 |  | [PropLine — Sports Betting Odds & Prop Resolution](https://contextdog.com/s/io.github.proplineapi/propline-mcp) | no sign-in | 100% | `https://mcp.prop-line.com/mcp` |
 | [Chess](https://contextdog.com/t/chess) | [The Chess Directory](https://contextdog.com/s/com.thechessdirectory/chess-directory) | no sign-in | 100% | `https://thechessdirectory.com/mcp` |
@@ -712,9 +711,9 @@ The best server for each task that answered this hour's check and listed its too
 | [eSIM](https://contextdog.com/t/esim) | [Yoho Mobile eSIM](https://contextdog.com/s/com.yohomobile/esim) | no sign-in | 100% | `https://mcp.yohomobile.com/public?src=mcp-registry` |
 |  | [NXTL eSIM](https://contextdog.com/s/com.nxtlsim/esim) | no sign-in | 100% | `https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp` |
 |  | [SimFuse eSIM Storefront](https://contextdog.com/s/app.simfuse/esim-storefront) | no sign-in | 100% | `https://simfuse.app/agentic/mcp` |
-| [Astrology](https://contextdog.com/t/astrology) | [AstroWay Astrology API (full catalogue)](https://contextdog.com/s/info.astroway/astrology) | no sign-in | 100% | `https://mcp.astroway.info/mcp` |
-|  | [Vedic Astrology and Kundli MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/vedic-astrology) | no sign-in | 100% | `https://roxyapi.com/mcp/vedic-astrology` |
+| [Astrology](https://contextdog.com/t/astrology) | [Vedic Astrology and Kundli MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/vedic-astrology) | no sign-in | 100% | `https://roxyapi.com/mcp/vedic-astrology` |
 |  | [Western Astrology MCP Server by RoxyAPI](https://contextdog.com/s/com.roxyapi/astrology) | no sign-in | 100% | `https://roxyapi.com/mcp/astrology` |
+|  | [Zodiacs](https://contextdog.com/s/org.zodiacs/astrology) | no sign-in | 100% | `https://zodiacs.org/mcp` |
 | [Bible](https://contextdog.com/t/bible) | [TrulyRandomVerse](https://contextdog.com/s/com.trulyrandomverse/bible-study) | no sign-in | 100% | `https://mcp.trulyrandomverse.com` |
 |  | [Bible by Midvash](https://contextdog.com/s/com.midvash/bible) | no sign-in | 100% | `https://mcp.midvash.com/mcp/registry` |
 |  | [FLOGVIT.bible](https://contextdog.com/s/io.github.flogvit/bible) | no sign-in | 100% | `https://mcp.bible.flogvit.com/mcp` |
@@ -734,14 +733,14 @@ The best server for each task that answered this hour's check and listed its too
 |  | [Google Trends Scraper](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/google-trends-scraper) | no sign-in | 100% | `https://pom-data-api.pomlabs.workers.dev/mcp/google-trends` |
 |  | [HasData Google Trends](https://contextdog.com/s/com.hasdata/google-trends) | no sign-in | 100% | `https://mcp.hasdata.com/mcp?apis=google_trends` |
 | [Firecrawl](https://contextdog.com/t/firecrawl) | [Firecrawl MCP Server](https://contextdog.com/s/io.github.firecrawl/firecrawl-mcp-server) | no sign-in | 100% | `https://mcp.firecrawl.dev/v2/mcp` |
-|  | [Firecrawl by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-firecrawl) | no sign-in | 96% | `https://nova.civai.co/mcp/agents/mcp-firecrawl` |
+|  | [Firecrawl by Nova (CIVAI)](https://contextdog.com/s/co.civai.nova/mcp-firecrawl) | no sign-in | 97% | `https://nova.civai.co/mcp/agents/mcp-firecrawl` |
 |  | [Firecrawl v1-Compatible Web Scraper (via Apify)](https://contextdog.com/s/io.github.retracn/firecrawl-compatible) | api key or token | 100% | `https://mcp.apify.com/?tools=automationnation/firecrawl-compatible-api` |
 | [Steam](https://contextdog.com/t/steam) | [GaugeDB](https://contextdog.com/s/com.gaugedb/steam-games) | no sign-in | 100% | `https://gaugedb.com/integrations/public-games/mcp` |
 |  | [GamersPilot — Steam library tools](https://contextdog.com/s/com.gamerspilot/steam) | no sign-in | 100% | `https://api.gamerspilot.com/mcp` |
 |  | [TastyRock Steam Market](https://contextdog.com/s/com.tastyrock/steam-market) | no sign-in | 100% | `https://tastyrock.com/mcp` |
 | [Calculators](https://contextdog.com/t/calculators) | [CalculatorLib](https://contextdog.com/s/com.calculatorlib/calculators) | no sign-in | 100% | `https://calculatorlib.com/mcp` |
 |  | [Options Profit Calculator](https://contextdog.com/s/com.optionsprofitcalculator/options-profit-calculator) | no sign-in | 100% | `https://www.optionsprofitcalculator.com/mcp` |
-|  | [OIYO Korea Calculators](https://contextdog.com/s/io.github.yuli3/oiyo-calculations) | no sign-in | 100% | `https://api-oiyo.861106.workers.dev/mcp` |
+|  | [Calculators](https://contextdog.com/s/io.github.pollinations/calculators) | oauth sign-in | 100% | `https://gen.pollinations.ai/mcp/calculators` |
 | [Public holidays](https://contextdog.com/t/public-holidays) | [Faceabot Public holidays](https://contextdog.com/s/com.faceabot/public-holidays) | no sign-in | 100% | `https://faceabot.com/tools-mcp/holidays` |
 |  | [World Public Holidays](https://contextdog.com/s/dev.omikuji/holiday) | no sign-in | 100% | `https://holiday.omikuji.dev/mcp` |
 |  | [DatoQA — Official Public Holidays](https://contextdog.com/s/dev.workers.bhazarstudio.datoqa/official-public-holidays) | no sign-in | 100% | `https://datoqa.bhazarstudio.workers.dev/mcp/holidays` |
@@ -759,32 +758,32 @@ The best server for each task that answered this hour's check and listed its too
 | [Economic data](https://contextdog.com/t/economic-data) | [El Tablero: Argentina economic data](https://contextdog.com/s/ar.eltablero/argentina-economic-data) | no sign-in | 100% | `https://eltablero.ar/api/mcp` |
 |  | [Pakistan Economic Data](https://contextdog.com/s/pk.com.mcp/pakistan-economic-data) | no sign-in | 100% | `https://mcp.com.pk/pakistan-economic-data/mcp` |
 |  | [Australian Economic Data (ABS, RBA & APRA)](https://contextdog.com/s/io.github.AnthonyPuggs/ausecon-mcp-server) | no sign-in | 100% | `https://mcp.auseconmcp.com/mcp` |
-| [Earthquakes](https://contextdog.com/t/earthquakes) | [Earthquake MCP Server](https://contextdog.com/s/io.github.cyanheads/earthquake-mcp-server) | no sign-in | 100% | `https://earthquake.caseyjhand.com/mcp` |
+| [Earthquakes](https://contextdog.com/t/earthquakes) | [Seismoi.com – live earthquakes in Greece](https://contextdog.com/s/com.seismoi/earthquakes-greece) | no sign-in | 100% | `https://seismoi.com/mcp` |
+|  | [Earthquake MCP Server](https://contextdog.com/s/io.github.cyanheads/earthquake-mcp-server) | no sign-in | 100% | `https://earthquake.caseyjhand.com/mcp` |
 |  | [USGS Earthquakes](https://contextdog.com/s/com.olyport/earthquake) | no sign-in | 100% | `https://mcp.olyport.com/earthquake/mcp` |
-|  | [Australia Earthquake Alerts MCP](https://contextdog.com/s/io.github.donniertf-hub/au-earthquake-alerts-mcp) | no sign-in | 100% | `https://au-earthquake-alerts-mcp.donniertf.workers.dev/mcp` |
 | [Air quality](https://contextdog.com/t/air-quality) | [Atmy air quality](https://contextdog.com/s/ai.atmy/air-quality) | no sign-in | 100% | `https://api.atmy.ai/mcp` |
 |  | [UK Data: UK air quality (Defra)](https://contextdog.com/s/uk.co.reliness/air-quality) | no sign-in | 100% | `https://ukdata.reliness.co.uk/mcp/air-quality` |
 |  | [Canada Air Quality (AQHI) MCP](https://contextdog.com/s/io.github.donniertf-hub/ca-air-quality-mcp) | no sign-in | 100% | `https://ca-air-quality-mcp.donniertf.workers.dev/mcp` |
 | [NASA and space](https://contextdog.com/t/nasa) | [NASA Earthdata MCP](https://contextdog.com/s/io.github.nasa/earthdata-mcp) | no sign-in | 100% | `https://cmr.earthdata.nasa.gov/mcp/v1` |
 |  | [Nasa Power MCP Server](https://contextdog.com/s/io.github.cyanheads/nasa-power-mcp-server) | no sign-in | 100% | `https://nasa-power.caseyjhand.com/mcp` |
 |  | [NASA Data](https://contextdog.com/s/org.memoryapi/nasa) | no sign-in | 100% | `https://nasa.memoryapi.org/mcp` |
-| [Vessel tracking (AIS)](https://contextdog.com/t/vessel-tracking) | [Datalastic Vessel Tracking & Maritime Intelligence](https://contextdog.com/s/com.datalastic/vessel-tracking) | no sign-in | 100% | `https://mcp.datalastic.com/mcp` |
+| [Vessel tracking (AIS)](https://contextdog.com/t/vessel-tracking) | [Datalastic Vessel Tracking & Maritime Intelligence](https://contextdog.com/s/com.datalastic/vessel-tracking) | no sign-in | 99% | `https://mcp.datalastic.com/mcp` |
 | [EV charging](https://contextdog.com/t/ev-charging) | [UK Charging Solutions](https://contextdog.com/s/uk.co.ukchargingsolutions/ev-charging) | no sign-in | 100% | `https://ukchargingsolutions.co.uk/mcp` |
-|  | [askacharge.com — EV charging network](https://contextdog.com/s/com.askacharge/askacharge) | no sign-in | 100% | `https://askacharge.com/askacharge/api/mcp` |
 |  | [RIVET / AliEV EV Charging Site Intelligence](https://contextdog.com/s/io.github.jgaethle10/aliev) | no sign-in | 100% | `https://aliev.base44.app/functions/alievMcp` |
+|  | [ChargeAlong public EV charging](https://contextdog.com/s/io.chargealong/chargers) | no sign-in | 100% | `https://api.chargealong.io/mcp` |
 | [Wine](https://contextdog.com/t/wine) | [Empire Wine](https://contextdog.com/s/com.empirewine/empire-wine) | no sign-in | 100% | `https://api.empirewine.com/mcp` |
 |  | [OpenGrape](https://contextdog.com/s/org.opengrape/wine) | no sign-in | 100% | `https://opengrape.org/api/mcp` |
 |  | [Beyond Wine](https://contextdog.com/s/wine.beyond/beyond-wine) | no sign-in | 100% | `https://beyond.wine/mcp` |
 | [Pets](https://contextdog.com/t/pets) | [Petnecto](https://contextdog.com/s/com.petnecto/pets) | no sign-in | 100% | `https://petnecto.com/mcp` |
 |  | [Codex Pets Registry](https://contextdog.com/s/tech.ydb-qdrant.pets/codex-pets-ydb-qdrant) | no sign-in | 100% | `https://pets.ydb-qdrant.tech/mcp` |
 |  | [Adoteca — Adoção de Pets no Brasil](https://contextdog.com/s/br.com.adoteca/adoteca) | no sign-in | 100% | `https://api.adoteca.com.br/mcp` |
-| [Fashion](https://contextdog.com/t/fashion) | [YouCam for Fashion & Retail](https://contextdog.com/s/com.makeupar/fashion) | no sign-in | 98% | `https://mcp-api-01.makeupar.com/mcp/fashion` |
+| [Fashion](https://contextdog.com/t/fashion) | [YouCam for Fashion & Retail](https://contextdog.com/s/com.makeupar/fashion) | no sign-in | 99% | `https://mcp-api-01.makeupar.com/mcp/fashion` |
 |  | [Realry — fashion price comparison](https://contextdog.com/s/com.realry/mcp) | no sign-in | 100% | `https://realry.com/mcp` |
 |  | [PoloPan Fashion MCP Server](https://contextdog.com/s/io.github.rofoso-com/polopan-fashion-mcp) | no sign-in | 100% | `https://mcp-server.polopan.com/mcp/` |
 | [Options trading](https://contextdog.com/t/options-trading) | [FillStub - options trading journal](https://contextdog.com/s/com.fillstub/options-trading-journal) | no sign-in | 100% | `https://mcp.fillstub.com/mcp` |
 |  | [OptionClaws: options scanner, trade pricer and journal](https://contextdog.com/s/com.optionclaws/options-trading) | oauth sign-in | 100% | `https://api.optionclaws.com/optionclaws/mcp` |
-| [Forex](https://contextdog.com/t/forex) | [BrokerFlat Forex Cashback](https://contextdog.com/s/com.brokerflat/cashback) | no sign-in | 100% | `https://mcp.brokerflat.com/mcp` |
-|  | [SocialForex](https://contextdog.com/s/io.github.namlxuit056/social-forex) | no sign-in | 80% | `https://toolforex.xyz/api/mcp` |
+| [Forex](https://contextdog.com/t/forex) | [SocialForex](https://contextdog.com/s/io.github.namlxuit056/social-forex) | no sign-in | 85% | `https://toolforex.xyz/api/mcp` |
+|  | [BrokerFlat Forex Cashback](https://contextdog.com/s/com.brokerflat/cashback) | no sign-in | 100% | `https://mcp.brokerflat.com/mcp` |
 |  | [forex.mobile broker data](https://contextdog.com/s/mobile.forex/brokers) | payment | 100% | `https://forex.mobile/mcp` |
 | [Gold prices](https://contextdog.com/t/gold-prices) | [ZahabPrice — Live Gold & Silver Prices](https://contextdog.com/s/com.zahabprice/gold-prices) | no sign-in | 100% | `https://www.zahabprice.com/mcp` |
 |  | [FiLot: gold prices and gold bar records](https://contextdog.com/s/me.filot/gold) | no sign-in | 100% | `https://mcp.filot.me/mcp` |
@@ -819,15 +818,16 @@ The best server for each task that answered this hour's check and listed its too
 
 | Task | Server | Sign-in | Up | Endpoint |
 |---|---|---|---|---|
-| [Image generation](https://contextdog.com/t/image-generation) | [Nebula Image Generation](https://contextdog.com/s/com.thetempleofdoom.nebula/nebula) | no sign-in | new | `https://nebula.thetempleofdoom.com/mcp` |
+| [Image generation](https://contextdog.com/t/image-generation) | [Nebula Image Generation](https://contextdog.com/s/com.thetempleofdoom.nebula/nebula) | no sign-in | 100% | `https://nebula.thetempleofdoom.com/mcp` |
 |  | [oganvil — OG (Open Graph) Image Generation API](https://contextdog.com/s/app.rowb.oganvil/og-image-api) | no sign-in | 100% | `https://oganvil.rowb.app/mcp` |
 |  | [OKZest](https://contextdog.com/s/com.okzest/image-generation) | oauth sign-in | 100% | `https://api.okzest.com/mcp` |
 | [Video generation](https://contextdog.com/t/video-generation) | [AI Chili Video Generation Studio & API](https://contextdog.com/s/io.github.AI-Chili/aichili) | no sign-in | 100% | `https://aichili.ai/mcp` |
 |  | [Video Generation Cost Estimator](https://contextdog.com/s/io.github.702Exec/agent-data-platform) | no sign-in | 100% | `https://agent-data-platform.onrender.com/mcp` |
 | [Text to speech](https://contextdog.com/t/text-to-speech) | [Lucando Text to Speech](https://contextdog.com/s/at.lucando/text-to-speech) | no sign-in | 100% | `https://lucando.at/stimme/mcp` |
-|  | [VoiceHue text to speech](https://contextdog.com/s/io.github.voicehue/voicehue) | no sign-in | 100% | `https://voicehue.com/mcp` |
 |  | [GlyphTools: Speech to text and text to speech](https://contextdog.com/s/io.github.Nutshell2000/agent-data-tools-voice) | no sign-in | 100% | `https://agent-data-tools.revmesh2074.workers.dev/mcp/voice` |
-| [Transcription](https://contextdog.com/t/transcription) | [Pagespool for Audio Transcription](https://contextdog.com/s/com.pagespool/audio-transcription) | no sign-in | 100% | `https://api.pagespool.com/mcp/audiotranscription/` |
+|  | [EasyVoice text to speech](https://contextdog.com/s/ae.easyvoice/tts) | no sign-in | 100% | `https://easyvoice.ae/api/mcp` |
+| [Transcription](https://contextdog.com/t/transcription) | [VoiceHue speech, transcription and dubbing](https://contextdog.com/s/io.github.voicehue/voicehue) | no sign-in | 100% | `https://voicehue.com/mcp` |
+|  | [Pagespool for Audio Transcription](https://contextdog.com/s/com.pagespool/audio-transcription) | no sign-in | 100% | `https://api.pagespool.com/mcp/audiotranscription/` |
 | [YouTube transcripts](https://contextdog.com/t/youtube-transcripts) | [YouTube Transcript + YouTube Search MCP](https://contextdog.com/s/com.getyoutubetranscript/youtube-transcript-and-youtube-search) | no sign-in | 100% | `https://getyoutubetranscript.com/api/mcp` |
 |  | [YouTube Transcript Scraper](https://contextdog.com/s/dev.workers.pomlabs.pom-data-api/youtube-transcript-scraper) | no sign-in | 100% | `https://pom-data-api.pomlabs.workers.dev/mcp/youtube-transcript` |
 |  | [TranscriptAPI — YouTube transcripts (transcriptapi.io)](https://contextdog.com/s/io.transcriptapi/youtube-transcript) | no sign-in | 100% | `https://api.transcriptapi.io/mcp` |
@@ -880,13 +880,13 @@ The best server for each task that answered this hour's check and listed its too
 | [Memes](https://contextdog.com/t/memes) | [Plunder & Riffle Meme Engine](https://contextdog.com/s/io.github.davenamovich/meme-engine) | no sign-in | 100% | `https://bot.plunderandriffle.com/api/mcp` |
 |  | [DankMachine meme sounds](https://contextdog.com/s/com.dankmachine/dank-meme-sounds) | no sign-in | 100% | `https://dankmachine.com/mcp` |
 |  | [Green Screen Memes](https://contextdog.com/s/app.greenscreenmemes.api/green-screen-memes) | no sign-in | 100% | `https://api.greenscreenmemes.app/mcp` |
-| [Background removal](https://contextdog.com/t/background-removal) | [Image Tools - Background Removal, Upscaling & Face Restoration](https://contextdog.com/s/io.github.fasuizu-br/image-tools) | no sign-in | 100% | `https://apim-ai-apis.azure-api.net/mcp/image/mcp` |
-|  | [BackGone Background Removal](https://contextdog.com/s/io.github.oogwaaay/backgone) | no sign-in | 100% | `https://backgone.com/mcp` |
+| [Background removal](https://contextdog.com/t/background-removal) | [BackGone Background Removal](https://contextdog.com/s/io.github.oogwaaay/backgone) | no sign-in | 100% | `https://backgone.com/mcp` |
 |  | [Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://contextdog.com/s/ai.livecore/reframe-crop-resize-vertical-broll-b-roll-motion-graphics-animation-title-chromakey-green-screen-background-removal-rotoscope-color-grading-lut-vfx-effects-transitions-stabilize-tracking) | oauth sign-in | 100% | `https://api.livecore.ai/api/v1/misc/mcp` |
+|  | [Image Tools - Background Removal, Upscaling & Face Restoration](https://contextdog.com/s/io.github.fasuizu-br/image-tools) | api key or token | 100% | `https://apim-ai-apis.azure-api.net/mcp/image/mcp` |
 
 ## About this list
 
-Generated from contextdog's hourly checks on 12 December 2026. Up: share of hourly checks answered since 9 December ("new" when there are too few checks yet). Ranking within a task: the product's own server first, then servers named for the task, then by how reliably they answered over 30 days. Each task links to its full live ranking. Check any endpoint yourself: https://contextdog.com/check. Status badge for your README: https://contextdog.com/mcp-status-badge. State of all servers: https://contextdog.com/report.
+Generated from contextdog's hourly checks on 13 December 2026. Up: share of hourly checks answered since 9 December ("new" when there are too few checks yet). Ranking within a task: the product's own server first, then servers named for the task, then by how reliably they answered over 30 days. Each task links to its full live ranking. Check any endpoint yourself: https://contextdog.com/check. Status badge for your README: https://contextdog.com/mcp-status-badge. State of all servers: https://contextdog.com/report.
 
 ## License
 
